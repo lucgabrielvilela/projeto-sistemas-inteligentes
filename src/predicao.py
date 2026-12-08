@@ -7,14 +7,21 @@ Fase 2 e faz a previsão. Assim a interface fica separada do treino.
 import joblib
 import pandas as pd
 
-from src.config import COLUNAS_ENTRADA, NOMES_CATEGORIAS, PASTA_DADOS_PROCESSADOS, PASTA_MODELOS
+from src.config import (ANO_INICIAL_PAGINA, COLUNAS_ENTRADA, NOMES_CATEGORIAS,
+                        PASTA_DADOS_PROCESSADOS, PASTA_MODELOS)
 from src.explicacao import EXPLICADORES
 from src.modelos import ARQUIVOS_MODELOS
 
 
 def carregar_modelos():
     """Carrega os 4 modelos treinados, na ordem em que aparecem na página."""
-    return {nome: joblib.load(PASTA_MODELOS / arquivo) for nome, arquivo in ARQUIVOS_MODELOS.items()}
+    modelos = {nome: joblib.load(PASTA_MODELOS / arquivo) for nome, arquivo in ARQUIVOS_MODELOS.items()}
+    # Na página a previsão é de uma linha só: rodar em paralelo (n_jobs=-1,
+    # usado no treino da Random Forest) só deixaria mais lento.
+    for modelo in modelos.values():
+        if "n_jobs" in modelo.named_steps["modelo"].get_params():
+            modelo.named_steps["modelo"].set_params(n_jobs=1)
+    return modelos
 
 
 def montar_entrada(dados):
@@ -52,7 +59,7 @@ def prever(modelos, dados):
     return resultados
 
 
-def carregar_exemplos(ano_minimo=2024):
+def carregar_exemplos(ano_minimo=ANO_INICIAL_PAGINA):
     """TODAS as indicações reais a partir de ano_minimo, para a página web.
 
     Cada exemplo leva junto a lista de todos os indicados da mesma categoria

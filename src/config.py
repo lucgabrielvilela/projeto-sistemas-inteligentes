@@ -20,6 +20,9 @@ SEMENTE = 42
 # Proporção do conjunto de teste (80% treino / 20% teste)
 TAMANHO_TESTE = 0.20
 
+# Primeiro ano das indicações reais que aparecem para escolher na página web
+ANO_INICIAL_PAGINA = 2016
+
 # Nome da coluna que o modelo vai prever
 ALVO = "venceu"
 

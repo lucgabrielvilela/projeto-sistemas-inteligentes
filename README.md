@@ -108,7 +108,7 @@ python -m app.app      # página web em http://127.0.0.1:5000
 A página tem duas abas:
 
 - **Indicação real:** o usuário escolhe ano, categoria e indicado entre todas
-  as indicações de 2024 a 2026, vê a disputa completa com o vencedor real e
+  as indicações de 2016 a 2026, vê a disputa completa com o vencedor real e
   confere se cada modelo acertou.
 - **Simular uma indicação:** o usuário preenche os dados de um indicado
   inventado e vê como cada informação muda a chance de vitória.
