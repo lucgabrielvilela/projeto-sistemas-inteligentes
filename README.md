@@ -48,6 +48,8 @@ models/            modelos treinados (.joblib)
 src/fase3_avaliacao.py   Fase 3: métricas no conjunto de teste
 reports/           tabelas de resultados (.csv) e gráficos
 docs/analise_resultados.md   interpretação dos resultados
+src/predicao.py    carrega os modelos treinados e faz a previsão
+app/               Fase 4: página web (Flask), separada do treino
 reports/figuras/   gráficos gerados
 ```
 
@@ -60,6 +62,7 @@ pip install -r requirements.txt
 python -m src.fase1_preprocessamento
 python -m src.fase2_treino
 python -m src.fase3_avaliacao
+python -m app.app      # página web em http://127.0.0.1:5000
 ```
 
 ## Resultados (conjunto de teste)
@@ -71,5 +74,12 @@ python -m src.fase3_avaliacao
 | Árvore de Decisão (max_depth=3) | 0,653 | 0,290 | 0,582 | 0,387 | 0,685 |
 | Naive Bayes (Gaussiano) | 0,707 | 0,274 | 0,341 | 0,304 | 0,618 |
 | **Random Forest (extra)** | 0,696 | 0,323 | 0,560 | **0,410** | **0,693** |
+
+## Página web (Fase 4)
+
+O usuário informa os dados de uma indicação (ou carrega uma indicação real
+de 2024 a 2026 do conjunto de teste) e recebe, em tempo real, a previsão e a
+probabilidade de vitória dos quatro modelos. A página só carrega os modelos
+já treinados (`models/*.joblib`): nenhum treino acontece na interface.
 
 A interpretação completa está em [docs/analise_resultados.md](docs/analise_resultados.md).

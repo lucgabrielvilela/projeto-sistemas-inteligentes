@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Previsor do Grammy</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>🏆 Esse indicado vai ganhar o Grammy?</h1>
+      <p>Informe os dados de uma indicação e veja a previsão de cada modelo.</p>
+    </header>
+
+    <section class="card">
+      <label for="exemplo">Carregar uma indicação real (2024 a 2026, conjunto de teste)</label>
+      <select id="exemplo">
+        <option value="">Escolha um exemplo...</option>
+        {% for e in exemplos %}
+        <option value="{{ loop.index0 }}">
+          {{ e.ano }} · {{ categorias[e.categoria] }} · {{ e.performing_artists }}{% if e.work_title %} — {{ e.work_title }}{% endif %}
+        </option>
+        {% endfor %}
+      </select>
+    </section>
+
+    <form method="post" class="card">
+      <input type="hidden" name="exemplo_nome" id="exemplo_nome" value="{{ dados.get('exemplo_nome', '') }}">
+      <input type="hidden" name="exemplo_resultado" id="exemplo_resultado" value="{{ dados.get('exemplo_resultado', '') }}">
+
+      <div class="grade">
+        <div class="campo largo">
+          <label for="categoria">Categoria</label>
+          <select name="categoria" id="categoria" required>
+            {% for codigo, nome in categorias.items() %}
+            <option value="{{ codigo }}" {% if dados.get('categoria') == codigo %}selected{% endif %}>{{ nome }}</option>
+            {% endfor %}
+          </select>
+        </div>
+
+        {% set campos = [
+          ('indicacoes_anteriores', 'Indicações anteriores do artista', 0, '0'),
+          ('vitorias_anteriores', 'Vitórias anteriores do artista', 0, '0'),
+          ('indicacoes_na_noite', 'Indicações do artista nesta cerimônia', 1, '1'),
+          ('concorrentes', 'Total de indicados na categoria', 2, '5'),
+          ('num_creditos', 'Pessoas creditadas na obra', 1, '1'),
+          ('posicao_indicacoes_noite', 'Posição entre os rivais: indicações na noite (1 = mais)', 1, '1'),
+          ('posicao_historico', 'Posição entre os rivais: indicações anteriores (1 = mais)', 1, '1'),
+          ('posicao_vitorias', 'Posição entre os rivais: vitórias anteriores (1 = mais)', 1, '1'),
+        ] %}
+        {% for nome, rotulo, minimo, padrao in campos %}
+        <div class="campo">
+          <label for="{{ nome }}">{{ rotulo }}</label>
+          <input type="number" name="{{ nome }}" id="{{ nome }}" min="{{ minimo }}" step="1" required
+                 value="{{ dados.get(nome, padrao) }}">
+        </div>
+        {% endfor %}
+
+        <div class="campo largo checkbox">
+          <input type="checkbox" name="tem_participacao" id="tem_participacao" value="1"
+                 {% if dados.get('tem_participacao') %}checked{% endif %}>
+          <label for="tem_participacao">A obra tem artista convidado (feat.)</label>
+        </div>
+      </div>
+
+      <button type="submit">Prever</button>
+      {% if erro %}<p class="erro">{{ erro }}</p>{% endif %}
+    </form>
+
+    {% if resultados %}
+    <section class="card">
+      <h2>Previsão</h2>
+      {% if dados.get('exemplo_nome') %}
+      <p class="real">
+        {{ dados.exemplo_nome }}: na vida real,
+        <strong>{{ 'VENCEU' if dados.exemplo_resultado == '1' else 'NÃO VENCEU' }}</strong>.
+      </p>
+      {% endif %}
+      <div class="resultados">
+        {% for r in resultados %}
+        <div class="resultado {{ 'vence' if r.vence else 'nao-vence' }}">
+          <h3>{{ r.modelo }}{% if r.modelo == 'Random Forest' %} <span class="selo">melhor modelo</span>{% endif %}</h3>
+          <p class="veredito">{{ '🏆 Vai vencer' if r.vence else '✖ Não vai vencer' }}</p>
+          <div class="barra"><div style="width: {{ r.probabilidade }}%"></div></div>
+          <p class="prob">Probabilidade de vencer: {{ r.probabilidade }}%</p>
+        </div>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+
+    <footer>
+      Base: Grammy Awards: Nominations, Winners &amp; Credits (Kaggle, CC BY-SA 4.0) ·
+      Lucas Gabriel Silvilela
+    </footer>
+  </main>
+
+  <script>
+    // Ao escolher um exemplo real, preenche o formulário com os dados dele
+    const exemplos = {{ exemplos | tojson }};
+    const campos = ["categoria", "indicacoes_anteriores", "vitorias_anteriores", "indicacoes_na_noite",
+                    "concorrentes", "num_creditos", "posicao_indicacoes_noite",
+                    "posicao_historico", "posicao_vitorias"];
+
+    document.getElementById("exemplo").addEventListener("change", (evento) => {
+      const e = exemplos[evento.target.value];
+      if (!e) return;
+      campos.forEach((campo) => { document.getElementById(campo).value = e[campo]; });
+      document.getElementById("tem_participacao").checked = e.tem_participacao === 1;
+      const titulo = e.work_title ? ` — ${e.work_title}` : "";
+      document.getElementById("exemplo_nome").value = `${e.performing_artists}${titulo} (${e.ano})`;
+      document.getElementById("exemplo_resultado").value = e.venceu;
+    });
+
+    // Se o usuário mudar algum campo à mão, deixa de ser o exemplo real
+    document.querySelector("form").addEventListener("input", () => {
+      document.getElementById("exemplo_nome").value = "";
+      document.getElementById("exemplo_resultado").value = "";
+    });
+  </script>
+</body>
+</html>
