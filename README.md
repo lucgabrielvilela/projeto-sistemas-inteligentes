@@ -109,7 +109,8 @@ A página tem duas abas:
 
 - **Indicação real:** o usuário escolhe ano, categoria e indicado entre todas
   as indicações de 2016 a 2026, vê a disputa completa com o vencedor real e
-  confere se cada modelo acertou.
+  confere se cada modelo acertou. Um selo mostra se a indicação foi usada no
+  **treino** (o modelo já viu) ou no **teste** (o modelo nunca viu).
 - **Simular uma indicação:** o usuário preenche os dados de um indicado
   inventado e vê como cada informação muda a chance de vitória.
 

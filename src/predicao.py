@@ -64,8 +64,12 @@ def carregar_exemplos(ano_minimo=ANO_INICIAL_PAGINA):
 
     Cada exemplo leva junto a lista de todos os indicados da mesma categoria
     naquele ano, com o vencedor marcado, para a página mostrar a disputa.
+    Também diz se a indicação foi usada no TREINO (o modelo já viu) ou no
+    TESTE (o modelo nunca viu), conforme a divisão 80/20 da Fase 1.
     """
     todos = pd.read_csv(PASTA_DADOS_PROCESSADOS / "grammy_features.csv")
+    ids_teste = set(pd.read_csv(PASTA_DADOS_PROCESSADOS / "teste.csv")["nomination_id"])
+    todos["conjunto"] = ["teste" if i in ids_teste else "treino" for i in todos["nomination_id"]]
 
     # Número da cerimônia vem no começo do ID (ex.: "68-AOTY-01" -> 68)
     todos["cerimonia"] = todos["nomination_id"].str.split("-").str[0].astype(int)

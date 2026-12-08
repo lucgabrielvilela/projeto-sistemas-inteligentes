@@ -134,6 +134,7 @@
         ({{ categorias[escolhido.categoria] }} {{ escolhido.ano }}):
         na vida real <strong>{{ '🏆 VENCEU' if escolhido.venceu else '✖ PERDEU' }}</strong>.
         {% if not escolhido.venceu %}Quem venceu foi <strong>{{ escolhido.vencedor }}</strong>.{% endif %}
+        <br>{% if escolhido.conjunto == 'teste' %}<span class="selo-conjunto teste">Teste</span> Indicação que os modelos nunca viram.{% else %}<span class="selo-conjunto treino">Treino</span> Indicação usada no treino dos modelos.{% endif %}
         <br>Acertaram: <strong>{{ resultados | selectattr('acertou') | list | length }} de {{ resultados | length }}</strong> modelos.
       </p>
       {% endif %}
@@ -234,6 +235,13 @@
       botao.disabled = modo === "real" && seletor.value === "";
     }
 
+    // Diz se a indicação foi usada no treino ou no teste (divisão 80/20 da Fase 1)
+    function textoConjunto(conjunto) {
+      return conjunto === "teste"
+        ? `<span class="selo-conjunto teste">Teste</span> Os modelos nunca viram esta indicação: é uma previsão de verdade.`
+        : `<span class="selo-conjunto treino">Treino</span> Os modelos aprenderam com esta indicação, então já viram a resposta.`;
+    }
+
     // Copia os dados da indicação escolhida para o formulário e mostra um resumo
     function carregarExemplo() {
       const e = exemplos[seletor.value];
@@ -255,6 +263,7 @@
 
       resumo.innerHTML = `
         <p>${resultadoReal}</p>
+        <p class="conjunto">${textoConjunto(e.conjunto)}</p>
         <ul class="disputa-mini">${concorrentes}</ul>`;
       resumo.hidden = false;
       atualizarBotao();

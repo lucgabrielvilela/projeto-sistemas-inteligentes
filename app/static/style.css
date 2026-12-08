@@ -112,7 +112,11 @@ button:disabled { background: #cfc7b8; cursor: not-allowed; }
 .selo-real.venceu { background: #b8860b; color: #fff; }
 .selo-real.perdeu { background: #e3ddd1; color: #3d3a35; }
 
-.disputa-mini { list-style: none; margin: 8px 0 0; padding: 0; font-size: 0.82rem; color: #5c574f; columns: 2; column-gap: 18px; }
+.conjunto { font-size: 0.85rem; color: #5c574f; margin: 6px 0 0; }
+.selo-conjunto { display: inline-block; padding: 1px 8px; border-radius: 10px; font-weight: 700; font-size: 0.75rem; margin-right: 4px; }
+.selo-conjunto.teste { background: #2b4a6f; color: #fff; }
+.selo-conjunto.treino { background: #e3ddd1; color: #3d3a35; }
+.disputa-mini {list-style: none; margin: 8px 0 0; padding: 0; font-size: 0.82rem; color: #5c574f; columns: 2; column-gap: 18px; }
 .disputa-mini li { padding: 1px 0; break-inside: avoid; }
 .disputa-mini li.escolhido { color: #1f1d1a; font-weight: 700; }
 
