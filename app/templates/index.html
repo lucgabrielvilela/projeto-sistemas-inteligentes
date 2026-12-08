@@ -140,7 +140,7 @@
       <div class="resultados">
         {% for r in resultados %}
         <div class="resultado {{ 'vence' if r.vence else 'nao-vence' }}">
-          <h3>{{ r.modelo }}{% if r.modelo == 'Random Forest' %} <span class="selo">melhor modelo</span>{% endif %}</h3>
+          <h3>{{ r.modelo }}{% if r.modelo == 'Random Forest' %} <span class="selo">algoritmo extra</span>{% endif %}</h3>
           <p class="veredito">{{ '🏆 Vai vencer' if r.vence else '✖ Não vai vencer' }}</p>
           <div class="barra"><div style="width: {{ r.probabilidade }}%"></div></div>
           <p class="prob">Probabilidade de vencer: {{ r.probabilidade }}%</p>
