@@ -12,6 +12,3 @@ env/
 .idea/
 .DS_Store
 Thumbs.db
-
-# Configuração local do editor
-.claude/

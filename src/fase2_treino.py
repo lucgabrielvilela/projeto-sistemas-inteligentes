@@ -22,6 +22,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
 from sklearn.model_selection import GridSearchCV, StratifiedKFold
+from sklearn.tree import export_text, plot_tree
 
 from src.config import (ALVO, COLUNAS_ENTRADA, PASTA_DADOS_PROCESSADOS, PASTA_FIGURAS,
                         PASTA_MODELOS, PASTA_RELATORIOS, SEMENTE)
@@ -31,7 +32,7 @@ from src.modelos import ARQUIVOS_MODELOS, GRADES, montar_pipeline
 def treinar_modelo(nome, x_treino, y_treino, validacao):
     """Roda a busca de hiperparâmetros de um modelo e devolve a busca já ajustada."""
     busca = GridSearchCV(
-        estimator=montar_pipeline(GRADES[nome]["modelo"]),
+        estimator=montar_pipeline(GRADES[nome]["modelo"], GRADES[nome]["padronizar"]),
         param_grid=GRADES[nome]["parametros"],
         scoring={"f1": "f1", "auc": "roc_auc", "acuracia": "accuracy"},
         refit="f1",                # o melhor modelo é escolhido pelo F1
@@ -70,6 +71,24 @@ def grafico_profundidade_arvore(busca):
     fig.tight_layout()
     fig.savefig(PASTA_FIGURAS / "fase2_arvore_max_depth.png", dpi=120)
     plt.close(fig)
+
+
+def salvar_regras_arvore(modelo):
+    """Desenha a árvore escolhida e salva as regras em texto, nos números originais."""
+    nomes = [n.split("__", 1)[1] for n in modelo.named_steps["preprocessamento"].get_feature_names_out()]
+    arvore = modelo.named_steps["modelo"]
+
+    regras = export_text(arvore, feature_names=nomes, decimals=1)
+    (PASTA_RELATORIOS / "fase2_regras_arvore.txt").write_text(regras, encoding="utf-8")
+
+    fig, ax = plt.subplots(figsize=(20, 8))
+    plot_tree(arvore, feature_names=nomes, class_names=["Não venceu", "Venceu"],
+              filled=True, rounded=True, impurity=False, proportion=True, precision=2, fontsize=9, ax=ax)
+    ax.set_title("Árvore de Decisão escolhida (max_depth = 3)")
+    fig.tight_layout()
+    fig.savefig(PASTA_FIGURAS / "fase2_arvore_desenho.png", dpi=110)
+    plt.close(fig)
+    return regras
 
 
 def grafico_knn(busca):
@@ -118,6 +137,8 @@ def main():
             grafico_knn(busca)
         elif nome == "Árvore de Decisão":
             grafico_profundidade_arvore(busca)
+            print("\nRegras da árvore escolhida:")
+            print(salvar_regras_arvore(busca.best_estimator_))
 
     pd.concat(todas_tabelas).to_csv(PASTA_RELATORIOS / "fase2_todas_variacoes.csv", index=False)
     resumo = pd.DataFrame(melhores)

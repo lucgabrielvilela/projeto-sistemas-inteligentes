@@ -26,6 +26,7 @@ def inicio():
     resultados = None
     dados = {}
     erro = None
+    escolhido = None  # indicação real escolhida (só no modo "real")
 
     if request.method == "POST":
         dados = request.form.to_dict()
@@ -34,12 +35,20 @@ def inicio():
         except (KeyError, ValueError):
             erro = "Preencha todos os campos com números inteiros."
 
+        # No modo real, compara a previsão com o que aconteceu de verdade
+        indice = dados.get("exemplo", "")
+        if resultados and dados.get("modo") == "real" and indice.isdigit() and int(indice) < len(EXEMPLOS):
+            escolhido = EXEMPLOS[int(indice)]
+            for r in resultados:
+                r["acertou"] = r["vence"] == bool(escolhido["venceu"])
+
     return render_template(
         "index.html",
         categorias=NOMES_CATEGORIAS,
         exemplos=EXEMPLOS,
         dados=dados,
         resultados=resultados,
+        escolhido=escolhido,
         erro=erro,
     )
 

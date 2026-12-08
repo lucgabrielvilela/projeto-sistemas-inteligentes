@@ -1,0 +1,22 @@
+|--- posicao_indicacoes_noite <= 1.5
+|   |--- indicacoes_na_noite <= 1.5
+|   |   |--- vitorias_anteriores <= 0.5
+|   |   |   |--- class: 0
+|   |   |--- vitorias_anteriores >  0.5
+|   |   |   |--- class: 1
+|   |--- indicacoes_na_noite >  1.5
+|   |   |--- num_creditos <= 1.5
+|   |   |   |--- class: 1
+|   |   |--- num_creditos >  1.5
+|   |   |   |--- class: 1
+|--- posicao_indicacoes_noite >  1.5
+|   |--- indicacoes_na_noite <= 1.5
+|   |   |--- categoria_AOTY <= 0.5
+|   |   |   |--- class: 0
+|   |   |--- categoria_AOTY >  0.5
+|   |   |   |--- class: 0
+|   |--- indicacoes_na_noite >  1.5
+|   |   |--- posicao_historico <= 2.5
+|   |   |   |--- class: 1
+|   |   |--- posicao_historico >  2.5
+|   |   |   |--- class: 0

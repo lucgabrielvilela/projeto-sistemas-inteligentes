@@ -25,7 +25,7 @@ as da classe "venceu": precisão, recall, F1 e AUC.
 | KNN | K = 3, distância Euclidiana | **0,793** | **0,390** | 0,176 | 0,242 | 0,596 |
 | Árvore de Decisão | max_depth = 3 | 0,653 | 0,290 | **0,582** | 0,387 | 0,685 |
 | Naive Bayes | GaussianNB | 0,707 | 0,274 | 0,341 | 0,304 | 0,618 |
-| **Random Forest (extra)** | max_depth = 5, min_samples_leaf = 10 | 0,696 | 0,323 | 0,560 | **0,410** | **0,693** |
+| **Random Forest (extra)** | max_depth = 5, min_samples_leaf = 5 | 0,698 | 0,323 | 0,549 | **0,407** | **0,688** |
 
 ### Matrizes de confusão
 
@@ -36,7 +36,7 @@ as da classe "venceu": precisão, recall, F1 e AUC.
 | KNN | 368 | 25 | 75 | 16 |
 | Árvore de Decisão | 263 | 130 | 38 | 53 |
 | Naive Bayes | 311 | 82 | 60 | 31 |
-| Random Forest | 286 | 107 | 40 | 51 |
+| Random Forest | 288 | 105 | 41 | 50 |
 
 ## 3. Interpretação
 
@@ -72,6 +72,25 @@ as da classe "venceu": precisão, recall, F1 e AUC.
   porque foi usado `class_weight="balanced"`, que dá mais peso aos vencedores:
   o modelo arrisca mais e troca acurácia por recall.
 
+**Como a árvore escolhida decide** (`reports/fase2_regras_arvore.txt`):
+
+![Desenho da árvore](../reports/figuras/fase2_arvore_desenho.png)
+
+1. A primeira pergunta é: **o artista é o que tem mais indicações na noite
+   entre os rivais da categoria** (`posicao_indicacoes_noite <= 1.5`, ou seja,
+   posição 1)?
+2. Se sim, e ele tem **2 ou mais indicações na noite**, a árvore diz "vence".
+   Se tem só 1, ela diz "vence" apenas se o artista **já ganhou antes**.
+3. Se não é o líder da categoria, só diz "vence" quando ele tem 2 ou mais
+   indicações na noite **e** está entre os 2 com mais indicações na carreira
+   (`posicao_historico <= 2.5`).
+
+As proporções no desenho (`value`) já consideram o `class_weight="balanced"`:
+por isso a raiz aparece com 50% de cada classe, mesmo a base tendo 19% de
+vencedores. A Árvore e a Random Forest usam os números sem padronizar, porque
+árvores só comparam valores e a escala não muda as decisões. Assim as regras
+ficam legíveis.
+
 ### Naive Bayes: a suposição de independência não vale aqui
 - Ficou no meio do caminho (F1 de 0,304, AUC de 0,618).
 - O Naive Bayes supõe que as variáveis são **independentes** entre si. Aqui
@@ -87,8 +106,8 @@ as da classe "venceu": precisão, recall, F1 e AUC.
   treinada com uma amostra diferente das linhas e um subconjunto das colunas, e
   a resposta final é a **votação** entre elas. Como os erros de uma árvore são
   compensados pelas outras, ela sofre menos overfitting que uma árvore sozinha.
-- Teve o **melhor F1 (0,410)** e a **melhor AUC (0,693)**. Encontrou 51 dos 91
-  vencedores com menos alarmes falsos que a árvore (107 contra 130).
+- Teve o **melhor F1 (0,407)** e a **melhor AUC (0,688)**. Encontrou 50 dos 91
+  vencedores com menos alarmes falsos que a árvore (105 contra 130).
 - **Precisão de 0,32:** quando ela diz "vai vencer", acerta cerca de 1 em cada
   3. Parece pouco, mas escolher um indicado ao acaso acerta só 1 em cada 5
   (18,8%). É cerca de **1,7 vez melhor que o acaso**.
@@ -115,7 +134,7 @@ separação **moderado**.
 
 ## 4. Conclusão
 
-- **Melhor modelo: Random Forest** (F1 de 0,410, AUC de 0,693). Entre os
+- **Melhor modelo: Random Forest** (F1 de 0,407, AUC de 0,688). Entre os
   algoritmos vistos em sala, o melhor foi a **Árvore de Decisão** com
   max_depth = 3.
 - **A acurácia sozinha engana:** o modelo mais "acurado" (KNN) é o que menos

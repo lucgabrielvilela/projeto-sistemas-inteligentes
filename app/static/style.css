@@ -31,8 +31,7 @@ select, input[type="number"] {
   background: #fff;
 }
 
-.grade { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 18px; }
-.campo.largo { grid-column: 1 / -1; }
+.grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px 18px; align-items: end; }
 .checkbox { display: flex; align-items: center; gap: 8px; }
 .checkbox label { margin: 0; font-weight: 500; }
 
@@ -80,3 +79,70 @@ footer { text-align: center; font-size: 0.8rem; color: #8a847a; margin-top: 24px
 @media (max-width: 640px) {
   .grade, .resultados { grid-template-columns: 1fr; }
 }
+
+/* Abas: indicação real x simulação */
+.abas { display: flex; gap: 8px; margin-bottom: 18px; border-bottom: 2px solid #eee8dc; }
+.aba {
+  margin: 0 0 -2px;
+  padding: 10px 18px;
+  background: none;
+  color: #5c574f;
+  border: none;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  font-weight: 600;
+}
+.aba:hover { background: #f4f1ea; }
+.aba.ativa { color: #8a6508; border-bottom-color: #b8860b; }
+
+.ajuda { margin: 0 0 14px; color: #5c574f; font-size: 0.92rem; }
+
+.resumo { margin-top: 14px; background: #f4f1ea; border-radius: 8px; padding: 12px 16px; }
+.resumo p { margin: 0 0 6px; }
+.resumo ul { margin: 0; padding-left: 20px; color: #3d3a35; }
+
+fieldset { border: 1px solid #e3ddd1; border-radius: 10px; padding: 12px 16px 16px; margin: 0 0 14px; }
+legend { padding: 0 6px; font-weight: 700; color: #8a6508; }
+.dica { font-weight: 400; color: #8a847a; font-size: 0.85rem; }
+
+button:disabled { background: #cfc7b8; cursor: not-allowed; }
+
+/* Resultado real e tabela da disputa */
+.selo-real { display: inline-block; padding: 3px 10px; border-radius: 12px; font-weight: 700; font-size: 0.85rem; margin-right: 6px; }
+.selo-real.venceu { background: #b8860b; color: #fff; }
+.selo-real.perdeu { background: #e3ddd1; color: #3d3a35; }
+
+.disputa-mini { list-style: none; margin: 8px 0 0; padding: 0; font-size: 0.82rem; color: #5c574f; columns: 2; column-gap: 18px; }
+.disputa-mini li { padding: 1px 0; break-inside: avoid; }
+.disputa-mini li.escolhido { color: #1f1d1a; font-weight: 700; }
+
+.real-venceu { border-left: 6px solid #b8860b; }
+.real-perdeu { border-left: 6px solid #9e9a92; }
+
+.acerto { margin: 8px 0 0; font-weight: 700; font-size: 0.9rem; }
+.acerto.acertou { color: #2e7d32; }
+.acerto.errou { color: #b3261e; }
+
+.grade-3 { grid-template-columns: 1fr 1.4fr 2fr; }
+select:disabled { background: #f4f1ea; color: #9e9a92; }
+
+/* Animação de carregamento ao clicar em Prever */
+.acoes { display: flex; align-items: center; gap: 14px; margin-top: 18px; }
+.acoes button { margin-top: 0; }
+.carregando { display: inline-flex; align-items: center; gap: 8px; color: #8a6508; font-size: 0.9rem; font-weight: 600; }
+.carregando[hidden] { display: none; }
+.spinner {
+  width: 16px; height: 16px;
+  border: 3px solid #eee8dc; border-top-color: #b8860b; border-radius: 50%;
+  animation: girar 0.7s linear infinite;
+}
+@keyframes girar { to { transform: rotate(360deg); } }
+
+/* Resultado aparecendo suave */
+#previsao { animation: aparecer 0.4s ease-out; }
+@keyframes aparecer { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* Explicações de cada modelo */
+.titulo-explicacoes { margin: 20px 0 8px; font-size: 1rem; }
+.explicacoes { margin: 0; padding-left: 18px; font-size: 0.85rem; color: #3d3a35; }
+.explicacoes li { margin-bottom: 6px; }

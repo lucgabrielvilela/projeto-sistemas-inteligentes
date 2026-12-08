@@ -2,7 +2,7 @@
 
 Trabalho da disciplina de Sistemas Inteligentes (Aprendizagem de Máquina).
 
-**Autor:** Lucas Gabriel Silvilela
+**Autor:** Lucas Vilela
 
 ## Tema: "Esse indicado vai ganhar o Grammy?"
 
@@ -35,23 +35,51 @@ categorias de álbum por gênero), com vencedores e não vencedores.
 
 ## Estrutura do projeto
 
+O código de treino (`src/`) fica separado da interface (`app/`).
+
 ```
-data/raw/          base original baixada do Kaggle
-data/processed/    base com as variáveis criadas e a divisão treino/teste
-src/config.py      caminhos e constantes
-src/dados.py       carregamento, limpeza e criação das variáveis
-src/preprocessamento.py   One-Hot Encoding e padronização
-src/fase1_preprocessamento.py   Fase 1: análise exploratória e pré-processamento
-src/modelos.py     modelos e variações de hiperparâmetros
-src/fase2_treino.py   Fase 2: treino com validação cruzada
-models/            modelos treinados (.joblib)
-src/fase3_avaliacao.py   Fase 3: métricas no conjunto de teste
-reports/           tabelas de resultados (.csv) e gráficos
-docs/analise_resultados.md   interpretação dos resultados
-src/predicao.py    carrega os modelos treinados e faz a previsão
-app/               Fase 4: página web (Flask), separada do treino
-reports/figuras/   gráficos gerados
+data/
+  raw/                     base original do Kaggle (nominations.csv e credits.csv)
+  processed/               base com as variáveis criadas e a divisão treino/teste
+
+src/
+  config.py                caminhos, constantes e lista de variáveis
+  dados.py                 Fase 1: carregamento, limpeza e criação das variáveis
+  preprocessamento.py      Fase 1: One-Hot Encoding e padronização
+  fase1_preprocessamento.py   roda a Fase 1 (análise exploratória e divisão 80/20)
+  modelos.py               Fase 2: os 4 modelos e as variações testadas
+  fase2_treino.py          roda a Fase 2 (validação cruzada e escolha dos parâmetros)
+  fase3_avaliacao.py       roda a Fase 3 (métricas no conjunto de teste)
+  predicao.py              Fase 4: carrega os modelos treinados e faz a previsão
+  explicacao.py            Fase 4: explica por que cada modelo decidiu
+
+app/                       Fase 4: página web (Flask)
+  app.py                   rotas da página
+  templates/index.html     página
+  static/style.css         visual
+
+models/                    modelos treinados (.joblib), gerados na Fase 2
+reports/                   tabelas de resultados (.csv) e regras da árvore
+reports/figuras/           gráficos das Fases 1, 2 e 3
+docs/analise_resultados.md interpretação dos resultados (Fase 3)
 ```
+
+## Requisitos do enunciado
+
+| Pedido | Onde está |
+|---|---|
+| Limpeza (nulos e duplicados) | `src/dados.py`, função `limpar_indicacoes` |
+| Conversão de categóricas (One-Hot) | `src/preprocessamento.py` |
+| Normalização/padronização | `src/preprocessamento.py` (`StandardScaler`) |
+| Divisão treino/teste 80/20 | `src/fase1_preprocessamento.py` |
+| KNN com K = 3, 5, 7 e distâncias Euclidiana e Manhattan | `src/modelos.py`, gráfico `fase2_knn_k_distancia.png` |
+| Árvore de Decisão variando `max_depth` (overfitting) | `src/modelos.py`, gráfico `fase2_arvore_max_depth.png` |
+| Naive Bayes na variante correta (GaussianNB) | `src/modelos.py` |
+| Matriz de confusão de cada modelo | `fase3_matrizes_confusao.png` |
+| Acurácia, Precisão, Recall, F1 e AUC | `src/fase3_avaliacao.py`, `reports/fase3_metricas_teste.csv` |
+| Interpretação dos resultados | `docs/analise_resultados.md` |
+| Página web com predição em tempo real | `app/` |
+| Extra: algoritmo não visto em sala (Random Forest) | `src/modelos.py` e `docs/analise_resultados.md` |
 
 ## Como rodar
 
@@ -73,13 +101,20 @@ python -m app.app      # página web em http://127.0.0.1:5000
 | KNN (K=3, Euclidiana) | 0,793 | 0,390 | 0,176 | 0,242 | 0,596 |
 | Árvore de Decisão (max_depth=3) | 0,653 | 0,290 | 0,582 | 0,387 | 0,685 |
 | Naive Bayes (Gaussiano) | 0,707 | 0,274 | 0,341 | 0,304 | 0,618 |
-| **Random Forest (extra)** | 0,696 | 0,323 | 0,560 | **0,410** | **0,693** |
+| **Random Forest (extra)** | 0,698 | 0,323 | 0,549 | **0,407** | **0,688** |
 
 ## Página web (Fase 4)
 
-O usuário informa os dados de uma indicação (ou carrega uma indicação real
-de 2024 a 2026 do conjunto de teste) e recebe, em tempo real, a previsão e a
-probabilidade de vitória dos quatro modelos. A página só carrega os modelos
+A página tem duas abas:
+
+- **Indicação real:** o usuário escolhe ano, categoria e indicado entre todas
+  as indicações de 2024 a 2026, vê a disputa completa com o vencedor real e
+  confere se cada modelo acertou.
+- **Simular uma indicação:** o usuário preenche os dados de um indicado
+  inventado e vê como cada informação muda a chance de vitória.
+
+Nos dois casos ele recebe, em tempo real, a previsão e a probabilidade de
+vitória dos quatro modelos. A página só carrega os modelos
 já treinados (`models/*.joblib`): nenhum treino acontece na interface.
 
 A interpretação completa está em [docs/analise_resultados.md](docs/analise_resultados.md).

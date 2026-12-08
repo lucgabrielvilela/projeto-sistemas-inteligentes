@@ -7,7 +7,8 @@ Fase 2 e faz a previsão. Assim a interface fica separada do treino.
 import joblib
 import pandas as pd
 
-from src.config import COLUNAS_ENTRADA, PASTA_DADOS_PROCESSADOS, PASTA_MODELOS
+from src.config import COLUNAS_ENTRADA, NOMES_CATEGORIAS, PASTA_DADOS_PROCESSADOS, PASTA_MODELOS
+from src.explicacao import EXPLICADORES
 from src.modelos import ARQUIVOS_MODELOS
 
 
@@ -37,7 +38,7 @@ def montar_entrada(dados):
 
 
 def prever(modelos, dados):
-    """Devolve, para cada modelo, se vence e a probabilidade de vencer."""
+    """Devolve, para cada modelo, se vence, a probabilidade e uma explicação curta."""
     entrada = montar_entrada(dados)
     resultados = []
     for nome, modelo in modelos.items():
@@ -46,16 +47,43 @@ def prever(modelos, dados):
             "modelo": nome,
             "vence": bool(modelo.predict(entrada)[0]),
             "probabilidade": round(probabilidade * 100, 1),
+            "explicacao": EXPLICADORES[nome](modelo, entrada),
         })
     return resultados
 
 
 def carregar_exemplos(ano_minimo=2024):
-    """Indicações reais recentes do conjunto de TESTE, para preencher o formulário.
+    """TODAS as indicações reais a partir de ano_minimo, para a página web.
 
-    São do teste de propósito: os modelos nunca viram essas linhas no treino.
+    Cada exemplo leva junto a lista de todos os indicados da mesma categoria
+    naquele ano, com o vencedor marcado, para a página mostrar a disputa.
     """
-    teste = pd.read_csv(PASTA_DADOS_PROCESSADOS / "teste.csv")
-    recentes = teste[teste["ano"] >= ano_minimo].sort_values(["ano", "categoria"], ascending=[False, True])
-    recentes = recentes.fillna({"work_title": ""})
-    return recentes.to_dict(orient="records")
+    todos = pd.read_csv(PASTA_DADOS_PROCESSADOS / "grammy_features.csv")
+
+    # Número da cerimônia vem no começo do ID (ex.: "68-AOTY-01" -> 68)
+    todos["cerimonia"] = todos["nomination_id"].str.split("-").str[0].astype(int)
+    todos["work_title"] = todos["work_title"].fillna("")
+
+    # Ordem: ano mais recente primeiro, categorias na ordem do config,
+    # e dentro da categoria o vencedor primeiro
+    ordem_categoria = {codigo: i for i, codigo in enumerate(NOMES_CATEGORIAS)}
+    recentes = todos[todos["ano"] >= ano_minimo].copy()
+    recentes["ordem_categoria"] = recentes["categoria"].map(ordem_categoria)
+    recentes = recentes.sort_values(["ano", "ordem_categoria", "venceu", "indicacoes_na_noite"],
+                                    ascending=[False, True, False, False])
+
+    colunas_rival = ["nomination_id", "performing_artists", "work_title", "indicacoes_anteriores",
+                     "vitorias_anteriores", "indicacoes_na_noite", "venceu"]
+    exemplos = []
+    for exemplo in recentes.drop(columns="ordem_categoria").to_dict(orient="records"):
+        disputa = recentes[(recentes["cerimonia"] == exemplo["cerimonia"]) &
+                           (recentes["categoria"] == exemplo["categoria"])]
+        exemplo["rivais"] = disputa[colunas_rival].to_dict(orient="records")
+        vencedores = disputa[disputa["venceu"] == 1]
+        exemplo["vencedor"] = " e ".join(
+            f"{v.performing_artists}" + (f" — {v.work_title}" if v.work_title else "")
+            for v in vencedores.itertuples()
+        )
+        exemplos.append(exemplo)
+    return exemplos
+
