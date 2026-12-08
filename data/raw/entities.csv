@@ -1,0 +1,2167 @@
+entity_id,wikipedia_title,entity_kind,wikidata_classes,credited_names,nominations,wins,first_ceremony,last_ceremony
+Q261,Linkin Park,group,musical group,Linkin Park,3,0,44,68
+Q303,Elvis Presley,person,human,Elvis Presley,2,0,2,3
+Q392,Bob Dylan,person,human,Bob Dylan | Jack Frost,3,2,15,44
+Q396,U2,group,musical group,U2,17,9,30,57
+Q633,Neil Young,person,human,Neil Young,9,0,36,56
+Q636,Kate Bush,person,human,Kate Bush,1,0,33,33
+Q689,Bastille (band),group,musical group,Bastille,1,0,57,57
+Q714,Stevie Wonder,person,human,Stevie Wonder,11,4,16,48
+Q1203,John Lennon,person,human,John Lennon,7,2,7,24
+Q1225,Bruce Springsteen,person,human,Bruce Springsteen,11,2,27,55
+Q1276,Leonard Cohen,person,human,Leonard Cohen,1,1,50,50
+Q1299,The Beatles,group,musical group,The Beatles,17,4,7,67
+Q1450,Bruno Mars,person,human,Bruno Mars,19,8,53,68
+Q1514,Janis Joplin,person,human,Janis Joplin,1,0,14,14
+Q1545,Cyndi Lauper,person,human,Cyndi Lauper,5,1,27,51
+Q1744,Madonna,person,human,Madonna,7,2,38,49
+Q1768,Ella Fitzgerald,person,human,Ella Fitzgerald,2,0,1,3
+Q1779,Louis Armstrong,person,human,Louis Armstrong,2,1,7,7
+Q2306,Pink Floyd,group,rock band,Pink Floyd,1,0,23,23
+Q2331,Led Zeppelin,group,musical group | rock band,Led Zeppelin,2,1,12,56
+Q2599,Paul McCartney,person,human,Paul McCartney,16,1,7,67
+Q2632,Ringo Starr,person,human,Ringo Starr,1,1,15,15
+Q2643,George Harrison,person,human,George Harrison | Nelson Wilbury,5,1,14,46
+Q2808,Elton John,person,human,Elton John,11,1,13,64
+Q2831,Michael Jackson,person,human,Michael Jackson,9,3,26,38
+Q4028,Paul Simon,person,human,Paul Simon,11,5,11,43
+Q4039,Art Garfunkel,person,human,Art Garfunkel,1,1,13,13
+Q4042,CeeLo Green,person,human,Cee Lo Green | CeeLo Green,4,0,53,54
+Q4070,Kim Carnes,person,human,Kim Carnes,4,2,24,26
+Q4235,Miley Cyrus,person,human,Miley Cyrus,7,1,57,68
+Q4636,Barbra Streisand,person,human,Barbra Streisand,17,3,6,29
+Q5105,Celine Dion,person,human,Celine Dion,9,4,35,41
+Q5383,David Bowie,person,human,David Bowie,4,1,26,59
+Q5608,Eminem,person,human,Eminem | Marshall Mathers,17,6,42,67
+Q6060,50 Cent,person,human,50 Cent,3,0,46,48
+Q6078,Dr. Dre,person,human,Dr. Dre,7,0,43,58
+Q6096,Snoop Dogg,person,human,Snoop Dogg,2,0,53,58
+Q6107,Tupac Shakur,person,human,2Pac,2,0,38,39
+Q7542,Prince (musician),person,human,Prince,6,0,27,49
+Q8298,David Guetta,person,human,David Guetta,4,0,52,54
+Q9619,Tame Impala,group,musical group,Tame Impala,3,0,56,63
+Q10708,Red Hot Chili Peppers,group,musical group,Red Hot Chili Peppers,4,1,42,54
+Q11036,The Rolling Stones,group,band | musical group,The Rolling Stones,5,2,21,67
+Q11617,Aaliyah,person,human,Aaliyah,1,0,44,44
+Q11637,Judy Garland,person,human,Judy Garland,1,1,4,4
+Q11647,Nine Inch Nails,group,musical group,Nine Inch Nails,3,0,37,56
+Q11649,Nirvana (band),group,musical group | rock band,Nirvana,3,1,34,38
+Q11901,Beck,person,human,Beck,12,5,39,63
+Q11975,Britney Spears,person,human,Britney Spears,3,0,42,45
+Q11998,Kylie Minogue,person,human,Kylie Minogue,1,0,51,51
+Q12003,Cher,person,human,Cher,2,0,42,42
+Q14045,Moby,person,human,Moby,2,0,42,51
+Q14313,Pharrell Williams,person,human,Pharrell | Pharrell Williams,13,2,49,68
+Q14528,Fine Young Cannibals,group,musical group,Fine Young Cannibals,2,0,32,32
+Q15615,Lil Wayne,person,human,Dwayne Carter | Lil Wayne,6,1,50,65
+Q15897,Amy Winehouse,person,human,Amy Winehouse,5,4,50,50
+Q15920,Metallica,group,musical group,Metallica,3,0,51,66
+Q15935,Kanye West,person,human,Kanye West,23,4,47,64
+Q16414,Death Cab for Cutie,group,musical group,Death Cab for Cutie,5,0,48,58
+Q17140,Backstreet Boys,group,musical group,Backstreet Boys,5,0,41,42
+Q18233,ABBA,group,musical group | organization | quartet | vocal-musical ensemble,ABBA,4,0,64,65
+Q19004,Skrillex,person,human,Skrillex,8,2,54,68
+Q19848,Lady Gaga,person,human,Lady Gaga,20,3,52,68
+Q21088,Zedd,person,human,Anton Zaslavski | Zedd,3,0,61,67
+Q21089,Martin Kierszenbaum,person,human,Martin Kierszenbaum,1,0,52,52
+Q22151,Muse (band),group,rock band,Muse,3,2,53,58
+Q23215,Adele,person,human,Adele | Adele Adkins,15,9,51,65
+Q25554,Marcus Mumford,person,human,Marcus Mumford,1,0,54,54
+Q26695,Lionel Richie,person,human,Lionel Richie,11,2,21,49
+Q26876,Taylor Swift,person,human,Taylor Swift,28,6,50,67
+Q27593,AC/DC,group,musical group,AC/DC,2,0,52,64
+Q28974,"Earth, Wind & Fire",group,musical group,"Earth, Wind & Fire",3,0,22,48
+Q30449,Avril Lavigne,person,human,Avril Lavigne,4,0,45,46
+Q30587,Stan Getz,person,human,Stan Getz,4,2,5,7
+Q31013,Patti LaBelle,person,human,Patti LaBelle,1,0,40,40
+Q33124,Jimmy Van Heusen,person,human,Jimmy Van Heusen,4,0,2,8
+Q33240,Drake (musician),person,human,Aubrey Drake Graham | Aubrey Graham | Drake,17,1,53,66
+Q33605,Kesha,person,human,Kesha,1,0,60,60
+Q34086,Justin Bieber,person,human,Justin Bieber,14,0,53,68
+Q34389,Whitney Houston,person,human,Whitney Houston,9,2,28,42
+Q36153,Beyoncé,person,human,Beyoncé | Beyoncé Knowles,22,3,43,67
+Q36290,Diana Ross,person,human,Diana Ross,2,0,24,24
+Q36844,Rihanna,person,human,Rihanna,10,0,50,59
+Q37150,Lana Del Rey,person,human,Lana Del Rey,8,0,56,66
+Q37615,Luciano Pavarotti,person,human,Luciano Pavarotti,2,0,37,37
+Q38222,George Lucas,person,human,George Lucas,1,0,20,20
+Q38875,Yasiin Bey,person,human,Mos Def,2,0,50,52
+Q39639,Brad Paisley,person,human,Brad Paisley,1,0,43,43
+Q40912,Frank Sinatra,person,human,Frank Sinatra,22,4,1,23
+Q41076,Mariah Carey,person,human,Mariah Carey,10,1,33,48
+Q41173,Demi Lovato,person,human,Demi Lovato,1,0,59,59
+Q41594,Christina Aguilera,person,human,Christina Aguilera,4,1,42,49
+Q42025,Q-Tip (musician),person,human,Q-Tip,1,0,52,52
+Q42402,Andrea Bocelli,person,human,Andrea Bocelli,1,0,41,41
+Q42455,Björk,person,human,Björk,9,0,38,65
+Q42493,Katy Perry,person,human,Katy Perry,5,0,53,57
+Q42775,Johnny Cash,person,human,Johnny Cash,2,0,12,12
+Q43259,No Doubt,group,musical group,No Doubt,5,0,39,45
+Q43432,Justin Timberlake,person,human | trademark,Justin Timberlake,9,1,46,57
+Q44190,Radiohead,group,musical group,Radiohead,11,3,40,59
+Q44709,Jean-Jacques Goldman,person,human,Jean-Jacques Goldman,1,1,39,39
+Q44857,John Legend,person,human,John Legend | John Stephens,8,4,48,65
+Q44892,Kraftwerk,group,musical group,Kraftwerk,2,1,48,60
+Q45188,Coldplay,group,musical group,Coldplay,14,5,44,65
+Q45667,B.o.B,person,human,B.o.B,3,0,53,54
+Q45752,LCD Soundsystem,group,musical group,LCD Soundsystem,3,0,48,60
+Q47447,Ed Sheeran,person,human,Ed Sheeran,13,2,55,66
+Q47670,Black Sabbath,group,heavy metal band,Black Sabbath,1,0,56,56
+Q47871,Green Day,group,musical group,Green Day,8,4,37,67
+Q47996,Alt-J,group,musical group,Alt-J,1,0,57,57
+Q48187,Eric Clapton,person,human,Eric Clapton,9,6,15,52
+Q48959,Labrinth,person,human,Labrinth,1,0,58,58
+Q48978,LMFAO,group,male duo | musical duo,LMFAO,1,0,52,52
+Q48995,"Blood, Sweat & Tears",group,musical group,"Blood, Sweat & Tears",3,1,12,12
+Q49009,Deadmau5,person,human,Deadmau5,4,0,54,66
+Q49319,Aloe Blacc,person,human,Aloe Blacc,1,0,57,57
+Q49724,Hoobastank,group,musical group,Douglas Robb | Hoobastank,2,0,47,47
+Q50037,Culture Club,group,musical group,Culture Club,1,1,26,26
+Q50040,Dire Straits,group,musical group,Dire Straits,4,0,22,28
+Q50975,The Crystal Method,group,male duo | musical duo | solo musical project,The Crystal Method,2,0,47,52
+Q52440,LL Cool J,person,human,LL Cool J,2,0,39,47
+Q52463,Wu-Tang Clan,group,hip-hop collective | musical group,Wu-Tang Clan,1,0,40,40
+Q52583,Carly Rae Jepsen,person,human,Carly Rae Jepsen,1,0,55,55
+Q54868,Noah Cyrus,person,human,Noah Cyrus,1,0,63,63
+Q57339,Don McLean,person,human,Don McLean,3,0,15,15
+Q58391,The Shins,group,musical group,The Shins,1,0,50,50
+Q58608,Arcade Fire,group,musical group,Arcade Fire,7,1,48,65
+Q58735,Lily Allen,person,human,Lily Allen,1,0,50,50
+Q59185,Busta Rhymes,person,human,Busta Rhymes,2,0,42,51
+Q61113,Foster the People,group,musical group,Foster the People,1,0,54,54
+Q62766,Jay-Z,person,human,Jay-Z | S. Carter | Shawn Carter,27,2,41,67
+Q68061,Cage the Elephant,group,musical group,Cage the Elephant,3,2,57,62
+Q72092,Rage Against the Machine,group,musical group,Rage Against the Machine,1,0,43,43
+Q72096,Chet Atkins,person,human,Chet Atkins,1,0,8,8
+Q72720,Meshell Ndegeocello,person,human,Me'Shell NdegéOcello,2,0,37,39
+Q73463,Miguel (singer),person,human,Miguel | Miguel Pimentel,2,0,55,57
+Q73597,Frankie Goes to Hollywood,group,musical group,Frankie Goes to Hollywood,1,0,27,27
+Q77034,Paul van Dyk,person,human,Paul van Dyk,1,0,47,47
+Q77112,David Foster,person,human,David Foster,9,5,22,39
+Q78602,Erich Leinsdorf,person,human,Erich Leinsdorf,1,0,3,3
+Q80424,Nelly Furtado,person,human,Nelly Furtado,3,0,44,44
+Q80805,DJ Khaled,person,human,DJ Khaled | Khaled Khaled,5,0,59,65
+Q80938,John Travolta,person,human,John Travolta,1,0,21,21
+Q81637,Calvin Harris,person,human,Calvin Harris,1,0,56,56
+Q83287,Selena Gomez,person,human,Selena Gomez,1,0,65,65
+Q83338,Robin Williams,person,human,Robin Williams,1,0,22,22
+Q83493,Susan Boyle,person,human,Susan Boyle,1,0,53,53
+Q103774,Ravi Shankar,person,human,Ravi Shankar,1,1,15,15
+Q104326,Jean-Michel Jarre,person,human,Jean-Michel Jarre,1,0,59,59
+Q105460,John Denver,person,human,John Denver,1,0,17,17
+Q105487,Maurice Jarre,person,human,Maurice Jarre,2,0,9,9
+Q105875,Herbie Hancock,person,human,Herbie Hancock,1,1,50,50
+Q106221,James Horner,person,human,James Horner,3,3,30,41
+Q106567,Toby Gad,person,human,Toby Gad,1,0,52,52
+Q106648,Fleetwood Mac,group,musical group,Fleetwood Mac,2,1,20,40
+Q106775,Richard Harris,person,human,Richard Harris,1,0,11,11
+Q108597,Dave Brubeck,person,human,The Dave Brubeck Quartet,1,0,4,4
+Q110919,Gerry Rafferty,person,human,Gerry Rafferty,1,0,21,21
+Q111074,John Barry (composer),person,human,John Barry,1,0,9,9
+Q117012,Yoko Ono,person,human,Yoko Ono,2,1,24,24
+Q117139,Wiz Khalifa,person,human,Cameron Thomaz | Wiz Khalifa,2,0,57,58
+Q117522,Groove Armada,group,musical group,Groove Armada,1,0,53,53
+Q120533,LeAnn Rimes,person,human,LeAnn Rimes,3,1,39,40
+Q121507,Alicia Keys,person,human,Alicia Keys,12,5,44,64
+Q124890,Sviatoslav Richter,person,human,Sviatoslav Richter,1,0,3,3
+Q125121,Aretha Franklin,person,human,Aretha Franklin,2,0,41,46
+Q126826,Aerosmith,group,musical group | rock band,Aerosmith,3,0,40,44
+Q126852,America (band),group,musical group,America,1,1,15,15
+Q126927,Mase,person,human,Mase,1,0,41,41
+Q128121,Mick Jagger,person,human,Mick Jagger,1,0,21,21
+Q128799,Ricky Martin,person,human,Ricky Martin,3,0,42,42
+Q129668,2 Chainz,person,human,2 Chainz,1,0,55,55
+Q130311,George Michael,person,human,George Michael,1,1,31,31
+Q130742,Alanis Morissette,person,human,Alanis Morissette,5,2,38,39
+Q130798,Kendrick Lamar,person,human,Kendrick Duckworth | Kendrick Lamar,23,7,56,68
+Q130799,James Blunt,person,human,James Blunt,4,0,49,49
+Q130853,Plácido Domingo,person,human,Plácido Domingo,2,0,37,37
+Q131285,John Williams,person,human,John Williams,1,0,20,20
+Q131324,Janet Jackson,person,human,Janet Jackson,3,0,29,44
+Q131433,Shania Twain,person,human,Shania Twain,5,0,38,42
+Q131814,Tina Turner,person,human,Tina Turner,4,3,27,50
+Q132443,Ron Dante,person,human,Ron Dante,3,0,18,21
+Q133151,Ozzy Osbourne,person,human,Ozzy Osbourne,1,1,65,65
+Q133405,Bee Gees,group,musical group | musical trio | sibling musical trio | sibling trio,Bee Gees,3,1,21,21
+Q134233,Jonas Brothers,group,musical group,Jonas Brothers,1,0,51,51
+Q134541,Black Eyed Peas,group,musical group,Black Eyed Peas | The Black Eyed Peas,5,1,46,52
+Q134969,R.E.M.,group,rock band,R.E.M | R.E.M.,8,1,34,39
+Q137042,Nat King Cole,person,human,Nat King Cole,5,2,3,34
+Q139121,Flying Lotus,person,human,Flying Lotus,1,0,58,58
+Q139154,Zac Brown Band,group,musical group,Zac Brown Band,1,1,52,52
+Q140052,Zadie Smith,person,human,Zadie Smith,1,1,64,64
+Q142636,The Chicks,group,musical group | vocal group,Dixie Chicks,6,3,41,49
+Q142701,Pearl Jam,group,rock band,Pearl Jam,5,0,37,67
+Q144622,Phil Collins,person,human,Phil Collins,5,2,27,33
+Q146256,Miriam Makeba,person,human,Miriam Makeba,1,0,3,3
+Q151231,Annie Lennox,person,human,Annie Lennox,3,0,35,46
+Q151304,Jack Antonoff,person,human,Jack Antonoff,23,5,55,68
+Q151634,Ace of Base,group,musical group,Ace of Base,2,0,37,37
+Q151892,Ariana Grande,person,human,Ariana Grande,9,1,57,67
+Q152330,James Fauntleroy,person,human,James Fauntleroy,5,2,57,67
+Q152453,Keri Hilson,person,human,Keri Hilson,1,0,52,52
+Q152632,Jay Rock,person,human,Jay Rock,1,0,56,56
+Q152929,Meat Loaf,person,human,Meat Loaf,1,0,36,36
+Q153056,Destiny's Child,group,musical group,Destiny's Child,3,0,43,44
+Q153172,Vangelis,person,human,Vangelis,1,0,25,25
+Q153579,Stephen Sondheim,person,human,Stephen Sondheim,2,1,2,18
+Q154454,NSYNC,group,boy band,*NSYNC | NSYNC,3,0,43,44
+Q155079,Missy Elliott,person,human,Missy Elliott,5,0,40,48
+Q155412,Toni Braxton,person,human,Toni Braxton,5,2,36,61
+Q155700,Chris Brown,person,human,Chris Brown,6,2,49,67
+Q155712,André Previn,person,human,André Previn,2,0,2,2
+Q155805,London Symphony Orchestra,group,exempt charity | nonprofit organization | symphony orchestra,London Symphony Orchestra,1,0,20,20
+Q155879,Diana Krall,person,human,Diana Krall,2,0,42,50
+Q156300,Michael Kamen,person,human,Michael Kamen,1,0,34,34
+Q156305,A-ha,group,musical group,A-ha,1,0,28,28
+Q157635,Zubin Mehta,person,human,Zubin Mehta,2,0,37,37
+Q158175,Kid Rock,person,human,Kid Rock,2,0,42,51
+Q159329,Fugees,group,musical group,Fugees | The Fugees,2,1,39,39
+Q160009,Pink (singer),person,human,Pink,6,0,45,61
+Q161819,Julie Andrews,person,human,Julie Andrews,1,0,8,8
+Q161877,Ashanti (singer),person,human,Ashanti,1,0,45,45
+Q162202,Nicki Minaj,person,human,Nicki Minaj,4,0,54,58
+Q162629,Simon Cowell,person,human,Simon Cowell,1,0,51,51
+Q162667,Glen Campbell,person,human,Glen Campbell,8,1,10,20
+Q163593,Lynn Anderson,person,human,Lynn Anderson,1,0,14,14
+Q164060,Brandi Carlile,person,human,Brandi Carlile,9,0,61,65
+Q165911,Usher (musician),person,human,Usher,4,0,47,67
+Q167635,"Tyler, the Creator",person,human,"Tyler, the Creator",6,2,60,68
+Q168633,Schoolboy Q,person,human,ScHoolboy Q | Schoolboy Q,3,0,56,59
+Q169316,Plain White T's,group,musical group,Plain White T's | Tom Higgenson,1,0,50,50
+Q170599,Arctic Monkeys,group,musical group,Arctic Monkeys,3,0,49,66
+Q171905,Jamie Foxx,person,human,Jamie Foxx,1,0,49,49
+Q172186,Rival Sons,group,rock band,Rival Sons,1,0,62,62
+Q173180,Franz Ferdinand (band),group,musical group,Franz Ferdinand,2,0,47,48
+Q174547,Al Jarreau,person,human,Al Jarreau,1,0,24,24
+Q174817,Soundgarden,group,rock band,Soundgarden,1,0,37,37
+Q175078,Betty Comden,person,human,Betty Comden,1,0,4,4
+Q175195,Peter Gabriel,person,human,Peter Gabriel,3,0,29,29
+Q175907,Adam Clayton,person,human,Adam Clayton,4,2,30,48
+Q176430,The Presidents of the United States of America (band),group,musical group,The Presidents of the United States of America,1,0,38,38
+Q176457,Supertramp,group,musical group,Supertramp,1,0,22,22
+Q176537,Andy Gibb,person,human,Andy Gibb,1,0,20,20
+Q178095,The Police,group,rock band,The Police,3,1,26,26
+Q178134,The Isley Brothers,group,musical group,The Isley Brothers,1,0,46,46
+Q178517,David Gilmour,person,human,David Gilmour,1,0,23,23
+Q178549,Counting Crows,group,musical group,Counting Crows,1,0,37,37
+Q179157,The Notorious B.I.G.,person,human,The Notorious B.I.G.,1,0,40,40
+Q179257,Timbaland,person,human,Timbaland,6,0,46,57
+Q179593,Danja (music producer),person,human,Danja | Nate (Danja) Hills,2,0,49,50
+Q179682,Björn Ulvaeus,person,human,Björn Ulvaeus,2,0,64,65
+Q180004,Fergie (singer),person,human,Fergie | Stacy Ferguson,1,0,54,54
+Q180453,Dolly Parton,person,human,Dolly Parton,2,0,24,30
+Q180850,Tom Jones (singer),person,human,Tom Jones,1,1,8,8
+Q180861,Roger Waters,person,human,Roger Waters,1,0,23,23
+Q180975,Andrew Lloyd Webber,person,human,Andrew Lloyd Webber,2,0,14,15
+Q181484,Sia,person,human,Sia | Sia Furler,4,0,57,59
+Q181683,Carly Simon,person,human,Carly Simon,4,1,14,20
+Q182223,Maroon 5,group,musical group,Maroon 5,3,1,47,55
+Q182556,Rich Harrison,person,human,Rich Harrison,2,0,46,47
+Q182665,Iggy Pop,person,human,Iggy Pop,1,0,59,59
+Q183508,Tiësto,person,human,Tiësto,1,0,50,50
+Q183519,Leona Lewis,person,human,Leona Lewis,2,0,51,51
+Q184217,The Smashing Pumpkins,group,rock band,The Smashing Pumpkins,5,0,36,41
+Q184249,Kelly Rowland,person,human,Kelly Rowland,2,0,43,45
+Q184805,Tom Waits,person,human,Tom Waits,2,1,35,55
+Q185165,Olivia Newton-John,person,human,Olivia Newton-John,3,1,17,21
+Q185343,Mark Knopfler,person,human,Mark Knopfler,3,0,28,28
+Q185610,Will.i.am,person,human,will.i.am,6,0,46,52
+Q185828,Daft Punk,group,electronica duo | male duo | musical group,Daft Punk,5,4,48,56
+Q185928,Henry Mancini,person,human,Henry Mancini,11,5,1,12
+Q186327,Marilyn Manson,person,human,Brian Hugh Warner | Marilyn Manson,1,0,64,64
+Q187814,Tracy Chapman,person,human,Tracy Chapman,7,1,31,39
+Q188482,Robin Gibb,person,human,Robin Gibb,2,0,21,23
+Q188668,Thom Yorke,person,human,Thom Yorke,2,0,49,62
+Q189599,Keith Richards,person,human,Keith Richards,1,0,21,21
+Q189635,Eagles (band),group,musical group,Eagles,8,1,15,51
+Q189991,Gorillaz,group,musical group | virtual band,Gorillaz,3,0,48,66
+Q190631,Bette Midler,person,human,Bette Midler,8,4,16,33
+Q191819,George Martin,person,human,George Martin,11,1,8,40
+Q191915,Zero 7,group,electronica duo,Zero 7,1,0,49,49
+Q192359,João Gilberto,person,human,João Gilberto,1,1,7,7
+Q192410,Jennifer Hudson,person,human,Jennifer Hudson,1,1,51,51
+Q192474,Jeff Beck,person,human,Jeff Beck,2,0,53,54
+Q192486,Kings of Leon,group,musical group,Caleb Followill | Jared Followill | Kings of Leon | Matthew Followill | Nathan Followill,5,1,51,56
+Q192515,Jason Mraz,person,human,Jason Mraz,1,0,51,51
+Q192587,Duffy (singer),person,human,Duffy,2,1,51,51
+Q192912,Stephen Fry,person,human,Stephen Fry,1,0,65,65
+Q193218,Röyksopp,group,musical group,Röyksopp,1,0,57,57
+Q193645,Quincy Jones,person,human,Quincy Jones,8,4,24,33
+Q193676,Ludacris,person,human,Ludacris,4,1,44,49
+Q193710,Ne-Yo,person,human,Ne-Yo | Shaffer Smith,3,0,50,65
+Q193744,Tori Amos,person,human,Tori Amos,5,0,37,44
+Q193982,Sinéad O'Connor,person,human,Sinéad O'Connor,3,1,33,33
+Q194220,Nas,person,human,Nas,7,1,42,66
+Q194333,Billy Joel,person,human,Billy Joel,12,3,21,36
+Q195777,Diana Gordon,person,human,Diana Gordon,2,0,59,65
+Q200002,La Roux,group,musical group,La Roux,1,1,53,53
+Q200131,Antônio Carlos Jobim,person,human,Antonio Carlos Jobim | Antônio Carlos Jobim,2,0,7,10
+Q200577,Sean Paul,person,human,Sean Paul,1,0,46,46
+Q200586,Sheryl Crow,person,human,Sheryl Crow,10,4,37,51
+Q201392,Domenico Modugno,person,human,Domenico Modugno,2,2,1,1
+Q201562,Hayley Williams,person,human,Hayley Williams,1,0,68,68
+Q201569,Jack Jones (American singer),person,human,Jack Jones,3,0,4,6
+Q202041,Jamiroquai,group,musical group,Jamiroquai,1,0,40,40
+Q202246,Morrissey,person,human,Morrissey,1,0,35,35
+Q202600,Richard Kiley,person,human,Richard Kiley,1,0,9,9
+Q202663,Wyclef Jean,person,human,Wyclef | Wyclef Jean,3,1,39,42
+Q202801,Vanessa Williams,person,human,Vanessa L. Williams | Vanessa Williams,3,0,31,35
+Q203223,Ciara,person,human,Ciara,1,0,48,48
+Q203736,Cream (band),group,musical group,Cream,1,0,11,11
+Q204018,J. Cole,person,human,J. Cole,4,0,54,67
+Q204019,M.I.A. (rapper),person,human,M.I.A.,1,0,51,51
+Q204289,Boston (band),group,musical group,Boston,1,0,19,19
+Q204323,Phil Ramone,person,human,Phil Ramone,11,4,16,47
+Q205707,Bradley Cooper,person,human,Bradley Cooper,2,0,61,61
+Q205721,Joni Mitchell,person,human,Joni Mitchell,4,2,17,50
+Q206112,Willie Nelson,person,human,Willie Nelson,2,1,25,25
+Q206304,Ray Conniff,person,human,Ray Conniff,1,0,9,9
+Q206439,Isaac Hayes,person,human,Isaac Hayes,2,0,14,14
+Q206939,Elvis Costello,person,human,Elvis Costello | Elvis Costello and the Imposters,7,0,21,65
+Q207472,Toto (band),group,rock band,Toto,4,2,21,25
+Q207706,Eurythmics,group,musical group,Eurythmics,1,0,26,26
+Q208507,The Chemical Brothers,group,musical group,The Chemical Brothers,8,3,40,66
+Q208681,Kris Kristofferson,person,human,Kris Kristofferson,2,0,14,14
+Q209956,Weezer,group,rock band,Weezer,2,0,59,61
+Q211277,The Mamas & the Papas,group,musical group,The Mamas and the Papas,1,0,9,9
+Q211526,The Byrds,group,musical group,The Byrds,1,0,8,8
+Q211583,The Strokes,group,rock band,The Strokes,1,1,63,63
+Q212762,Burt Bacharach,person,human,Burt Bacharach,6,1,6,29
+Q213538,Flo Rida,person,human,Flo Rida,2,0,52,52
+Q213647,Barry White,person,human,Barry White,2,0,16,38
+Q213793,Phil Spector,person,human,Phil Spector,3,1,14,15
+Q214039,Beastie Boys,group,musical group,Beastie Boys,2,1,41,47
+Q214226,Lauryn Hill,person,human,Lauryn Hill,5,4,39,42
+Q214227,T.I.,person,human,T.I.,4,0,49,56
+Q214548,Andy Williams,person,human,Andy Williams,3,0,3,7
+Q214582,Benny Andersson,person,human,Benny Andersson,3,0,64,65
+Q214665,Nino Rota,person,human,Nino Rota,1,0,12,12
+Q214959,Harry Belafonte,person,human,Harry Belafonte,2,0,2,3
+Q215182,Michael Stipe,person,human,Michael Stipe,1,0,34,34
+Q215215,John Mayer,person,human,John Mayer,6,2,45,55
+Q215546,Carrie Underwood,person,human,Carrie Underwood,3,1,49,50
+Q215753,Ernest Gold,person,human,Ernest Gold,1,1,3,3
+Q216341,Connie Francis,person,human,Connie Francis,1,0,8,8
+Q216936,Sean Combs,person,human,Puff Daddy,2,1,40,40
+Q217160,Kenny Rogers,person,human,Kenny Rogers,5,0,22,23
+Q217280,Joss Stone,person,human,Joss Stone,2,0,47,47
+Q217360,Florence and the Machine,group,rock band,Florence and the Machine,3,0,53,58
+Q217787,Carole King,person,human,Carole King,3,3,14,14
+Q218091,Seal (musician),person,human,Seal,5,2,34,38
+Q218992,Nelly,person,human,Nelly,5,0,43,47
+Q219237,Rick Astley,person,human,Rick Astley,1,0,31,31
+Q219772,PJ Harvey,person,human,PJ Harvey,6,0,38,66
+Q219939,The Ting Tings,group,musical group,The Ting Tings,1,0,52,52
+Q220730,The Killers,group,musical group,The Killers,1,0,47,47
+Q221155,T-Pain,person,human,T-Pain,2,0,50,51
+Q221364,Jaden Smith,person,human,Jaden,1,0,64,64
+Q223161,Aphex Twin,person,human,Aphex Twin,1,1,57,57
+Q223495,The Carpenters,group,musical group,Carpenters | The Carpenters,5,1,13,14
+Q223736,Velvet Revolver,group,musical group,Velvet Revolver,1,0,47,47
+Q223769,DMX,person,human,DMX,1,0,43,43
+Q223875,Erykah Badu,person,human,Erykah Badu,4,1,40,46
+Q224650,Sarah McLachlan,person,human,Sarah McLachlan,4,0,37,47
+Q225422,Men Without Hats,group,musical group,Men Without Hats,1,0,26,26
+Q228860,Colbie Caillat,person,human,Colbie Caillat,2,1,52,52
+Q228909,Mary J. Blige,person,human,Mary J. Blige,11,1,38,65
+Q228918,Gloria Gaynor,person,human,Gloria Gaynor,2,0,22,22
+Q228968,Fiona Apple,person,human,Fiona Apple,5,1,40,63
+Q229018,Jewel (singer),person,human,Jewel,1,0,39,39
+Q229139,Peggy Lee,person,human,Peggy Lee,3,0,1,12
+Q229375,Linda Ronstadt,person,human,Linda Ronstadt,5,1,18,32
+Q229445,Robyn,person,human,Robyn,3,0,51,57
+Q229498,Chaka Khan,person,human,Chaka Khan,1,1,50,50
+Q229550,Laura Branigan,person,human,Laura Branigan,1,0,26,26
+Q229735,Feist (singer),person,human,Feist,2,0,50,50
+Q230141,Chimamanda Ngozi Adichie,person,human,Chimamanda Ngozi Adichie,1,0,57,57
+Q230401,Astrud Gilberto,person,human,Astrud Gilberto,2,1,7,7
+Q230445,Sara Bareilles,person,human,Sara Bareilles,2,0,51,56
+Q230454,K.d. lang,person,human,k.d. lang,3,0,35,35
+Q230484,Imogen Heap,person,human,Imogen Heap,2,1,49,58
+Q230622,Estelle (musician),person,human,Estelle,1,0,51,51
+Q231233,Miranda Lambert,person,human,Miranda Lambert,1,0,53,53
+Q231259,Billy Ray Cyrus,person,human,Billy Ray Cyrus,4,0,35,62
+Q231286,Emmylou Harris,person,human,Emmylou Harris,2,1,30,44
+Q231472,Corinne Bailey Rae,person,human,Corinne Bailey Rae,5,1,49,50
+Q231484,Roberta Flack,person,human,Roberta Flack | Rubina Flake,7,4,15,17
+Q231487,Monica (singer),person,human,Monica,2,0,41,53
+Q231942,Natalie Cole,person,human,Natalie Cole,4,4,18,34
+Q232059,Ann-Margret,person,human,Ann-Margret,1,0,4,4
+Q232193,Joan Osborne,person,human,Joan Osborne,4,0,38,38
+Q232288,Fantasia (singer),person,human,Fantasia,2,0,48,53
+Q232456,Macy Gray,person,human,Macy Gray,3,0,42,43
+Q232592,Jill Scott (singer),person,human,Jill Scott,4,0,43,50
+Q233081,Vanessa Carlton,person,human,Vanessa Carlton,2,0,45,45
+Q233264,Beth Gibbons,person,human,Beth Gibbons,1,0,65,65
+Q233342,Neneh Cherry,person,human,Neneh Cherry,1,0,32,32
+Q233362,Helen Reddy,person,human,Helen Reddy,1,0,17,17
+Q233718,Leontyne Price,person,human,Leontyne Price,1,0,3,3
+Q233736,Mya (singer),person,human,Mýa,1,0,59,59
+Q233750,Skylar Grey,person,human,Skylar Grey,1,0,53,53
+Q233937,Nancy Sinatra,person,human,Nancy Sinatra,1,0,10,10
+Q234169,Irene Cara,person,human,Irene Cara,4,0,23,26
+Q234356,Janelle Monáe,person,human,Janelle Monáe,5,1,55,66
+Q234685,Michelle Branch,person,human,Michelle Branch,1,0,45,45
+Q234693,Bonnie Raitt,person,human,Bonnie Raitt,8,3,32,65
+Q234695,Dionne Warwick,person,human,Dionne Warwick,3,1,12,29
+Q234754,Shirley Bassey,person,human,Shirley Bassey,1,0,5,5
+Q235066,Laurie Anderson,person,human,Laurie Anderson,1,0,33,33
+Q235182,Kimbra,person,human,Kimbra,1,1,55,55
+Q235449,The Singing Nun,person,human,Soeur Sourire | The Singing Nun,2,0,6,6
+Q235515,Janis Ian,person,human,Janis Ian,3,0,18,18
+Q235934,Lisa Stansfield,person,human,Lisa Stansfield,1,0,33,33
+Q235952,Gladys Knight,person,human,Gladys Knight,3,1,29,37
+Q236112,Suzanne Vega,person,human,Suzanne Vega,2,0,30,30
+Q236125,Linda Perry,person,human,Linda Perry,3,0,46,64
+Q236212,Petula Clark,person,human,Petula Clark,2,0,7,7
+Q236318,Faith Evans,person,human,Faith Evans,1,0,56,56
+Q236543,Anne Murray,person,human,Anne Murray,3,0,13,21
+Q237354,Diane Warren,person,human,Diane Warren,3,0,39,41
+Q238705,Esperanza Spalding,person,human,Esperanza Spalding,1,1,53,53
+Q238795,St. Vincent (musician),person,human,St. Vincent,4,3,57,67
+Q239464,Eve (rapper),person,human,Eve,2,0,44,64
+Q240523,Swizz Beatz,person,human,Swizz Beatz,3,0,51,65
+Q240570,Kim Gordon,person,human,Kim Gordon,1,0,67,67
+Q240641,John Alagía,person,human,John Alagia,1,0,49,49
+Q240767,Limp Bizkit,group,musical group,Limp Bizkit,1,0,42,42
+Q242605,Natalie Maines,person,human,Natalie Maines,1,1,49,49
+Q246929,DJ Khalil,person,human,DJ Khalil,3,0,53,65
+Q250905,Sheila E.,person,human,Sheila E.,1,0,27,27
+Q254138,Slipknot (band),group,musical group,Slipknot,1,0,58,58
+Q254371,Papa Roach,group,musical group,Papa Roach,1,0,43,43
+Q254576,Judy Collins,person,human,Judy Collins,1,1,18,18
+Q255697,Anita Baker,person,human,Anita Baker,4,0,31,47
+Q257182,Yvonne Elliman,person,human,Yvonne Elliman,1,1,21,21
+Q257302,LeToya Luckett,person,human,LeToya,1,0,43,43
+Q258750,India Arie,person,human,India Arie | India.Arie,8,1,44,52
+Q258846,Rickie Lee Jones,person,human,Rickie Lee Jones,2,1,22,22
+Q259192,Mark James (songwriter),person,human,Mark James,1,1,25,25
+Q259254,Bon Jovi,group,musical group,Bon Jovi,2,0,43,50
+Q262314,Chris Rea,person,human,Chris Rea,1,0,21,21
+Q263726,Jamie xx,person,human,Jamie xx,1,0,58,58
+Q266911,Phoebe Snow,person,human,Phoebe Snow,1,0,17,17
+Q267070,Jazmine Sullivan,person,human,Jazmine Sullivan,3,1,51,64
+Q267438,Shawn Colvin,person,human,Shawn Colvin,3,2,39,40
+Q267764,DJ Paul,person,human,DJ Paul,1,0,61,61
+Q268160,The White Stripes,group,married couple | musical duo | musical group | rock band,The White Stripes,4,3,46,50
+Q268284,Mike Posner,person,human,Mike Posner,1,0,59,59
+Q269094,Richard Rodgers,person,human,Richard Rodgers,1,0,5,5
+Q269462,Paula Cole,person,human,Paula Cole,5,1,40,40
+Q269508,Debby Boone,person,human,Debby Boone,3,2,20,20
+Q270669,Melissa Etheridge,person,human,Melissa Etheridge,1,0,42,42
+Q270765,Mary Chapin Carpenter,person,human,Mary Chapin Carpenter,1,0,37,37
+Q270935,Chris Cornell,person,human,Chris Cornell,1,0,64,64
+Q271045,Jackie DeShannon,person,human,Jackie DeShannon,1,1,24,24
+Q271119,Ester Dean,person,human,Ester Dean,1,0,54,54
+Q271513,The Fray,group,musical group,The Fray,1,0,52,52
+Q271874,Tamia,person,human,Tamia,1,0,55,55
+Q272031,Jack White,person,human,Jack White,6,0,46,67
+Q272253,Bobbie Gentry,person,human,Bobbie Gentry,5,1,10,10
+Q272591,Daddy Yankee,person,human,Daddy Yankee | Ramón Ayala Rodríguez,2,0,60,60
+Q272619,Fatboy Slim,person,human,Fatboy Slim,3,0,42,48
+Q273055,R. Kelly,person,human,R. Kelly,6,0,38,55
+Q273171,"Emerson, Lake & Palmer",group,rock band | supergroup,"Emerson, Lake & Palmer",1,0,14,14
+Q273216,Maureen McGovern,person,human,Maureen McGovern,1,0,16,16
+Q273399,Syleena Johnson,person,human,Syleena Johnson,1,0,64,64
+Q273981,Tionne Watkins,person,human,"Tionne ""T-Boz"" Watkins",1,0,42,42
+Q275059,Foreigner (band),group,musical group,Foreigner,2,0,20,28
+Q275437,Remy Ma,person,human,Remy Ma,1,0,65,65
+Q275625,Susan Tedeschi,person,human,Susan Tedeschi,1,0,42,42
+Q276198,Toni Childs,person,human,Toni Childs,1,0,31,31
+Q277512,9th Wonder,person,human,9th Wonder,1,0,58,58
+Q277551,Panic! at the Disco,group,musical group | solo musical project,Panic! at the Disco,1,0,59,59
+Q277715,Crash Test Dummies,group,musical group,Crash Test Dummies,2,0,37,37
+Q281034,Harry Nilsson,person,human,Harry Nilsson | Nilsson,2,0,15,15
+Q281908,Jim Steinman,person,human,Jim Steinman,2,1,36,39
+Q282002,Michael McDonald (musician),person,human,Michael McDonald,3,1,22,46
+Q282531,Train (band),group,musical group,Train,2,0,44,44
+Q286022,Common (rapper),person,human,Common,5,0,48,67
+Q286501,Shellback (music producer),person,human,Shellback,9,2,55,65
+Q287206,Commodores,group,musical group,Commodores,1,0,21,21
+Q290550,Chrisette Michele,person,human,Chrisette Michele,1,0,56,56
+Q292092,Sophie B. Hawkins,person,human,Sophie B. Hawkins,1,0,35,35
+Q292399,Carole Bayer Sager,person,human,Carole Bayer Sager,4,1,20,29
+Q293590,Apl.de.ap,person,human,Apl.de.ap,1,0,52,52
+Q294449,Lil Jon,person,human,"Jonathan ""Lil Jon"" Smith | Lil Jon",2,0,47,47
+Q294531,Neil Diamond,person,human,Neil Diamond,5,0,15,22
+Q295923,MC Hammer,person,human,MC Hammer,2,0,33,33
+Q296698,Costa-Gavras,person,human,K.G. Productions,1,1,21,21
+Q296729,Tony Bennett,person,human,Tony Bennett,12,3,5,64
+Q296872,Barry Gibb,person,human,Barry Gibb,4,0,21,23
+Q296876,Maurice Gibb,person,human,Maurice Gibb,1,0,21,21
+Q297816,Sammy Davis Jr.,person,human,Sammy Davis Jr.,2,1,5,5
+Q297831,Rick Ross,person,human,Rick Ross | William Roberts,2,0,55,65
+Q298295,Tim Rice,person,human,Tim Rice,5,1,14,37
+Q299138,Kid Cudi,person,human,Kid Cudi,2,0,54,64
+Q300585,A Taste of Honey (band),group,musical group,A Taste of Honey,1,1,21,21
+Q300602,A Tribe Called Quest,group,musical group,A Tribe Called Quest,2,0,39,41
+Q300935,Lukas Graham,group,musical group,Lukas Graham,2,0,59,59
+Q301864,Vikki Carr,person,human,Vikki Carr,3,0,6,10
+Q302400,Aaron Neville,person,human,Aaron Neville,1,0,32,32
+Q302762,Barry Manilow,person,human,Barry Manilow,5,1,16,21
+Q305030,Hillary Scott,person,human,Hillary Scott,1,1,53,53
+Q309725,Ritchie Valens,person,human,Ritchie Valens,1,0,30,30
+Q309843,Ja Rule,person,human,Ja Rule,1,0,44,44
+Q310116,Lupe Fiasco,person,human,Lupe Fiasco,4,0,49,55
+Q310170,Curtis Mayfield,person,human,Curtis Mayfield,1,0,39,39
+Q310300,James Taylor,person,human,James Taylor,9,2,13,58
+Q310357,Coolio,person,human,Coolio,2,0,38,39
+Q310796,Damian Marley,person,human,Damian Marley,1,0,54,54
+Q310894,Bobby McFerrin,person,human,Bobby McFerrin,3,2,31,31
+Q311232,Tyrese Gibson,person,human,Tyrese,1,0,55,55
+Q311256,Richard Marx,person,human,Richard Marx,1,1,46,46
+Q311267,Bobby Darin,person,human,Bobby Darin,2,2,2,2
+Q311306,Luther Vandross,person,human,Luther Vandross,4,2,24,46
+Q311382,Billy Corgan,person,human,Billy Corgan,1,0,39,39
+Q311450,Billy Preston,person,human,Billy Preston,1,1,15,15
+Q311655,Tom Petty,person,human,Tom Petty,3,0,32,49
+Q312258,Jacques Demy,person,human,Jacques Demy,1,0,8,8
+Q312275,Silversun Pickups,group,musical group,Silversun Pickups,1,0,52,52
+Q312674,Giorgio Moroder,person,human,Giorgio Moroder,4,1,22,56
+Q312743,Neil Sedaka,person,human,Neil Sedaka,2,0,18,19
+Q313009,Chris Isaak,person,human,Chris Isaak,1,0,38,38
+Q313013,Brian Wilson,person,human,Brian Wilson,1,0,47,47
+Q313092,Trevor Horn,person,human,Trevor Horn,2,1,37,38
+Q313260,Al Green,person,human,Al Green,2,0,47,51
+Q313281,Michel Legrand,person,human,Michel Legrand,2,0,8,15
+Q313849,Ben Moody,person,human,Ben Moody,1,0,46,46
+Q314358,Jeff Lynne,person,human,Jeff Lynne | Otis Wilbury,3,0,32,40
+Q314397,Steve Winwood,person,human,Steve Winwood,7,1,29,52
+Q314909,"Royce da 5'9""",person,human,"Royce Da 5'9""",1,0,63,63
+Q315723,Burl Ives,person,human,Burl Ives,1,0,4,4
+Q315784,José Feliciano,person,human,José Feliciano,2,1,11,11
+Q316247,Horst Jankowski,person,human,Horst Jankowski,1,0,8,8
+Q316454,Don Henley,person,human,Don Henley,7,0,20,43
+Q316850,Bob Ezrin,person,human,Bob Ezrin,1,0,23,23
+Q317272,Alan Menken,person,human,Alan Menken,3,1,35,36
+Q318223,Max Martin,person,human,Max Martin,19,2,42,65
+Q319374,Leon Russell,person,human,Leon Russell,2,1,15,19
+Q320824,Tom T. Hall,person,human,Tom T. Hall,1,0,11,11
+Q320915,David Gray (British musician),person,human,David Gray,1,0,44,44
+Q321092,Mike Rutherford,person,human,Mike Rutherford,2,0,32,32
+Q321339,Paul Oakenfold,person,human,Paul Oakenfold,2,0,47,49
+Q322915,Danger Mouse (musician),person,human,Danger Mouse,6,1,48,59
+Q323463,Ghostface Killah,person,human,Ghostface Killah,1,0,65,65
+Q323470,RedOne,person,human,RedOne,5,0,52,54
+Q323499,Billy Sherrill,person,human,Billy Sherrill,4,0,9,42
+Q324366,Shaun Cassidy,person,human,Shaun Cassidy,1,0,20,20
+Q324726,Mac Miller,person,human,Mac Miller,1,0,61,61
+Q325150,Kristian Lundin,person,human,Kristian Lundin,3,0,42,43
+Q325412,Robert Palmer,person,human,Robert Palmer,2,0,29,29
+Q326025,Ted Templeman,person,human,Ted Templeman,2,1,22,22
+Q326299,Lionel Bart,person,human,Lionel Bart,1,0,5,5
+Q326538,John Fogerty,person,human,John Fogerty,3,1,40,50
+Q327344,Take 6,group,a cappella group | vocal group,Take 6,1,0,31,31
+Q329178,Justice (band),group,musical group,Justice,3,1,50,67
+Q329849,Adolph Green,person,human,Adolph Green,1,0,4,4
+Q331652,Shooter Jennings,person,human,Shooter Jennings,5,0,61,65
+Q332399,Traveling Wilburys,group,musical group,Traveling Wilburys,1,0,32,32
+Q333405,Perry Como,person,human,Perry Como,4,0,1,14
+Q336272,George Clinton (funk musician),person,human,George Clinton,1,0,58,58
+Q336640,David Byrne,person,human,David Byrne,2,0,52,61
+Q336924,Ol' Dirty Bastard,person,human,Ol' Dirty Bastard,1,0,38,38
+Q337089,Peter Frampton,person,human,Peter Frampton,1,0,19,19
+Q337206,Marvin Hamlisch,person,human,Marvin Hamlisch,3,2,17,20
+Q339093,BeBe Winans,person,human,BeBe Winans,1,1,36,36
+Q339430,Simply Red,group,musical group,Simply Red,1,0,29,29
+Q339458,Jeff Barry,person,human,Jeff Barry,1,0,17,17
+Q342612,Jeff Conaway,person,human,Jeff Conaway,1,0,21,21
+Q344822,Herb Alpert,person,human,Herb Alpert | Herb Alpert & The Tijuana Brass,4,1,8,9
+Q344983,Babyface (musician),person,human,"Babyface | Kenneth ""Babyface"" Edmonds",10,3,36,66
+Q345431,John Mellencamp,person,human,John Cougar | John Mellencamp,1,0,25,25
+Q346565,Bill Withers,person,human,Bill Withers,3,0,14,24
+Q346801,Peter Buck,person,human,Peter Buck,1,0,34,34
+Q348459,George Benson,person,human,George Benson,3,1,19,19
+Q349420,Fabolous,person,human,Fabolous,2,0,51,65
+Q349434,Jermaine Dupri,person,human,Jermaine Dupri,6,0,38,48
+Q350362,James Blake (musician),person,human,James Blake,4,0,56,66
+Q350511,Julian Casablancas,person,human,Julian Casablancas,1,1,56,56
+Q350581,Colby O'Donis,person,human,Colby O'Donis,1,0,52,52
+Q350588,Dr. Luke,person,human,Dr. Luke | Lukasz Gottwald | Tyson Trax,5,0,53,64
+Q350704,Max Steiner,person,human,Max Steiner,1,0,3,3
+Q351055,The-Dream,person,human,"Terius ""The-Dream"" Gesteelde-Diamant | Terius ""The-Dream"" Nash | Terius Nash | Terius “The-Dream” Gesteelde-Diamant | The-Dream",8,2,50,67
+Q351061,Ryan Tedder,person,human,Ryan Tedder,9,3,51,64
+Q352760,Ahmet Ertegun,person,human,Ahmet Ertegun,1,0,16,16
+Q352930,Jimmy Driftwood,person,human,Jimmy Driftwood,1,1,2,2
+Q354181,Steven Van Zandt,person,human,Little Steven | Steven Van Zandt,3,0,27,28
+Q355009,Jackson Browne,person,human,Jackson Browne,1,0,21,21
+Q356487,Tim McGraw,person,human,Tim McGraw,1,0,47,47
+Q357340,Bon Iver,group,musical group | side project,Bon Iver,10,2,54,68
+Q357645,Frank Ocean,person,human,Frank Ocean,4,0,55,57
+Q357974,Julian Lennon,person,human,Julian Lennon,1,0,28,28
+Q359552,Gordon Lightfoot,person,human,Gordon Lightfoot,1,0,19,19
+Q360501,Paul Young,person,human,Paul Young,1,0,28,28
+Q361431,BT (musician),person,human,BT,1,0,53,53
+Q362435,Jim Reeves,person,human,Jim Reeves,1,0,3,3
+Q363698,Johnny Mercer,person,human,Johnny Mercer,3,2,4,6
+Q364083,Louis Jourdan,person,human,Louis Jourdan,1,0,1,1
+Q364781,Lee Hazlewood,person,human,Lee Hazlewood,1,0,10,10
+Q364864,Mike Mills,person,human,Mike Mills,1,0,34,34
+Q364873,Bill Berry,person,human,Bill Berry,1,0,34,34
+Q366355,Van Cliburn,person,human,Van Cliburn,2,0,1,2
+Q366700,Klaus Voormann,person,human,Klaus Voormann,1,1,15,15
+Q366804,William Orbit,person,human,William Orbit,2,0,41,41
+Q367634,Big Sean,person,human,Big Sean,1,0,59,59
+Q370375,Pretty Lights,person,human,Pretty Lights,1,0,56,56
+Q370400,Los Lobos,group,rock band,Los Lobos,2,0,30,30
+Q370928,Sacha Distel,person,human,Sacha Distel,1,0,6,6
+Q371202,Big Boi,person,human,"Antwon ""Big Boi"" Patton",1,1,46,46
+Q371773,Eric Bazilian,person,human,Eric Bazilian,1,0,38,38
+Q371782,Alison Krauss,person,human,Alison Krauss,3,3,44,51
+Q371938,Chicago (band),group,musical group,Chicago,5,0,12,27
+Q375792,Warren Zevon,person,human,Warren Zevon,1,0,46,46
+Q376867,Timbuk 3,group,musical group,Timbuk3,1,0,29,29
+Q378958,The Black Crowes,group,musical group,The Black Crowes,2,0,33,67
+Q379548,Peabo Bryson,person,human,Peabo Bryson,4,1,35,36
+Q380634,Pras,person,human,"Prakazrel ""Pras""",1,0,39,39
+Q380639,DJ Premier,person,human,DJ Premier,1,0,61,61
+Q380656,Big Pun,person,human,Big Pun,1,0,41,41
+Q380927,Alan Jackson,person,human,Alan Jackson,1,0,45,45
+Q381562,Gesaffelstein,person,human,Gesaffelstein,2,0,64,68
+Q384159,Rami Yacoub,person,human,Rami Yacoub,2,0,42,64
+Q389870,Lady A,group,musical group,Lady Antebellum,4,2,51,53
+Q391348,Imagine Dragons,group,musical group | rock band,Imagine Dragons,2,0,56,60
+Q391969,MGMT,group,musical group,MGMT,1,0,52,52
+Q425821,Mark Ronson,person,human,Mark Ronson,8,2,50,66
+Q428223,Robert Plant,person,human,Robert Plant,3,2,45,51
+Q431355,Modest Mouse,group,musical group,Modest Mouse,1,0,47,47
+Q431591,Neko Case,person,human,Neko Case,1,0,56,56
+Q433815,Tony Dize,person,human,Tony Dize,1,0,65,65
+Q434368,Ralph MacDonald,person,human,Ralph MacDonald,3,1,21,24
+Q434512,Crystal Gayle,person,human,Crystal Gayle,2,0,20,20
+Q434724,Oleta Adams,person,human,Oleta Adams,1,0,39,39
+Q435789,James Ingram,person,human,James Ingram,2,1,24,30
+Q435807,Tayla Parx,person,human,Tayla Parx | Taylor Parks,3,0,61,64
+Q435965,Kenny Loggins,person,human,Kenny Loggins,1,1,22,22
+Q437970,Ryan Adams,person,human,Ryan Adams,2,0,44,57
+Q439626,Jennifer Holliday,person,human,Jennifer Holliday,1,0,25,25
+Q440676,Blu Cantrell,person,human,Blu Cantrell,1,0,46,46
+Q441742,Mavis Staples,person,human,Mavis Staples,1,1,64,64
+Q442207,Gillian Welch,person,human,Gillian Welch,1,1,44,44
+Q443281,Oliver (singer),person,human,Oliver,1,0,12,12
+Q443897,Gretchen Wilson,person,human,Gretchen Wilson,1,0,47,47
+Q445386,Juelz Santana,person,human,Juelz Santana,1,0,51,51
+Q445438,Christopher Cross,person,human,Christopher Cross,6,4,23,24
+Q448740,Timi Yuro,person,human,Timi Yuro,1,0,4,4
+Q448837,André 3000,person,human,André 3000,5,1,46,67
+Q448876,Melba Moore,person,human,Melba Moore,1,0,13,13
+Q449030,Hal David,person,human,Hal David,3,0,6,12
+Q449224,Mike Mogis,person,human,Mike Mogis,2,0,66,66
+Q449612,Johnny Mathis,person,human,Johnny Mathis,1,0,2,2
+Q450429,Grace Jones,person,human,Grace Jones,1,0,65,65
+Q451084,Butch Vig,person,human,Butch Vig,1,0,54,54
+Q451821,Scott Storch,person,human,Scott Storch,1,0,46,46
+Q451958,Jadakiss,person,human,Jadakiss,1,0,65,65
+Q452492,Regina Belle,person,human,Regina Belle,2,1,36,36
+Q453987,Desmond Child,person,human,Desmond Child,2,0,42,42
+Q454082,Lee Ann Womack,person,human,Lee Ann Womack,1,0,43,43
+Q454807,Gilbert O'Sullivan,person,human,Gilbert O'Sullivan,2,0,15,15
+Q454994,Coco Jones,person,human,Coco Jones,3,0,66,68
+Q455875,Luciana Souza,person,human,Luciana Souza,1,1,50,50
+Q456319,Livvi Franc,person,human,Olivia Waithe,1,0,65,65
+Q456592,LaTavia Roberson,person,human,LaTavia Roberson,1,0,43,43
+Q458000,Heather Headley,person,human,Heather Headley,1,0,46,46
+Q459955,Steve Aoki,person,human,Steve Aoki,1,0,55,55
+Q461008,Cynthia Weil,person,human,Cynthia Weil,2,1,30,32
+Q463207,Space Cowboy (musician),person,human,Space Cowboy,2,0,52,53
+Q463678,Grover Washington Jr.,person,human,Grover Washington Jr | Grover Washington Jr.,2,0,24,24
+Q463983,Tanya Tucker,person,human,Tanya Tucker,1,0,62,62
+Q464178,Paul A. Rothchild,person,human,Paul A. Rothchild,1,0,23,23
+Q464213,Amy Grant,person,human,Amy Grant,3,0,34,34
+Q464238,Roy Bittan,person,human,Roy Bittan,1,1,39,39
+Q464241,Faith Hill,person,human,Faith Hill,1,0,43,43
+Q464251,Trisha Yearwood,person,human,Trisha Yearwood,1,0,40,40
+Q464277,Jim Croce,person,human,Jim Croce,1,0,16,16
+Q464393,Hank Cochran,person,human,Hank Cochran,1,0,4,4
+Q465127,Denaun Porter,person,human,Denaun Porter | Mr. Porter,2,0,45,53
+Q465629,Maria Muldaur,person,human,Maria Muldaur,2,0,17,17
+Q465632,Frankie Valli,person,human,Frankie Valli,1,0,21,21
+Q465641,Marie Osmond,person,human,Marie Osmond,1,0,16,16
+Q465897,Jody Watley,person,human,Jody Watley,1,1,30,30
+Q465977,Sheena Easton,person,human,Sheena Easton,1,1,24,24
+Q466980,David Paich,person,human,David Paich,1,0,25,25
+Q467423,Robin Thicke,person,human,Robin Thicke,4,0,47,56
+Q468612,Geoff Emerick,person,human,Geoff Emerick,1,0,67,67
+Q468635,Frankie Avalon,person,human,Frankie Avalon,1,0,21,21
+Q469262,Charlie Byrd,person,human,Charlie Byrd,2,0,5,5
+Q470040,Sammy Cahn,person,human,Sammy Cahn,4,0,2,8
+Q471650,Guy-Manuel de Homem-Christo,person,human,Guy-Manuel De Homem-Christo | Guy-Manuel de Homem-Christo,2,2,56,56
+Q471656,Thomas Bangalter,person,human,Thomas Bangalter,2,2,56,56
+Q472051,Glenn Frey,person,human,Glenn Frey,1,0,20,20
+Q472595,Outkast,group,musical group,OutKast | Outkast,6,3,44,46
+Q473466,Paramore,group,rock band,Paramore,2,1,50,66
+Q477723,Charles Fox (composer),person,human,Charles Fox,1,1,16,16
+Q482444,Matchbox Twenty,group,musical group,Matchbox Twenty,2,0,43,46
+Q482477,Blink-182,group,musical group,Blink-182,1,0,59,59
+Q482907,Bryan Adams,person,human,Bryan Adams,2,0,34,34
+Q482964,Depeche Mode,group,musical group,Depeche Mode,1,0,52,52
+Q483203,Sting (musician),person,human,Sting,10,2,26,42
+Q483379,Gwen Stefani,person,human,Gwen Stefani,4,0,40,48
+Q483507,Kelly Clarkson,person,human,Kelly Clarkson,8,2,48,66
+Q483718,Foo Fighters,group,rock band,Foo Fighters,12,5,38,66
+Q483802,Nickelback,group,rock band,Nickelback,2,0,45,46
+Q483810,The Cranberries,group,musical group,The Cranberries,1,0,62,62
+Q483828,Sigur Rós,group,musical group,Sigur Rós,1,0,46,46
+Q484255,Alice in Chains,group,musical group | rock band,Alice in Chains,1,0,61,61
+Q484311,Keane (band),group,musical group,Keane,1,0,48,48
+Q484427,The Cure,group,musical group,The Cure,3,1,35,68
+Q484874,Macklemore,person,human,Ben Haggerty,2,0,56,56
+Q484918,Simon & Garfunkel,group,male duo | musical duo,Simon & Garfunkel,6,4,11,13
+Q485039,Deftones,group,rock band,Deftones,1,0,68,68
+Q485163,Sonny Burke,person,human,Sonny Burke,5,2,8,23
+Q485165,José Carreras,person,human,José Carreras,2,0,37,37
+Q485625,Pet Shop Boys,group,male duo | musical duo,Pet Shop Boys,2,0,49,52
+Q485673,Garbage (band),group,musical group,Garbage,3,0,39,41
+Q485811,Fall Out Boy,group,musical group,Fall Out Boy,2,0,48,61
+Q486830,Audioslave,group,rock band,Audioslave,1,0,46,46
+Q488260,Jefferson Airplane,group,musical group,Jefferson Airplane,1,0,10,10
+Q488353,Natalie Imbruglia,person,human,Natalie Imbruglia,2,0,41,41
+Q489643,Gotye,person,human,Gotye | Wally de Backer,2,2,55,55
+Q494784,Bring Me the Horizon,group,musical group,Bring Me the Horizon,1,0,62,62
+Q496101,The Lumineers,group,rock band,The Lumineers,1,0,55,55
+Q497759,Nile Rodgers,person,human,Nile Rodgers,4,2,26,65
+Q499028,Don Was,person,human,Don Was,5,1,32,37
+Q506360,Bert Kaempfert,person,human,Bert Kaempfert,1,0,9,9
+Q506554,Donald Fagen,person,human,Donald Fagen,4,1,25,43
+Q506670,The Doobie Brothers,group,rock band,The Doobie Brothers,4,2,22,22
+Q508098,Stephen Bray,person,human,Stephen Bray,1,0,63,63
+Q515095,Tim Blake Nelson,person,human,Tim Blake Nelson,1,1,44,44
+Q515883,Paul Epworth,person,human,Paul Epworth,4,4,54,59
+Q519725,The Revolution (band),group,musical group,The Revolution,1,0,27,27
+Q520296,John Prine,person,human,John Prine,1,0,15,15
+Q522288,Jon Landau,person,human,Jon Landau,3,0,27,28
+Q523184,The Flaming Lips,group,musical group,The Flaming Lips,2,0,46,49
+Q524930,Morgana King,person,human,Morgana King,1,0,7,7
+Q526861,Ray Evans,person,human,Ray Evans,1,0,7,7
+Q527489,Joel Dorn,person,human,Joel Dorn,4,2,15,16
+Q527796,Johnny Bristol,person,human,Johnny Bristol,1,0,17,17
+Q527921,Andy Wallace (producer),person,human,Andy Wallace,2,0,41,51
+Q529576,Joe Boyd,person,human,Joe Boyd,1,0,17,17
+Q529603,Patrick Leonard,person,human,Patrick Leonard,1,0,41,41
+Q530147,Mike Hedges,person,human,Mike Hedges,1,0,44,44
+Q531913,MC Eiht,person,human,MC Eiht,1,0,56,56
+Q533781,Diplo,person,human,Diplo,4,0,51,65
+Q534419,Walter Murphy,person,human,Walter Murphy,1,1,21,21
+Q538824,Michael Gore,person,human,Michael Gore,1,0,23,23
+Q538901,Shelby Lynne,person,human,Shelby Lynne,1,1,43,43
+Q539155,Marius de Vries,person,human,Marius De Vries,1,0,41,41
+Q539156,Sam Bush,person,human,Sam Bush,1,1,44,44
+Q539955,Richard Thompson (musician),person,human,Richard Thompson,1,0,34,34
+Q540134,Trini Lopez,person,human,Trini Lopez,1,0,6,6
+Q540389,Jon Brion,person,human,Jon Brion,2,0,48,48
+Q542681,Narada Michael Walden,person,human,Narada Michael Walden,4,1,30,36
+Q543637,Lyle Lovett,person,human,Lyle Lovett,1,0,37,37
+Q543981,DJ Falcon,person,human,DJ Falcon,1,1,56,56
+Q544018,Basement Jaxx,group,musical group,Basement Jaxx,1,1,47,47
+Q544301,Nigel Godrich,person,human,Nigel Godrich,4,0,40,51
+Q544387,Ray Charles,person,human,Ray Charles,7,3,3,47
+Q547660,Mutt Lange,person,human,"Mutt Lange | Robert John ""Mutt"" Lange",8,0,34,54
+Q547684,Jeannie C. Riley,person,human,Jeannie C. Riley,3,0,11,11
+Q548438,Bruce Johnston,person,human,Bruce Johnston,1,1,19,19
+Q548844,Mastodon (band),group,musical group,Mastodon,1,0,60,60
+Q549981,Norah Jones,person,human,Norah Jones,8,7,45,50
+Q551678,Frederick Loewe,person,human,Frederick Loewe,1,0,1,1
+Q552384,Terence Trent D'Arby,person,human,Terence Trent D'Arby,1,0,30,30
+Q553508,Alex da Kid,person,human,Alex Da Kid | Alex da Kid | Alexander Grant,5,0,53,56
+Q556765,Jarle Bernhoft,person,human,Bernhoft,1,0,57,57
+Q563057,Charlie Rich,person,human,Charlie Rich,3,0,16,16
+Q568770,Lou Adler,person,human,Lou Adler,3,2,9,14
+Q569003,Brian Eno,person,human,Brian Eno,10,4,30,52
+Q571260,Eumir Deodato,person,human,Eumir Deodato,1,0,16,16
+Q573168,Cut Copy,group,musical group,Cut Copy,1,0,54,54
+Q573323,Anthony Hamilton (singer),person,human,Anthony Hamilton,2,0,52,55
+Q573709,Anthony Newley,person,human,Anthony Newley,2,1,5,7
+Q574182,Geoff Stephens,person,human,Geoff Stephens,1,0,9,9
+Q585575,Emily Strayer,person,human,Emily Robison,1,1,49,49
+Q587361,Rick Rubin,person,human,Rick Rubin,6,3,49,57
+Q587741,Jule Styne,person,human,Jule Styne,4,0,2,7
+Q589781,Butch Walker,person,human,Butch Walker,1,0,56,56
+Q592119,Polow da Don,person,human,Polow Da Don,1,0,51,51
+Q595529,Kaskade,person,human,Kaskade,3,0,55,66
+Q596835,Jörgen Elofsson,person,human,Jörgen Elofsson,1,0,55,55
+Q601239,Skee-Lo,person,human,Skee-Lo,1,0,38,38
+Q601617,Guy Berryman,person,human,Guy Berryman,3,1,51,65
+Q603830,Emile Haynie,person,human,Emile Haynie,6,2,53,65
+Q604575,L.A. Reid,person,human,"Antonio ""LA"" Reid | L.A. Reid",2,1,36,44
+Q606125,Havoc (musician),person,human,Havoc,1,0,53,53
+Q606226,The Black Keys,group,male duo | musical duo,The Black Keys,6,2,53,65
+Q606250,Goldfrapp,group,musical duo,Goldfrapp,2,0,49,53
+Q607317,Little Big Town,group,musical group,Little Big Town,1,0,58,58
+Q615471,M83 (band),group,musical group,M83,1,0,55,55
+Q620679,Apparat (musician),person,human,Apparat,1,0,62,62
+Q622988,Paul McCartney and Wings,group,musical group,Paul McCartney and Wings,1,0,17,17
+Q624790,Hole (band),group,rock band,Hole,1,0,41,41
+Q634476,Peaches & Herb,group,musical duo,Peaches & Herb,1,0,22,22
+Q637771,Wilco,group,musical group,Wilco,4,1,47,58
+Q638111,Johntá Austin,person,human,Johnta Austin | Johntá Austin,2,0,48,49
+Q641858,Yeah Yeah Yeahs,group,musical group,Yeah Yeah Yeahs,4,0,46,65
+Q651231,Boyz II Men,group,vocal group,Boyz II Men,7,1,34,51
+Q652020,Sean Garrett,person,human,Sean Garrett,1,0,52,52
+Q653632,Mike and the Mechanics,group,musical group,Mike + The Mechanics,2,0,32,32
+Q654716,"Peter, Paul and Mary",group,musical group,"Peter, Paul and Mary",1,0,5,5
+Q657093,Huey Lewis and the News,group,musical group,Huey Lewis and the News,2,0,27,28
+Q658182,Sade (band),group,musical group,Sade,2,2,28,44
+Q658636,Al Hirt,person,human,Al Hirt,2,0,6,7
+Q660106,Tré Cool,person,human,Tré Cool,2,0,47,47
+Q660545,Arif Mardin,person,human,Arif Mardin,5,4,21,45
+Q662462,Tim Reynolds,person,human,Tim Reynolds,1,0,52,52
+Q664592,Johnny Green,person,human,John Green,1,0,4,4
+Q667389,The Pretenders,group,musical group,The Pretenders,1,0,23,23
+Q671665,Killer Mike,person,human,Killer Mike,1,1,66,66
+Q679333,Jacknife Lee,person,human,Jacknife Lee,2,1,48,56
+Q682511,Bobby V,person,human,Bobby Valentino,1,0,51,51
+Q684097,My Morning Jacket,group,musical group,My Morning Jacket,3,0,51,58
+Q685595,De La Soul,group,musical group,De La Soul,2,0,48,59
+Q687785,The Four Seasons (band),group,musical group,The Four Seasons,1,0,5,5
+Q690974,Brandy Norwood,person,human,Brandy,3,0,38,41
+Q691006,The Kentucky Headhunters,group,musical group,The Kentucky Headhunters,1,0,33,33
+Q693597,Herman's Hermits,group,musical group,Herman's Hermits,1,0,8,8
+Q699534,Arrested Development (group),group,musical group,Arrested Development,1,1,35,35
+Q703787,Sam Sparro,person,human,Sam Falson,1,0,65,65
+Q704399,Don Felder,person,human,Don Felder,1,0,20,20
+Q704683,Rodney Crowell,person,human,Rodney Crowell,1,0,50,50
+Q704700,John Hartford,person,human,John Hartford,2,1,10,44
+Q704757,The Alchemist (musician),person,human,Alchemist | The Alchemist,3,0,51,65
+Q705333,David Clayton-Thomas,person,human,David Clayton-Thomas,1,0,12,12
+Q705424,Gary Lightbody,person,human,Gary Lightbody,1,0,56,56
+Q706490,Will Jennings,person,human,Will Jennings,4,2,29,41
+Q706518,B. J. Thomas,person,human,B. J. Thomas,1,0,12,12
+Q707504,Brendan O'Brien (music producer),person,human,Brendan O'Brien,3,0,38,45
+Q707967,Bonobo (musician),person,human,Bonobo,2,0,60,65
+Q707990,Pete Rock,person,human,Pete Rock,1,0,67,67
+Q708506,David Banner,person,human,David Banner,1,0,51,51
+Q708963,Allan Sherman,person,human,Allan Sherman,2,0,5,5
+Q709024,Corey Hart (singer),person,human,Corey Hart,1,0,27,27
+Q710282,Ray Stevens,person,human,Ray Stevens,2,0,13,13
+Q710466,Mirwais Ahmadzaï,person,human,Mirwais Ahmadzaï,1,0,43,43
+Q712359,Roger Miller,person,human,Roger Miller,2,0,8,8
+Q712592,Billie Joe Armstrong,person,human,Billie Joe Armstrong,2,0,47,47
+Q712624,Dwele,person,human,Dwele,1,0,50,50
+Q712683,Percy Faith,person,human,Percy Faith,2,1,3,3
+Q712860,Chris Martin,person,human,Chris Martin,3,1,51,65
+Q713286,Mike Dirnt,person,human,Mike Dirnt,2,0,47,47
+Q714375,Leon Thomas,person,human,Leon Thomas,3,1,68,68
+Q714845,The Edge,person,human,David Evans,4,2,30,48
+Q716928,Diamond D,person,human,Diamond D,1,0,39,39
+Q717348,Kevin Gilbert (musician),person,human,Kevin Gilbert,1,0,37,37
+Q717638,Aldo Nova,person,human,Aldo Nova,1,1,39,39
+Q718078,Bob Newhart,person,human,Bob Newhart,2,2,3,3
+Q719035,David Shire,person,human,David Shire,1,1,21,21
+Q719172,Fernando Garibay,person,human,Fernando Garibay,2,0,53,54
+Q720009,Ray LaMontagne,person,human,Ray LaMontagne,1,0,53,53
+Q720576,Nellee Hooper,person,human,Nellee Hooper,3,1,33,48
+Q720599,Tevin Campbell,person,human,Tevin Campbell,1,0,37,37
+Q720742,Robert Goulet,person,human,Robert Goulet,1,1,5,5
+Q721684,Walter Afanasieff,person,human,Walter Afanasieff,7,1,33,41
+Q721943,Eddy Arnold,person,human,Eddy Arnold,1,0,8,8
+Q723009,Giles Martin,person,human,Giles Martin,1,0,67,67
+Q726773,Gnarls Barkley,group,male duo | musical duo,Gnarls Barkley,4,1,49,51
+Q726891,Asia (band),group,musical group,Asia,1,0,25,25
+Q727151,Rodney Jerkins,person,human,"Rodney ""Darkchild"" Jerkins | Rodney Jerkins",9,1,41,64
+Q728310,Joseph Brooks (songwriter),person,human,Joe Brooks,2,1,20,20
+Q728494,Styles P,person,human,David Styles,1,0,64,64
+Q729227,Tommy LiPuma,person,human,Tommy LiPuma,4,2,19,42
+Q730046,Goo Goo Dolls,group,rock band,Goo Goo Dolls,2,0,41,41
+Q730108,Sisqó,person,human,Sisqó,2,0,43,43
+Q730158,The Human League,group,musical group,The Human League,1,0,25,25
+Q733863,Fountains of Wayne,group,musical group,Fountains of Wayne,1,0,46,46
+Q739041,Eric Benét,person,human,Eric Benét,1,0,51,51
+Q740610,Steve Lillywhite,person,human,Steve Lillywhite,5,3,35,48
+Q741522,DJ Toomp,person,human,Toomp,1,0,50,50
+Q742405,Bruce Swedien,person,human,Bruce Swedien,1,0,38,38
+Q742804,TLC (group),group,all-female band | girl group | musical group,TLC,6,2,38,42
+Q743140,Edd Byrnes,person,human,Edd Byrnes,1,0,2,2
+Q744190,Jerry Moss,person,human,Jerry Moss,3,1,8,9
+Q744772,Clipse,group,male duo | musical duo,Clipse,2,0,68,68
+Q744781,Musical Youth,group,musical group,Musical Youth,1,0,26,26
+Q745517,Bad Company,group,musical group,Bad Company,1,0,17,17
+Q753598,Rascal Flatts,group,rock band,Rascal Flatts,1,0,48,48
+Q754094,Rob Thomas (musician),person,human,Rob Thomas,2,2,42,42
+Q765119,Dust Brothers,group,musical group | record production team,Dust Brothers,4,1,39,43
+Q768621,Hanson (band),group,musical group,Hanson,2,0,40,40
+Q772035,Indigo Girls,group,collective author | musical duo,Indigo Girls,1,0,32,32
+Q775938,Petey Pablo,person,human,Petey Pablo,1,0,45,45
+Q785051,Naughty by Nature,group,musical group,Naughty by Nature,1,1,38,38
+Q796594,Rob Fusari,person,human,Rob Fusari,1,0,52,52
+Q806235,Band of Horses,group,musical group,Band of Horses,1,0,53,53
+Q809067,Barry Mann,person,human,Barry Mann,2,1,30,32
+Q810442,Bass Brothers,group,brother duo | record production team | songwriting team,Jeff Bass,1,0,46,46
+Q814065,Larry Mullen Jr.,person,human,"Larry Mullen Jr. | Larry Mullen, Jr.",4,2,30,48
+Q816079,Belly (band),group,musical group,Belly,2,0,36,36
+Q816452,Vampire Weekend,group,musical group,Vampire Weekend,4,2,53,62
+Q818048,Benny Blanco,person,human,Benjamin Levin | Benny Blanco,8,0,53,65
+Q822029,Jonny Buckland,person,human,Jonny Buckland,3,1,51,65
+Q822036,Will Champion,person,human,Will Champion,3,1,51,65
+Q822401,Bernard Edwards,person,human,Bernard Edwards,1,0,29,29
+Q831111,Men at Work,group,musical group,Men at Work,1,1,25,25
+Q832086,Dave Matthews Band,group,musical group,Dave Matthews Band,4,0,39,52
+Q834621,Bono,person,human,Paul Hewson,4,2,30,48
+Q838984,Fun (band),group,musical group,Fun | Fun.,5,2,55,55
+Q841514,Tonic (band),group,rock band,Tonic,1,0,45,45
+Q849429,Underworld (band),group,musical group,Underworld,1,0,59,59
+Q850290,Kool & the Gang,group,musical group,Kool & the Gang,1,1,21,21
+Q850540,Milli Vanilli,group,musical group,Milli Vanilli,1,1,32,32
+Q852335,Fleet Foxes,group,musical group,Fleet Foxes,1,0,64,64
+Q852435,Steely Dan,group,musical group,Steely Dan,4,2,20,43
+Q858388,The Cars,group,rock band,The Cars,1,0,21,21
+Q858738,Big Country,group,musical group,Big Country,1,0,26,26
+Q860283,Bilal (American singer),person,human,Bilal,1,0,58,58
+Q862274,Bill Mack (songwriter),person,human,Bill Mack,1,0,39,39
+Q866207,The Neptunes,group,male duo | musical duo | record production team,The Neptunes,5,0,45,48
+Q868810,Haim (band),group,musical group,Haim,4,0,57,68
+Q873384,Santana (band),group,rock band,Santana,4,4,42,42
+Q873413,Daughtry (band),group,rock band,Daughtry,1,0,50,50
+Q884163,Blind Melon,group,musical group,Blind Melon,1,0,36,36
+Q887911,Bomba Estéreo,group,musical group,Bomba Estéreo,1,0,65,65
+Q887941,Bob Gaudio,person,human,Bob Gaudio,1,0,22,22
+Q888022,Bob Johnston,person,human,Bob Johnston,2,0,12,12
+Q888545,Bobby Goldsboro,person,human,Bobby Goldsboro,2,0,11,11
+Q896109,Boz Scaggs,person,human,Boz Scaggs,1,0,19,19
+Q903185,Brazilian Girls,group,musical group,Brazilian Girls,1,0,51,51
+Q903592,Jon Hopkins,person,human,Jon Hopkins,2,0,61,65
+Q903791,Breakfast Club (band),group,musical group,Breakfast Club,1,0,30,30
+Q907445,Sonny & Cher,group,musical group,Sonny & Cher,1,0,8,8
+Q908933,Donna Summer,person,human,Donna Summer,2,0,22,26
+Q912909,The Raconteurs,group,musical group,The Raconteurs,2,0,49,51
+Q913341,John Farrar,person,human,John Farrar,2,1,17,21
+Q918502,Bruce Hornsby,person,human,Bruce Hornsby,3,1,29,32
+Q920983,Glen Ballard,person,human,Glen Ballard,5,1,33,39
+Q921204,Walter Becker,person,human,Walter Becker,2,1,36,43
+Q924232,Vince Gill,person,human,Vince Gill,1,0,50,50
+Q924298,Jaheim,person,human,Jaheim,1,0,53,53
+Q924578,Chris Thomas (music producer),person,human,Chris Thomas,1,1,48,48
+Q925677,Broken Bells,group,musical group | supergroup,Broken Bells,1,0,53,53
+Q926870,Rick Parashar,person,human,Rick Parashar,1,0,45,45
+Q927415,Paul Williams (songwriter),person,human,Paul Williams,4,2,13,56
+Q927450,Teddy Riley,person,human,Teddy Riley,1,0,53,53
+Q929185,John Rzeznik,person,human,John Rzeznik,1,0,41,41
+Q931174,Shiny Toy Guns,group,musical group,Shiny Toy Guns,1,0,50,50
+Q932655,Howard Greenfield,person,human,Howard Greenfield,2,0,18,19
+Q933550,Mark Murphy (singer),person,human,Mark Murphy,1,0,2,2
+Q933598,D'Angelo,person,human,D'Angelo | D'Angelo & The Vanguard | D'Angelo and The Vanguard,4,2,38,58
+Q934582,Katrina and the Waves,group,musical group,Katrina and the Waves,1,0,28,28
+Q935369,Daniel Lanois,person,human,Daniel Lanois,10,5,29,48
+Q941292,Starland Vocal Band,group,musical group,Starland Vocal Band,3,1,19,19
+Q945778,Chuck Mangione,person,human,Chuck Mangione,1,0,21,21
+Q946170,Jon Secada,person,human,Jon Secada,1,0,35,35
+Q947044,Jay Livingston,person,human,Jay Livingston,1,0,7,7
+Q950309,The B-52s,group,musical group,The B-52s,1,0,35,35
+Q950350,Rob Cavallo,person,human,Rob Cavallo,5,1,41,52
+Q951373,Dallas Austin,person,human,Dallas Austin,5,0,38,48
+Q951532,Crazy Horse (band),group,rock band,Crazy Horse,3,0,37,56
+Q951726,David Essex,person,human,David Essex,1,0,17,17
+Q953918,Mumford & Sons,group,musical group,Mumford & Sons,4,1,53,55
+Q955863,Swing Out Sister,group,musical duo,Swing Out Sister,1,0,30,30
+Q956208,Mick Jones (Foreigner guitarist),person,human,Mick Jones,2,0,28,32
+Q956870,Just Blaze,person,human,Just Blaze,6,0,45,59
+Q959655,Four Tet,person,human,Four Tet,1,0,67,67
+Q961787,Bryan-Michael Cox,person,human,Bryan-Michael Cox,4,0,47,49
+Q961893,Alan Jay Lerner,person,human,Alan Jay Lerner,1,0,1,1
+Q962103,Joe Jackson (musician),person,human,Joe Jackson,1,0,25,25
+Q962811,Mystikal,person,human,Mystikal,1,0,45,45
+Q963044,Allen Toussaint,person,human,Allen Toussaint,2,0,20,49
+Q963960,Sleepy Brown,person,human,Patrick Brown,1,0,38,38
+Q966845,J Balvin,person,human,J Balvin,1,0,61,61
+Q968524,Hugh Padgham,person,human,Hugh Padgham,7,2,26,36
+Q972438,Mike Elizondo,person,human,Mike Elizondo,1,0,59,59
+Q975609,Johnny Mandel,person,human,Johnny Mandel,2,1,8,42
+Q977067,Trombone Shorty,person,human,Trombone Shorty,1,1,64,64
+Q977526,Cutting Crew,group,musical group,Cutting Crew,1,0,30,30
+Q977786,Soul II Soul,group,musical group,Soul II Soul,1,0,32,32
+Q981373,Gene McDaniels,person,human,Gene McDaniels,1,0,17,17
+Q981970,Bob Ludwig,person,human,Bob Ludwig,10,4,45,58
+Q989574,Kenneth Ascher,person,human,Ken Ascher,1,0,17,17
+Q999073,Jerry Kennedy,person,human,Jerry Kennedy,1,0,8,8
+Q1011412,Gojira (band),group,musical group,Gojira,1,0,59,59
+Q1024639,C+C Music Factory,group,musical group,C+C Music Factory,1,0,34,34
+Q1033188,Earl Sweatshirt,person,human,Earl Sweatshirt,1,0,55,55
+Q1035077,Captain & Tennille,group,married couple | musical duo,Captain & Tennille,2,1,18,18
+Q1036131,Dan Snaith,person,human,Caribou,1,0,58,58
+Q1042498,Hunter Hayes,person,human,Hunter Hayes,1,0,55,55
+Q1045752,Phoenix (French band),group,musical group,Phoenix,1,1,52,52
+Q1051182,Nick Cave and the Bad Seeds,group,musical group,Nick Cave and the Bad Seeds,1,0,67,67
+Q1052139,The Roots,group,musical group,The Roots,6,1,42,55
+Q1063111,Jimmy Jam and Terry Lewis,group,male duo | record production team | songwriting team,Jimmy Jam | Jimmy Jam & Terry Lewis | Terry Lewis,4,0,29,48
+Q1066024,The Replacements (band),group,musical group,The Replacements,1,0,33,33
+Q1067043,Charlie Wilson (singer),person,human,Charlie Wilson,2,0,52,58
+Q1070770,Remy Shand,person,human,Remy Shand,1,0,45,45
+Q1074626,Chips Moman,person,human,Chips Moman,1,0,25,25
+Q1077266,Joe (singer),person,human,Joe,2,0,43,45
+Q1101938,Clive Davis,person,human,Clive Davis,4,1,18,51
+Q1111187,Color Me Badd,group,musical group,Color Me Badd,1,0,34,34
+Q1117390,Stockard Channing,person,human,Stockard Channing,1,0,21,21
+Q1129658,Cool & Dre,group,male duo | musical duo | record production team,Cool & Dre,2,0,51,65
+Q1130581,KC and the Sunshine Band,group,musical group,KC and the Sunshine Band,2,1,18,21
+Q1135315,Survivor (band),group,rock band,Survivor,1,0,25,25
+Q1138092,Cover Drive,group,musical group,Amanda Reifer,1,0,65,65
+Q1142566,The National (band),group,musical group,The National,3,1,56,64
+Q1145989,Jay Graydon,person,human,Jay Graydon,2,0,22,24
+Q1146861,Cy Coleman,person,human,Cy Coleman,1,0,1,1
+Q1153370,Brian McKnight,person,human,Brian McKnight,2,0,42,46
+Q1155915,Spoon (band),group,musical group,Spoon,1,0,65,65
+Q1159082,Dan Hill,person,human,Dan Hill,1,1,39,39
+Q1161663,Stray Cats,group,musical group,Stray Cats,1,0,25,25
+Q1164355,Dann Huff,person,human,Dann Huff,1,0,56,56
+Q1164670,Danny Kortchmar,person,human,Danny Kortchmar,4,0,28,36
+Q1166988,Daryl Hall,person,human,Daryl Hall,1,0,28,28
+Q1174771,David Houston (singer),person,human,David Houston,1,0,9,9
+Q1175745,David Morales,person,human,David Morales,1,0,38,38
+Q1176607,Ross Bagdasarian,person,human,David Seville,1,0,1,1
+Q1178477,Dawaun Parker,person,human,Dawaun Parker,1,0,56,56
+Q1178760,Tony Orlando and Dawn,group,musical group,Dawn featuring Tony Orlando,1,0,16,16
+Q1189670,Scooter Braun,person,human,"Scott ""Scooter"" Braun | Scott Braun",2,0,59,64
+Q1189986,John Michael Montgomery,person,human,John Michael Montgomery,2,0,37,38
+Q1190500,Teddy Geiger,person,human,Teddy Geiger,1,0,61,61
+Q1192339,Ewan MacColl,person,human,Ewan MacColl,1,1,15,15
+Q1200415,Sugarland,group,musical group,Sugarland,1,0,48,48
+Q1209674,Dick Gregory,person,human,Dick Gregory,1,0,4,4
+Q1225141,T Bone Burnett,person,human,T Bone Burnett,3,3,44,51
+Q1228440,Disclosure (band),group,musical duo,Disclosure | Guy Lawrence,4,0,56,63
+Q1229914,Mat Zo,person,human,Mat Zo,1,0,57,57
+Q1232951,Rob Hyman,person,human,Rob Hyman,1,0,27,27
+Q1238931,Don Black (lyricist),person,human,Don Black,1,0,9,9
+Q1239933,Donald Glover,person,human,Childish Gambino | Donald Glover,5,2,57,61
+Q1243718,Queens of the Stone Age,group,musical group,Queens of the Stone Age,3,0,56,66
+Q1246237,Freddie Gibbs,person,human,Freddie Gibbs,1,0,63,63
+Q1248990,Mayer Hawthorne,person,human,Mayer Hawthorne,1,0,64,64
+Q1259060,Jimmy Bowen,person,human,Jimmy Bowen,2,1,9,10
+Q1259115,Jerry Leiber and Mike Stoller,group,male duo | songwriting team,Jerry Leiber & Mike Stoller,1,0,12,12
+Q1266083,Lenny Kaye,person,human,Lenny Kaye,1,0,30,30
+Q1274807,Fred Ebb,person,human,Fred Ebb,2,0,5,23
+Q1278365,Easy Mo Bee,person,human,Easy Mo Bee,1,0,47,47
+Q1281741,Otis Blackwell,person,human,John Davenport,1,0,1,1
+Q1282268,Ed Ames,person,human,Ed Ames,3,0,10,10
+Q1282980,Eddie Snyder,person,human,Eddie Snyder,2,0,9,12
+Q1287983,Jimmy Webb,person,human,Jimmy L. Webb | Jimmy Webb,3,1,10,11
+Q1291981,All-4-One,group,musical group,All-4-One,2,0,37,38
+Q1295870,Maurice White,person,human,Maurice White,1,0,22,22
+Q1305608,Leslie Bricusse,person,human,Leslie Bricusse,2,1,5,7
+Q1321179,Charles Kelley,person,human,Charles Kelley,1,1,53,53
+Q1333939,Joe South,person,human,Joe South,2,1,12,14
+Q1334295,Howard Ashman,person,human,Howard Ashman,2,0,35,35
+Q1335425,Mike Campbell (musician),person,human,Mike Campbell,3,0,28,32
+Q1337779,Raphael Saadiq,person,human,Raphael Saadiq,6,1,45,67
+Q1344949,The Blues Brothers,group,musical group,The Blues Brothers,1,0,22,22
+Q1349627,Kirk Franklin,person,human,Kirk Franklin,1,0,41,41
+Q1350758,Flood (producer),person,human,Flood,3,1,39,48
+Q1351671,Eric Stefani,person,human,Eric Stefani,1,0,40,40
+Q1354843,MGK,person,human,Machine Gun Kelly,1,0,65,65
+Q1355154,Madeon,person,human,Madeon,1,0,63,63
+Q1355431,Michael Kiwanuka,person,human,Michael Kiwanuka,1,0,63,63
+Q1355578,Ghost (Swedish band),group,musical group,Ghost,1,0,61,61
+Q1356434,Marc Cohn,person,human,Marc Cohn,2,1,34,34
+Q1358202,Ludwig Göransson,person,human,Ludwig Göransson,5,2,60,65
+Q1358683,Wilson Phillips,group,musical group,Wilson Phillips,3,0,33,33
+Q1361074,Kris Kross,group,male duo | musical duo,Kris Kross,1,0,35,35
+Q1363692,Jerry Herman,person,human,Jerry Herman,1,1,7,7
+Q1367289,Michael Masser,person,human,Michael Masser,2,0,29,30
+Q1367939,Esmond Edwards,person,human,Esmond Edwards,1,0,8,8
+Q1369148,John Mayer Trio,group,musical group,John Mayer Trio,1,0,49,49
+Q1370642,Robert Glasper,person,human,Robert Glasper | Robert Glasper Experiment,3,2,55,65
+Q1370974,Peter Allen (musician),person,human,Peter Allen,2,0,17,24
+Q1373347,Martie Maguire,person,human,Martie Maguire,1,1,49,49
+Q1378643,Maxwell (musician),person,human,Maxwell | Musze,4,1,39,52
+Q1386683,Gil Norton,person,human,Gil Norton,2,0,50,50
+Q1386899,Guy Clark,person,human,Guy Clark,1,0,50,50
+Q1387726,Luis Fonsi,person,human,Luis Fonsi,2,0,60,60
+Q1390322,Alan Moulder,person,human,Alan Moulder,3,0,39,54
+Q1392679,Cardiak,person,human,Cardiak,1,0,64,64
+Q1413926,XTC,group,musical ensemble | musical group,XTC,1,0,35,35
+Q1417412,Stargate (music producers),group,record production team | songwriting team,"Mikkel S. Eriksen | Mikkel Storleer Eriksen, Tor Erik Hermansen | StarGate | Stargate | Tor Erik Hermansen",7,0,50,60
+Q1427240,The Knack,group,musical group,The Knack,1,0,22,22
+Q1431685,Si Zentner,person,human,Si Zentner,2,0,4,4
+Q1453045,Armando Manzanero,person,human,Armando Manzanero,1,0,14,14
+Q1453398,Raheem DeVaughn,person,human,Raheem DeVaughn,1,0,53,53
+Q1458124,Jesse Harris,person,human,Jesse Harris,1,1,45,45
+Q1460017,The Band Perry,group,musical group,The Band Perry,1,0,54,54
+Q1474254,Three Dog Night,group,musical group,Three Dog Night,1,0,14,14
+Q1475248,Joe Reisman,person,human,Joe Reisman,2,0,10,12
+Q1476499,Hootie & the Blowfish,group,musical group,Hootie & the Blowfish,1,1,38,38
+Q1494813,Gary Baker (songwriter),person,human,Gary Baker,1,0,37,37
+Q1494942,Gary Puckett & The Union Gap,group,musical group,Gary Puckett & The Union Gap,1,0,11,11
+Q1511182,Static Major,person,human,Static Major,1,0,51,51
+Q1514469,Norman Blake (American musician),person,human,Norman Blake,1,1,44,44
+Q1529764,Glass Tiger,group,rock band,Glass Tiger,1,0,29,29
+Q1531129,Glenn Yarbrough,person,human,Glenn Yarbrough,1,0,8,8
+Q1532874,Chilly Gonzales,person,human,Chilly Gonzales,1,1,56,56
+Q1533339,The Go-Go's,group,musical group,The Go-Go's,1,0,24,24
+Q1534428,Johnny Horton,person,human,Johnny Horton,1,1,2,2
+Q1535105,Little Dragon,group,musical group,Little Dragon,1,0,57,57
+Q1543967,Nu Shooz,group,musical group,Nu Shooz,1,0,29,29
+Q1544942,Greg Kurstin,person,human,Greg Kurstin,9,3,55,65
+Q1552233,Tone Loc,person,human,Tone Lōc,1,0,32,32
+Q1568183,The Swingles,group,musical group,The Swingle Singers,2,1,6,6
+Q1569364,The New Christy Minstrels,group,musical group,The New Christy Minstrels,1,0,5,5
+Q1576168,Simon Hale,person,human,Simon Hale,1,0,57,57
+Q1586034,Harpers Bizarre,group,rock band,Harpers Bizarre,1,0,10,10
+Q1586454,Harry Chapin,person,human,Harry Chapin,1,0,15,15
+Q1587936,Harvey Schmidt,person,human,Harvey Schmidt,1,0,10,10
+Q1588690,Mavis Rivers,person,human,Mavis Rivers,1,0,2,2
+Q1592924,Bangladesh (music producer),person,human,"Shondrae ""Mr. Bangladesh"" Crawford",2,0,51,52
+Q1597011,Peter Matz,person,human,Peter Matz,1,0,29,29
+Q1620897,Paul Francis Webster,person,human,Paul Francis Webster,3,1,2,9
+Q1636188,Organized Noize,group,musical group | record production team,Organized Noize | Ray Murray | Rico Wade,2,0,38,44
+Q1645066,Shelby Singleton,person,human,Shelby Singleton,1,0,11,11
+Q1645182,Michael Omartian,person,human,Michael Omartian,4,2,23,34
+Q1646155,Mark Taylor (music producer),person,human,Mark Taylor,1,0,42,42
+Q1647255,Joe Harnell,person,human,Joe Harnell,1,0,5,5
+Q1649612,The Matrix (production team),group,record production team | songwriting team,The Matrix,2,0,45,46
+Q1653721,Kuk Harrell,person,human,Kuk Harrell | Thaddis Harrell,9,1,50,64
+Q1670579,MFSB,group,musical group,MFSB,1,1,21,21
+Q1677212,Jack Splash,person,human,Jack Splash,1,0,56,56
+Q1678835,Jake One,person,human,Jake One,1,0,55,55
+Q1679412,SWV,group,girl group,SWV,1,0,36,36
+Q1681299,James William Guercio,person,human,James Guercio | James William Guercio,5,1,12,19
+Q1684315,Jay Electronica,person,human,Jay Electronica,2,0,63,64
+Q1685123,The Trammps,group,musical group,The Trammps,1,1,21,21
+Q1685876,John Kander,person,human,John Kander,2,0,5,23
+Q1689190,Jim Peterik,person,human,Jim Peterik,1,0,25,25
+Q1689346,Jimmy Dean,person,human,Jimmy Dean,2,0,4,4
+Q1699148,John Anderson (singer),person,human,John Anderson,1,0,50,50
+Q1702360,Johnny McDaid,person,human,Johnny McDaid,2,0,57,64
+Q1702399,Johnny Rivers,person,human,Johnny Rivers,1,1,10,10
+Q1749961,The Brothers Four,group,musical group,The Brothers Four,1,0,3,3
+Q1753111,The 5th Dimension,group,musical group,The 5th Dimension,6,3,10,12
+Q1755990,The Judds,group,country music duo | musical group,The Judds,1,0,27,27
+Q1759882,The New Vaudeville Band,group,musical group,The New Vaudeville Band,1,0,9,9
+Q1770918,Frankie Sullivan,person,human,Frankie Sullivan,1,0,25,25
+Q1777698,Evanescence,group,rock band,Evanescence,3,1,46,46
+Q1780451,Tavares (group),group,musical group,Tavares,1,1,21,21
+Q1798554,Adam and the Ants,group,musical group,Adam and the Ants,1,0,24,24
+Q1803720,Peter Asher,person,human,Peter Asher,6,0,13,20
+Q1806079,Larry Klein,person,human,Larry Klein,1,1,50,50
+Q1811634,Ledisi,person,human,Ledisi,6,0,50,68
+Q1897911,Meek Mill,person,human,Meek Mill,1,0,62,62
+Q1929388,Michael Sembello,person,human,Michael Sembello,3,0,26,26
+Q1933051,Alabama Shakes,group,rock band,Alabama Shakes,3,1,55,58
+Q1936300,Ramsey Lewis,person,human,Ramsey Lewis Trio,1,0,8,8
+Q1939469,Mitch Leigh,person,human,Mitch Leigh,1,0,9,9
+Q1948488,Morris Albert,person,human,Morris Albert,2,0,18,18
+Q1951576,Wild Cherry (band),group,musical group,Wild Cherry,1,0,19,19
+Q1955333,Musiq Soulchild,person,human,Musiq | Musiq Soulchild,3,0,45,60
+Q1972952,Ryan Lewis,person,human,Ryan Lewis,2,0,56,56
+Q1993229,Clinic (band),group,musical group,Clinic,1,0,45,45
+Q2025676,Cirkut,person,human,Cirkut | Henry Walter,8,0,56,68
+Q2026020,Andreas Carlsson,person,human,Andreas Carlsson,1,0,42,42
+Q2026055,Bonnie McKee,person,human,Bonnie McKee,1,0,56,56
+Q2026098,Ammo (music producer),person,human,Ammo,2,0,53,57
+Q2026304,Greg Wells,person,human,Greg Wells,1,0,53,53
+Q2026379,Tricky Stewart,person,human,"C. ""Tricky"" Stewart | Chris ""Tricky"" Stewart | Christopher ""Tricky"" Stewart | Christopher A. Stewart | Christopher Stewart",9,1,50,65
+Q2026621,Sandy Vee,person,human,Sandy Vee,3,0,53,54
+Q2054753,Robert Russell Bennett,person,human,Robert Russell Bennett,1,0,2,2
+Q2073970,Nipsey Hussle,person,human,Nipsey Hussle,1,0,61,61
+Q2078198,The Brothers Johnson,group,musical group,The Brothers Johnson,1,0,19,19
+Q2080305,Tony Kanal,person,human,Tony Kanal,1,0,48,48
+Q2080733,Anthony Rossomando,person,human,Anthony Rossomando,1,0,61,61
+Q2093725,Stacy Barthe,person,human,Stacy Barthe,1,0,64,64
+Q2096837,Panda Bear (musician),person,human,Panda Bear,1,1,56,56
+Q2117272,Tom Petty and the Heartbreakers,group,rock band,Tom Petty and the Heartbreakers,3,0,42,57
+Q2118895,The Association,group,musical group,The Association,1,0,10,10
+Q2121062,The Weeknd,person,human,Abel Tesfaye | The Weeknd | the Weeknd,5,0,58,64
+Q2126091,Brett James,person,human,Brett James,1,0,49,49
+Q2148326,Rhymefest,person,human,Rhymefest,1,0,47,47
+Q2151151,Richard Podolor,person,human,Richard Podolor,1,0,14,14
+Q2164074,Sha Na Na,group,musical group,Sha Na Na,1,0,21,21
+Q2165175,The Soundtrack of Our Lives,group,musical group,The Soundtrack of Our Lives,1,0,45,45
+Q2248393,Kelly Price,person,human,Kelly Price,1,0,54,54
+Q2253911,Bill Bottrell,person,human,Bill Bottrell,3,1,37,38
+Q2257633,Robert Mersey,person,human,Bob Mersey,2,0,8,9
+Q2278679,Claude Kelly,person,human,Claude Kelly,1,0,54,54
+Q2300842,The Lox,group,musical group,The LOX,1,0,64,64
+Q2329709,Pusha T,person,human,Pusha T | Terrence Thornton,3,0,61,68
+Q2338060,Gus Dudgeon,person,human,Gus Dudgeon,4,0,13,18
+Q2338747,James Guthrie (music producer),person,human,James Guthrie,1,0,23,23
+Q2353921,Steve Jordan (drummer),person,human,Steve Jordan,1,0,49,49
+Q2373269,Brenda Russell,person,human,Brenda Russell,1,0,31,31
+Q2406179,Tank (entertainer),person,human,Tank,1,0,50,50
+Q2409423,The Amazing Rhythm Aces,group,musical group,Amazing Rhythm Aces,1,0,18,18
+Q2410071,The Browns,group,group of siblings | musical group | musical trio | sibling musical trio,The Browns,1,0,2,2
+Q2410565,The Cox Family,group,musical group,The Cox Family,1,1,44,44
+Q2411241,The Fairfield Four,group,musical group,The Fairfield Four,1,1,44,44
+Q2412483,The Lettermen,group,musical group | musical trio | vocal group,The Lettermen,1,0,4,4
+Q2423216,The Smeezingtons,group,record production team | songwriting team,Ari Levine | Shampoo Press & Curl | The Smeezingtons,11,3,53,60
+Q2428968,Ben Keith,person,human,Ben Keith,1,0,36,36
+Q2439753,Tom Jones (lyricist),person,human,Tom Jones,1,0,10,10
+Q2440489,Rich Costey,person,human,Rich Costey,2,0,50,50
+Q2442610,Tony Hoffer,person,human,Tony Hoffer,1,0,43,43
+Q2463078,Joe Esposito (singer),person,human,Joe Esposito,1,0,26,26
+Q2466911,Paul Samwell-Smith,person,human,Paul Samwell-Smith,1,0,16,16
+Q2504465,World Party,group,musical group,World Party,1,0,33,33
+Q2510603,Richard Dashut,person,human,Richard Dashut,1,1,20,20
+Q2541526,Tainy,person,human,Tainy,4,1,61,68
+Q2545615,Fher Olvera,person,human,Fher Olvera,1,1,42,42
+Q2549075,Ward Swingle,person,human,Ward Swingle,1,0,6,6
+Q2553024,Wayne Carson,person,human,Wayne Carson,1,1,25,25
+Q2569126,Luis Resto (musician),person,human,Luis Resto,1,0,46,46
+Q2577067,Graham Marsh,person,human,Graham Marsh,1,0,53,53
+Q2586466,Ken Nelson (British music producer),person,human,Ken Nelson,1,1,46,46
+Q2604214,Major Lazer,group,musical group,Major Lazer,1,0,64,64
+Q2661840,Dave Fortman,person,human,Dave Fortman,1,0,46,46
+Q2669601,Boi-1da,person,human,Boi-1da | Matthew Samuels,11,0,53,65
+Q2695159,Lalah Hathaway,person,human,Lalah Hathaway,3,1,59,67
+Q2702027,Salaam Remi,person,human,Salaam Remi,2,0,39,50
+Q2713723,Pat Monahan,person,human,Patrick Monahan,1,0,44,44
+Q2719793,Brecker Brothers,group,male duo | musical duo,Brecker Brothers,1,0,18,18
+Q2748803,Iggy Azalea,person,human,Iggy Azalea,3,0,57,57
+Q2749272,Dre & Vidal,group,duo,Vidal Davis,2,0,47,47
+Q2760347,Nate Ruess,person,human,Nate Ruess,2,1,55,56
+Q2761016,Bill Champlin,person,human,Bill Champlin,1,0,22,22
+Q2783855,Kacey Musgraves,person,human,Kacey Musgraves,2,1,56,61
+Q2818542,88-Keys,person,human,88-Keys,1,0,64,64
+Q2841033,Amanda Ghost,person,human,Amanda Ghost,2,0,49,52
+Q2855190,Jeppe Laursen,person,human,Jeppe Laursen,1,0,54,54
+Q2891635,Dave Haywood,person,human,Dave Haywood,1,1,53,53
+Q2899818,Lil Durk,person,human,Lil Durk,1,0,64,64
+Q2908446,Makeba Riddick,person,human,Makeba Riddick,3,0,53,54
+Q2914736,Ezra Koenig,person,human,Ezra Koenig,2,0,59,62
+Q2917080,Rostam Batmanglij,person,human,Rostam Batmanglij,1,0,63,63
+Q2925647,Brisco (rapper),person,human,Brisco,1,0,51,51
+Q2957248,Tracy Bonham,person,human,Tracy Bonham,1,0,39,39
+Q3013247,Dan Wilson (musician),person,human,Dan Wilson,4,2,49,66
+Q3027728,Digable Planets,group,musical group,Digable Planets,1,0,36,36
+Q3074919,LaShawn Daniels,person,human,LaShawn Daniels,2,0,43,43
+Q3076050,YG (rapper),person,human,YG,1,0,64,64
+Q3077138,The Underdogs (music producers),group,musical group | record production team,The Underdogs,1,0,46,46
+Q3086864,Fred Jerkins III,person,human,Fred Jerkins III,1,0,43,43
+Q3101707,Switch (music producer),person,human,Switch,1,0,51,51
+Q3110109,Nottz,person,human,Nottz,1,0,50,50
+Q3116196,Greg Collins (music producer),person,human,Greg Collins,2,1,48,48
+Q3116385,Gregory Porter,person,human,Gregory Porter,1,0,63,63
+Q3174000,Los Lonely Boys,group,rock band,Los Lonely Boys,2,0,47,47
+Q3179035,Jimmy Douglass,person,human,Jimmy Douglass,5,0,46,60
+Q3180042,Joe Darion,person,human,Joe Darion,1,0,9,9
+Q3181524,John Forté,person,human,John Forté,1,0,39,39
+Q3195834,Kevin Briggs (music producer),person,human,"Kevin ""Shekspere"" Briggs",1,0,42,42
+Q3204794,Sacha Skarbek,person,human,Sacha Skarbek,1,0,49,49
+Q3206147,LRoc,person,human,LRoc,1,0,48,48
+Q3229498,Lenny Waronker,person,human,Lenny Waronker,1,0,17,17
+Q3256698,Little Louie Vega,person,human,Louie Vega,1,0,59,59
+Q3266912,The Brian Setzer Orchestra,group,musical group,Brian Setzer Orchestra,1,0,41,41
+Q3267061,Ted Jensen,person,human,Ted Jensen,4,1,45,52
+Q3280682,Fraser T. Smith,person,human,Fraser T Smith | Fraser T. Smith,2,1,54,57
+Q3280725,Eg White,person,human,Eg White,3,0,51,57
+Q3288013,Sharon Jones & the Dap-Kings,group,musical group,Sharon Jones & The Dap-Kings,1,0,57,57
+Q3288513,Ron Fair,person,human,Ron Fair,4,0,45,53
+Q3288561,Richard Finch (producer),person,human,Richard Finch,1,1,21,21
+Q3291768,Alex González (musician),person,human,Alex González,1,1,42,42
+Q3293994,Mark Batson,person,human,Mark Batson,1,0,44,44
+Q3296741,Graham Central Station,group,musical group,Graham Central Station,1,0,17,17
+Q3302436,Ralph Stanley,person,human,Ralph Stanley,1,1,44,44
+Q3307638,Stuart Duncan,person,human,Stuart Duncan,1,1,44,44
+Q3318215,René Moore,person,human,Rene Moore,1,0,38,38
+Q3342413,No I.D.,person,human,Dion Wilson | No I.D.,5,0,60,65
+Q3431589,Rick Nowels,person,human,Rick Nowels,1,1,39,39
+Q3431664,Rico Love,person,human,Rico Love,1,0,52,52
+Q3432151,Justin Vernon,person,human,Justin Vernon,5,0,54,64
+Q3445057,Future (rapper),person,human,Future,3,0,59,67
+Q3445712,Maejor,person,human,Maejor,1,0,59,59
+Q3446154,The Runners (production duo),group,duo | record production team,The Runners,1,0,54,54
+Q3449364,Ab-Soul,person,human,Ab-Soul,1,0,56,56
+Q3453424,Russ Titelman,person,human,Russ Titelman,6,3,29,37
+Q3457235,Hit-Boy,person,human,Hit-Boy,5,0,56,65
+Q3459333,Nathan Chapman (music producer),person,human,Nathan Chapman,4,2,52,58
+Q3474456,Savan Kotecha,person,human,Savan Kotecha,2,0,62,65
+Q3491792,Soundz,person,human,Soundz,2,0,54,59
+Q3498517,Stephen Bishop (singer),person,human,Stephen Bishop,1,0,20,20
+Q3511888,T-Minus (producer),person,human,T-Minus,2,0,56,61
+Q3517940,Ten City,group,musical group,Ten City,1,0,64,64
+Q3518888,Terry Britten,person,human,Terry Britten,2,2,27,27
+Q3518890,Terry Cashman,person,human,Terry Cashman,1,0,16,16
+Q3599072,40 (music producer),person,human,"40 | Noah ""40"" Shebib | Noah Shebib",7,0,54,61
+Q3608376,Tycho (musician),person,human,Tycho,2,0,59,62
+Q3613587,Amanda McBroom,person,human,Amanda McBroom,1,0,23,23
+Q3626966,Harry Styles,person,human,Harry Styles,5,2,63,65
+Q3641319,Bob Merrill,person,human,Bob Merrill,2,0,7,7
+Q3641411,Bobby Russell,person,human,Bobby Russell,2,1,11,11
+Q3655834,Paweł Sęk,person,human,Pawel Sek,1,0,56,56
+Q3676126,Chynna Phillips,person,human,Chynna Phillips,1,0,33,33
+Q3700226,Carnie Wilson,person,human,Carnie Wilson,1,0,33,33
+Q3703615,Davide Rossi,person,human,Davide Rossi,1,0,65,65
+Q3723527,Elliot Scheiner,person,human,Elliot Scheiner,1,1,43,43
+Q3752688,Freddie Perren,person,human,Freddie Perren,4,1,21,22
+Q3802157,Irving Gordon,person,human,Irving Gordon,1,1,34,34
+Q3806282,Jake Gosling,person,human,Jake Gosling,2,0,57,58
+Q3807412,Jason Lader,person,human,Jason Lader,2,0,49,57
+Q3807777,Jeff Coffin,person,human,Jeff Coffin,1,0,52,52
+Q3811600,Justin Tranter,person,human,Justin Drew Tranter | Justin Tranter,2,0,60,67
+Q3814461,Ken Caillat,person,human,Ken Caillat,1,1,20,20
+Q3874074,Neal Avron,person,human,Neal Avron,1,0,59,59
+Q3897555,Pat Thrall,person,human,Pat Thrall,2,0,55,55
+Q3901462,Philip Lawrence (songwriter),person,human,Philip Lawrence,6,2,53,68
+Q3940095,Roger Nichols (sound engineer),person,human,Roger Nichols,1,1,43,43
+Q3973201,Stephen Lipson,person,human,Stephen Lipson,2,0,35,42
+Q3973356,Steve James (DJ),person,human,Steve James,1,0,59,59
+Q4009028,Vaughn Meader,person,human,Vaughn Meader,2,1,5,5
+Q4038837,Flume (musician),person,human,Flume,2,1,59,62
+Q4042182,Kidd Kidd,person,human,Kidd Kidd,1,0,51,51
+Q4093891,Chuck Plotkin,person,human,Chuck Plotkin,4,0,27,37
+Q4151476,Larry Hoover,person,human,Larry Hoover Jr.,1,0,64,64
+Q4257369,Carolyn Leigh,person,human,Carolyn Leigh,1,0,1,1
+Q4281229,Ben Margulies,person,human,Ben Margulies,2,0,33,33
+Q4354218,Scott Litt,person,human,Scott Litt,3,0,34,36
+Q4355977,Spike Stent,person,human,"Mark ""Spike"" Stent | Mark 'Spike' Stent | Mark Stent | Spike Stent",16,2,47,67
+Q4368975,James Poyser,person,human,James Poyser,1,0,48,48
+Q4381016,Draco Rosa,person,human,Robi Dräco Rosa | Robi Rosa,2,0,42,42
+Q4382250,Chris Thomas King,person,human,Chris Thomas King,1,1,44,44
+Q4387765,Jesus Jones,group,musical group,Jesus Jones,1,0,34,34
+Q4411471,Jack Douglas (music producer),person,human,Jack Douglas,2,1,24,24
+Q4413462,Pat McCarthy (music producer),person,human,Pat McCarthy,2,0,41,41
+Q4444669,Bone Thugs-n-Harmony,group,musical group,Bone Thugs-n-Harmony,1,0,38,38
+Q4643481,7669 (group),group,girl group,Angela Hunte,1,0,53,53
+Q4661964,Aaron Dessner,person,human,Aaron Dessner,4,1,63,67
+Q4671711,Baauer,person,human,Baauer,1,0,63,63
+Q4703731,Al De Lory,person,human,Al De Lory,3,1,10,11
+Q4704778,Al Schmitt,person,human,Al Schmitt,3,2,42,47
+Q4704813,Al Shux,person,human,Al Shuckburg | Al Shux,4,0,53,64
+Q4712334,Albhy Galuten,person,human,Albhy Galuten,4,1,21,23
+Q4731837,Allen Reynolds,person,human,Allen Reynolds,1,0,20,20
+Q4731869,Allen Shamblin,person,human,Allen Shamblin,1,0,53,53
+Q4731887,Allen Stone,person,human,Allen Stone,1,0,56,56
+Q4749240,Amy Holland,person,human,Amy Holland,1,0,23,23
+Q4749429,Amy Wadge,person,human,Amy Wadge,1,1,58,58
+Q4756780,Andrew Dawson (music producer),person,human,Andrew Dawson,6,0,48,55
+Q4756824,Andrew Dost,person,human,Andrew Dost,1,1,55,55
+Q4758985,Andrew Wyatt,person,human,Andrew Wyatt,3,0,54,66
+Q4762934,Angelo Petraglia,person,human,Angelo Petraglia,1,1,52,52
+Q4772978,Anthony M. Jones,person,human,Anthony M. Jones,1,0,64,64
+Q4790444,Ariel Rechtshaid,person,human,Ariel Rechtshaid,4,1,59,64
+Q4803167,Asa Taccone,person,human,Asa Taccone,1,0,64,64
+Q4827179,Autumn Rowe,person,human,Autumn Rowe,2,1,64,64
+Q4833899,BA Robertson,person,human,B. A. Robertson,1,0,32,32
+Q4885339,Ben Bridwell,person,human,Ben Bridwell,1,0,56,56
+Q4886079,Ben Lovett,person,human,Ben Lovett,1,0,54,54
+Q4886173,Ben Mink,person,human,Ben Mink,3,0,35,35
+Q4892868,Harv,person,human,Bernard Harvey | Harv,3,0,64,64
+Q4894402,Bernie Grundman,person,human,Bernie Grundman,4,2,46,60
+Q4896702,Best Kept Secret (production team),group,musical group,Craig Balmoris,1,0,65,65
+Q4908683,Bill Danoff,person,human,Bill Danoff,1,0,19,19
+Q4911099,Bill Szymczyk,person,human,Bill Szymczyk,4,1,18,20
+Q4912302,Billy Bush (music producer),person,human,Billy Bush,1,0,41,41
+Q4913336,Billy Steinberg,person,human,Billy Steinberg,1,1,39,39
+Q4924351,Blake Chancey,person,human,Blake Chancey,1,0,42,42
+Q4924438,Blake Mills,person,human,Blake Mills,1,0,58,58
+Q4933435,Bob Montgomery (songwriter),person,human,Bob Montgomery,1,0,11,11
+Q4941750,Bones Howe,person,human,Bones Howe,2,1,12,12
+Q4947167,Bosco Mann,person,human,Gabriel Roth,1,1,50,50
+Q4950345,Julie Gold,person,human,Julie Gold,1,1,33,33
+Q4962946,Brian Alexander Morgan,person,human,Brian Alexander Morgan,1,0,59,59
+Q4963821,Brian Gardner,person,human,"Brian ""Big Bass"" Gardner | Brian Gardner",8,1,45,56
+Q4965069,Brian Potter (musician),person,human,Brian Potter,1,0,18,18
+Q4970416,Snoh Aalegra,person,human,Snoh Aalegra,1,0,64,64
+Q4976044,Brown Bannister,person,human,Brown Bannister,1,0,34,34
+Q4980011,Bryan Carrigan,person,human,Bryan Carrigan,1,0,60,60
+Q4980674,Bryce Dessner,person,human,Bryce Dessner,1,0,64,64
+Q5002447,Butcher Bros.,group,sibling duo,Joe Nicolo,2,0,36,36
+Q5042096,Carlos Niño,person,human,Carlos Niño,1,0,67,67
+Q5077027,Charles Dye,person,human,Charles Dye,1,0,42,42
+Q5078085,Charles Goodan,person,human,Charles Goodan,1,1,42,42
+Q5081928,Charles Randolph Grean,person,human,Charles Randolph Grean,1,0,3,3
+Q5082533,Charles Singleton (songwriter),person,human,Charles Singleton,1,0,9,9
+Q5084390,Charli XCX,person,human,Charli XCX,4,1,57,67
+Q5107265,Chris Lord-Alge,person,human,Chris Lord-Alge,4,1,47,52
+Q5108030,Chris Sharp,person,human,Chris Sharp,1,1,44,44
+Q5108148,Chris Stapleton,person,human,Chris Stapleton,1,0,58,58
+Q5108284,Chris Tompkins,person,human,Chris Tompkins,1,0,50,50
+Q5112812,Christopher Mario Testa,person,human,Chris Testa,2,2,49,49
+Q5112942,Christopher Neil,person,human,Christopher Neil,1,0,32,32
+Q5115502,Chuck Harmony,person,human,Chuck Harmony,1,0,51,51
+Q5120491,Cidny Bullens,person,human,Cindy Bullens,1,0,21,21
+Q5134230,Clinton Sparks,person,human,Clinton Sparks,1,0,54,54
+Q5142668,Cole M.G.N.,person,human,Cole Marsden Greif-Neill,1,1,57,57
+Q5181109,Craig Kallman,person,human,Craig Kallman,2,0,61,61
+Q5181608,Craig Wiseman,person,human,Craig Wiseman,1,0,47,47
+Q5203158,D'Mile,person,human,"D'Mile | Dernst ""D'Mile"" Emile II | Dernst Emile II",8,3,63,67
+Q5203214,D'Wayne Wiggins,person,human,"Dwayne ""D. Wigg"" Wiggins",1,0,47,47
+Q5205321,DJ Frank E,person,human,Justin Franks,1,0,58,58
+Q5205376,The 45 King,person,human,The 45 King,1,0,43,43
+Q5205480,DJ Swivel,person,human,"Jordan ""DJ Swivel"" Young",1,0,57,57
+Q5213602,Dan Grech-Marguerat,person,human,Dan Grech-Marguerat,1,0,51,51
+Q5214167,Dan Parry,person,human,Dan Parry,3,1,53,57
+Q5217666,Daniel James (music producer),person,human,Daniel James,1,0,64,64
+Q5225463,Darryl Swann,person,human,Darryl Swann,1,0,43,43
+Q5226163,Daryl Dragon,person,human,Daryl Dragon,1,1,18,18
+Q5228898,Dave Hall (music producer),person,human,Dave Hall,1,0,38,38
+Q5228902,Dave Hamelin,person,human,Dave Hamelin,2,1,65,67
+Q5230082,Dave Way,person,human,Dave Way,2,0,43,44
+Q5231035,David Baerwald,person,human,David Baerwald,1,0,37,37
+Q5234004,David Gamson,person,human,David Gamson,1,0,55,55
+Q5235816,David Kahne,person,human,David Kahne,1,1,37,37
+Q5238027,David Nichtern,person,human,David Nichtern,1,0,17,17
+Q5241393,David Z (producer),person,human,David Z,1,0,32,32
+Q5246414,Dean Pitchford,person,human,Dean Pitchford,1,0,23,23
+Q5250110,Deep Cotton,group,musical duo,"Nate ""Rocket"" Wonder",2,0,61,66
+Q5251036,Deezle,person,human,"Darius ""Deezle"" Harrison",1,0,51,51
+Q5252931,Del McCoury Band,group,musical ensemble,The Del McCoury Band,1,0,50,50
+Q5267639,Devo Harris,person,human,Devo Springsteen,1,0,48,48
+Q5289741,Dom Morley,person,human,Dom Morley,1,1,50,50
+Q5292661,Don Gehman,person,human,Don Gehman,2,0,25,39
+Q5300470,Doug Fenske,person,human,Doug Fenske,1,0,55,55
+Q5302435,Doveman,person,human,Thomas Bartlett,1,0,64,64
+Q5304002,Dr. Buzzard's Original Savannah Band,group,musical group,Dr. Buzzard's Original Savannah Band,1,0,19,19
+Q5306639,Dreamlab (production team),group,group of humans | production team,Dreamlab,1,0,64,64
+Q5307304,Drew and Shannon,group,duo,Shannon Sanders,1,0,44,44
+Q5321360,E*vax,person,human,E*vax,1,0,64,64
+Q5351107,El DeBarge,person,human,El DeBarge,1,0,54,54
+Q5354186,PJ Morton,person,human,PJ Morton,5,1,60,65
+Q5372258,Emily Lazar,person,human,Emily Lazar,7,0,54,67
+Q5386762,Eric Hudson,person,human,Eric Hudson,2,0,50,65
+Q5442672,Felton Pilate,person,human,Felton Pilate,1,0,33,33
+Q5449769,FnZ,group,duo | musical group,FnZ,2,0,64,65
+Q5487473,Frank J. Myers,person,human,Frank J. Myers,1,0,37,37
+Q5493422,François Tétaz,person,human,François Tétaz,1,1,55,55
+Q5494265,Freaks (band),group,musical group,Luke Solomon,1,0,65,65
+Q5495169,Fred Foster,person,human,Fred Foster,1,0,14,14
+Q5496741,Freddie Jackson,person,human,Freddie Jackson,1,0,28,28
+Q5525348,Gary Katz,person,human,Gary Katz,3,0,20,25
+Q5525711,Gary Paczosa,person,human,Gary Paczosa,1,0,45,45
+Q5528206,Gavin Lurssen,person,human,Gavin Lurssen,3,2,44,59
+Q5542225,George Massenburg,person,human,George Massenburg,1,0,30,30
+Q5569559,Pete Bellotte,person,human,Pete Bellotte,1,0,22,22
+Q5584710,Gordie Sampson,person,human,Gordie Sampson,1,0,49,49
+Q5585404,Gordon Kennedy (musician),person,human,Gordon Kennedy,1,1,39,39
+Q5585574,Gordon Mills,person,human,Gordon Mills,1,0,15,15
+Q5605558,Greg Fidelman,person,human,Greg Fidelman,1,1,54,54
+Q5605862,Greg Ladanyi,person,human,Greg Ladanyi,1,0,28,28
+Q5606125,Greg Penny,person,human,Greg Penny,2,0,35,35
+Q5644760,"Hamilton, Joe Frank & Reynolds",group,musical group,"Hamilton, Joe Frank & Reynolds",1,0,14,14
+Q5658777,Harley Allen,person,human,Harley Allen,1,1,44,44
+Q5703216,Helen St. John,person,human,Helen St. John,1,0,26,26
+Q5762568,Hillary Lindsey,person,human,Hillary Lindsey,4,0,49,64
+Q5783581,Roy Halee,person,human,Roy Halee,5,3,11,16
+Q5804605,Erika Ender,person,human,Erika Ender,1,0,60,60
+Q5812574,Oscar Holter,person,human,Oscar Holter,1,0,65,65
+Q5934273,Hugo Nicolson,person,human,Hugo Nicolson,1,0,51,51
+Q5936722,Stephen Marcussen,person,human,Stephen Marcussen,1,0,54,54
+Q5952869,Jon Lind,person,human,Jon Lind,1,0,35,35
+Q5981393,Ian Dench,person,human,Ian Dench,1,0,52,52
+Q5981989,Ian Kirkpatrick (music producer),person,human,Ian Kirkpatrick,5,0,59,67
+Q5998767,Illangelo,person,human,Carlo Montagnese,1,0,58,58
+Q6021372,Kenny O'Dell,person,human,Kenny O'Dell,1,0,16,16
+Q6054159,"John Porter (musician, born 1947)",person,human,John Porter,1,0,47,47
+Q6075084,Irwin Levine,person,human,Irwin Levine,1,0,16,16
+Q6092257,Itaal Shur,person,human,Itaal Shur,1,1,42,42
+Q6107266,Father John Misty,person,human,Father John Misty,1,0,60,60
+Q6112019,Jack Daugherty (musician),person,human,Jack Daugherty,3,0,13,14
+Q6113375,Jack Joseph Puig,person,human,Jack Joseph Puig,3,0,41,53
+Q6121090,Jacquire King,person,human,Jacquire King,1,1,52,52
+Q6161882,Jay E,person,human,"Jason ""Jay E"" Epperson",1,0,45,45
+Q6163251,Jason Perry (singer),person,human,Jason Perry,1,0,49,49
+Q6166974,Jay Newland,person,human,Jay Newland,2,2,45,45
+Q6167722,Jaycen Joshua,person,human,Jaycen Joshua,10,0,52,65
+Q6173303,Jeff Bass,person,human,Jeff Bass,3,0,43,45
+Q6173385,Jeff Bova,person,human,Jeff Bova,1,1,39,39
+Q6176881,Jelly Roll (singer),person,human,Jelly Roll,1,0,66,66
+Q6178499,Jennifer Kimball,person,human,Jennifer Kimball,1,0,38,38
+Q6181482,O. C. Smith,person,human,O. C. Smith,2,1,11,11
+Q6182726,J-Roc,person,human,Jerome Harmon,1,0,57,57
+Q6183524,Jerry Duplessis,person,human,"Jerry ""Te Bass"" Duplessis | Jerry Duplessis | Wonda",3,1,39,65
+Q6193290,Jim Abbiss,person,human,Jim Abbiss,1,1,54,54
+Q6194811,Jim Ed Norman,person,human,Jim Ed Norman,1,0,21,21
+Q6195012,Jim Foglesong,person,human,Jim Foglesong,2,0,10,10
+Q6199100,Peter Svensson,person,human,Peter Svensson,2,0,58,65
+Q6205707,Joanie Sommers,person,human,Joanie Sommers,1,0,3,3
+Q6208334,Joe Allison,person,human,Joe Allison,1,0,3,3
+Q6210821,Joe LaPorta,person,human,Joe LaPorta,4,1,54,66
+Q6213043,Joe Wissert,person,human,Joe Wissert,1,0,19,19
+Q6234945,John Gary,person,human,John Gary,1,0,6,6
+Q6241813,John Jennings (musician),person,human,John Jennings,1,0,37,37
+Q6244691,John Leventhal,person,human,John Leventhal,2,2,40,40
+Q6267195,Johnny Mann,person,human,Johnny Mann Singers,1,0,4,4
+Q6272528,Jon Batiste,person,human,Jon Batiste,6,1,64,66
+Q6277785,Jorge Calderón,person,human,Jorge Calderón,1,0,46,46
+Q6289039,Josh Kear,person,human,Josh Kear,2,1,50,53
+Q6289177,Josh Mease,person,human,Josh Mease,1,0,64,64
+Q6289279,Josh Ramsay,person,human,Josh Ramsay,1,0,55,55
+Q6323229,KC Porter,person,human,K. C. Porter,1,1,42,42
+Q6349276,Syd (singer),person,human,Syd,1,0,65,65
+Q6369755,Karen Kamon,person,human,Karen Kamon,1,0,26,26
+Q6384458,Keith Harris (music producer),person,human,Keith Harris,2,0,51,52
+Q6385117,Keith Thomas (music producer),person,human,Keith Thomas,4,0,34,35
+Q6387553,"Ken ""Duro"" Ifill",person,human,Ken Duro Ifill,1,0,53,53
+Q6394474,Kerry Brothers Jr.,person,human,"Kerry ""Krucial"" Brothers",2,0,44,47
+Q6396645,Kevin Kadish,person,human,Kevin Kadish,2,0,57,57
+Q6404493,Kid Harpoon,person,human,Kid Harpoon,6,2,65,66
+Q6456618,L. Russell Brown,person,human,L. Russell Brown,1,0,16,16
+Q6482830,Lana Cantrell,person,human,Lana Cantrell,1,0,10,10
+Q6490032,Larry Butler (producer),person,human,Larry Butler,2,0,22,22
+Q6490493,Larry Henley,person,human,Larry Henley,1,1,32,32
+Q6490645,Larry Kusik,person,human,Larry Kusik,1,0,12,12
+Q6503760,"Lawrence ""Boo"" Mitchell",person,human,Boo Mitchell,1,1,58,58
+Q6509197,Leah Haywood,person,human,Leah Haywood,1,0,64,64
+Q6514734,Lee Pockriss,person,human,Lee Pockriss,1,0,1,1
+Q6531786,Lester Abrams,person,human,Lester Abrams,1,0,22,22
+Q6536059,Lew Spence,person,human,Lew Spence,1,0,3,3
+Q6660289,Liz Rose,person,human,Liz Rose,3,0,52,65
+Q6662602,Lloyd Maines,person,human,Lloyd Maines,1,0,45,45
+Q6667429,Logic (rapper),person,human,Logic | Sir Robert Bryson Hall II,1,0,60,60
+Q6681105,Lori McKenna,person,human,Lori McKenna,3,0,58,64
+Q6688205,Louis St. Louis,person,human,Louis St. Louis,1,0,21,21
+Q6702061,Luke James (singer),person,human,Luke James,1,0,63,63
+Q6729337,Maestro (producer),person,human,"Vaushaun ""Maestro"" Brooks",1,0,51,51
+Q6741528,Malay (music producer),person,human,Malay,1,0,55,55
+Q6743616,Malik Yusef,person,human,Malik Jones,1,0,54,54
+Q6751016,Manny Marroquin,person,human,Manny Marroquin,36,2,47,68
+Q6752875,Manuel Seal,person,human,Manuel Seal | Manuel Seal Jr.,4,0,38,48
+Q6758240,Marcus Hummon,person,human,Marcus Hummon,1,0,48,48
+Q6763582,Marilyn Maye,person,human,Marilyn Maye,1,0,8,8
+Q6767248,Mark D. Sanders,person,human,Mark Sanders,1,0,43,43
+Q6767522,Mark Endert,person,human,Mark Endert,1,0,56,56
+Q6771437,Markus Dravs,person,human,Markus Dravs,5,2,51,55
+Q6789319,Matt Serletic,person,human,Matt Serletic,2,2,42,42
+Q6828803,Michael Brauer,person,human,Michael Brauer | Michael H. Brauer,3,0,49,51
+Q6831491,Michael J. Powell,person,human,Michael J. Powell,1,0,31,31
+Q6833414,Michael Patterson (producer),person,human,Michael Patterson,1,0,43,43
+Q6838214,Mick Guzauski,person,human,Mick Guzauski,6,2,42,66
+Q6838767,Mickey Petralia,person,human,Mickey Petralia,1,0,43,43
+Q6846369,Mike Compton (musician),person,human,Mike Compton,1,1,44,44
+Q6846533,Mike Dean (music producer),person,human,Mike Dean,7,0,48,65
+Q6848808,Mike Shipley,person,human,Mike Shipley,4,0,41,44
+Q6849262,Mike Will Made It,person,human,Michael Len Williams II | Mike Will Made It | Mike Will Made-It,6,0,59,66
+Q6860826,Milt Okun,person,human,Milt Okun | Milton Okun,2,0,17,19
+Q6869552,Mint Condition,group,musical ensemble,Mint Condition,1,0,59,59
+Q6881218,Mitchell Froom,person,human,Mitchell Froom,1,0,30,30
+Q6928561,Mr. DJ,person,human,Earthtone III,2,0,44,44
+Q6940302,Muscle Shoals Rhythm Section,group,backing band | house band | musical group,Muscle Shoals Rhythm Studio,1,0,16,16
+Q6967320,Nasri (musician),person,human,Nasri Atweh,1,0,64,64
+Q6981132,Naughty Boy,person,human,Naughty Boy,1,0,57,57
+Q6986658,Needlz,person,human,Needlz,2,0,54,61
+Q7031879,Wanz,person,human,Wanz,1,0,56,56
+Q7052273,Norman Gimbel,person,human,Norman Gimbel,2,1,8,16
+Q7117493,Preme,person,human,Preme,1,0,61,61
+Q7154136,Paul Vance,person,human,Paul Vance,1,0,1,1
+Q7154483,Paul Worley,person,human,Paul Worley,3,1,42,53
+Q7172278,Pete Stewart,person,human,Pete Stewart,1,0,56,56
+Q7175300,Peter Kurland,person,human,Peter Kurland,1,1,44,44
+Q7176071,Peter Nero,person,human,Peter Nero,1,1,4,4
+Q7182469,Phil Tan,person,human,Phil Tan,10,0,47,54
+Q7200620,Plain Pat,person,human,"Patrick ""Plain Pat"" Reynolds",1,0,50,50
+Q7201184,R. City,group,musical duo | sibling duo | songwriting team,Theron Makiel Thomas | Theron Thomas,3,0,65,68
+Q7202929,Play-N-Skillz,group,musical duo,Skillz & Play,1,0,51,51
+Q7245332,Printz Board,person,human,Printz Board,1,0,52,52
+Q7245622,Muni Long,person,human,"Muni Long | Priscilla ""Priscilla Renea"" Hamilton",3,0,64,67
+Q7256860,The Prodigy,group,musical group,The Prodigy,2,0,40,47
+Q7292214,Randy Goodrum,person,human,Randy Goodrum,1,0,21,21
+Q7292454,Randy Staub,person,human,Randy Staub,1,0,45,45
+Q7294351,Rapsody,person,human,Rapsody,2,0,58,60
+Q7294821,Rashawn Ross,person,human,Rashawn Ross,1,0,52,52
+Q7296482,Ravens & Chimes,group,musical group,Michael Riddleberger,1,1,66,66
+Q7320466,Rhett Lawrence,person,human,Rhett Lawrence,2,0,33,33
+Q7322493,Ric Wake,person,human,Ric Wake,2,1,33,39
+Q7327330,Richard Leigh (songwriter),person,human,Richard Leigh,1,0,20,20
+Q7328376,Richard Perry,person,human,Richard Perry,3,0,15,16
+Q7331292,Rick Chertoff,person,human,Rick Chertoff,5,0,27,38
+Q7333990,Rik Simpson,person,human,Rik Simpson,4,0,51,65
+Q7340888,Robbie Dupree,person,human,Robbie Dupree,1,0,23,23
+Q7348167,Robert Orton (engineer),person,human,Robert Orton,3,0,52,53
+Q7358719,Roger Nichols (songwriter),person,human,Roger Nichols,1,0,13,13
+Q7364022,Ron Kersey,person,human,Ron Kersey,1,1,21,21
+Q7364963,Ronald Isley,person,human,Ronald Isley,1,0,58,58
+Q7376268,Ruby Amanfu,person,human,Ruby Amanfu,2,0,62,64
+Q7381487,Russell Elevado,person,human,Russ Elevado | Russell Elevado,5,1,44,64
+Q7383866,Ryan Beatty,person,human,Ryan Beatty,1,1,67,67
+Q7383895,Ryan Bowser,person,human,Ryan Bowser,2,0,45,45
+Q7395449,Sa-Ra,group,musical ensemble,Taz Arnold,1,0,58,58
+Q7396400,Sabrina Carpenter,person,human,Sabrina Carpenter,9,1,67,68
+Q7407150,Sam Barsh,person,human,Sam Barsh,1,0,64,64
+Q7411273,Samuel Dixon,person,human,Samuel Dixon,1,1,59,59
+Q7417493,Sandy Stewart (singer),person,human,Sandy Stewart,1,0,5,5
+Q7434381,Scoop DeVille,person,human,Scoop DeVille,1,0,56,56
+Q7436203,Scott Cutler,person,human,Scott Cutler,1,0,31,31
+Q7452758,Serban Ghenea,person,human,Serban Ghenea | Şerban Ghenea,43,8,46,68
+Q7456468,Seth Firkins,person,human,Seth Firkins,1,0,59,59
+Q7487902,Shandi Sinnamon,person,human,Shandi Sinnamon,1,0,26,26
+Q7492149,Shea Taylor,person,human,Shea Taylor,1,0,51,51
+Q7507947,Sid Wayne,person,human,Sid Wayne,1,0,14,14
+Q7535720,Skip Scarborough,person,human,Skip Scarborough,1,0,31,31
+Q7596036,Stacy Jones,person,human,Stacy Jones,1,0,66,66
+Q7608154,Stephan Moccio,person,human,Stephan Moccio,1,0,58,58
+Q7608232,Stephanie Bentley,person,human,Stephanie Bentley,1,0,43,43
+Q7609307,Stephen George (musician),person,human,Stephen George,1,0,42,42
+Q7609429,Stephen Harris (producer),person,human,Stephen M. Harris,1,1,42,42
+Q7609713,Koz (musician),person,human,Koz,2,0,58,63
+Q7611286,The Stereotypes,group,production team,Jeremy Reeves | Jonathan Yip | Ray Charles McCullough II | Ray Romulus | Stereotypes,2,1,51,60
+Q7612547,Steve Fitzmaurice,person,human,Steve Fitzmaurice,3,1,44,57
+Q7615198,Steven Rinkoff,person,human,Steven Rinkoff,1,1,39,39
+Q7626445,Stuart Bogie,person,human,Stuart Bogie,1,0,64,64
+Q7641877,Supa Dups,person,human,"Dwayne ""Supa Dups"" Chin-Quee",3,0,53,59
+Q7660501,Syience,person,human,Syience,1,0,51,51
+Q7670185,TGT (group),group,musical group,TGT,1,0,56,56
+Q7670775,TMS (production team),group,record production team | songwriting team,Pete Kelleher,1,0,62,62
+Q7690606,Tchad Blake,person,human,Tchad Blake,2,0,41,55
+Q7694067,Teddy Park,person,human,Park Hong Jun,1,0,68,68
+Q7703180,Terrace Martin,person,human,Terrace Martin,3,0,56,59
+Q7708542,Teyana Taylor,person,human,Teyana Taylor,1,0,68,68
+Q7714881,The Audibles,group,musical group,The Audibles,1,0,59,59
+Q7721993,The Chainsmokers,group,male duo | musical duo,Andrew Taggart | The Chainsmokers,2,0,59,60
+Q7735557,The Futuristics,group,musical group,The Futuristics,1,0,64,64
+Q7742485,The Invisible Men,group,male trio | musical trio | record production team,The Invisible Men,1,0,57,57
+Q7746873,The Legendary Traxster,person,human,The Legendary Traxster,1,0,48,48
+Q7752099,The Monsters & Strangerz,group,musical group | songwriting team,Jordan K Johnson | Jordan K. Johnson | Marcus Lomax | Stefan Johnson | The Monsters & Strangerz | The Monsters and the Strangerz,4,0,61,65
+Q7753404,The Neon Philharmonic,group,musical group,The Neon Philharmonic,1,0,12,12
+Q7763201,The Section Quartet,group,musical group,Richard Dodd,2,2,49,49
+Q7769923,The Trak Starz,group,musical group,The Trak Starz,2,0,47,47
+Q7774607,The Whites,group,musical group,The Whites,1,1,44,44
+Q7791158,Thomas J. Valentino,person,human,Thomas J. Valentino,1,1,21,21
+Q7800273,Tiara Thomas,person,human,Tiara Thomas,4,1,63,65
+Q7800506,Tibor Rudas,person,human,Tibor Rudas,1,0,37,37
+Q7804045,Tim Nichols,person,human,Tim Nichols,1,0,47,47
+Q7804092,Tim Palmer (music producer),person,human,Tim Palmer,1,0,44,44
+Q7812349,Todd Edwards,person,human,Todd Edwards,1,1,56,56
+Q7812581,Todd Ray,person,human,T-Ray,1,1,42,42
+Q7815240,Tom Catalano,person,human,Tom Catalano,2,0,15,15
+Q7815636,Tom Douglas (songwriter),person,human,Tom Douglas,1,0,53,53
+Q7815719,Tom Elmhirst,person,human,Tom Elmhirst,19,6,50,65
+Q7816633,Tom Lord-Alge,person,human,Tom Lord-Alge,3,1,31,42
+Q7817423,Tom Rothrock,person,human,Tom Rothrock,1,0,49,49
+Q7817640,Tom Snow,person,human,Tom Snow,1,0,32,32
+Q7819150,TommyD,person,human,TommyD,1,0,55,55
+Q7819854,Tommy Sims,person,human,Tommy Sims,1,1,39,39
+Q7819997,Tommy West (music producer),person,human,Tommy West,1,0,16,16
+Q7822900,Tony Maserati,person,human,Tony Maserati,6,0,46,59
+Q7823265,Tony Rich,person,human,The Tony Rich Project | Tony Rich,2,1,39,39
+Q7825754,Tori Kelly,person,human,Tori Kelly,2,0,58,64
+Q7831535,Trackboyz,group,musical group,Capo | The Trackboyz,2,0,45,61
+Q7842293,Trina Shoemaker,person,human,Trina Shoemaker,1,0,41,41
+Q7857806,Twenty One Pilots,group,musical group,Twenty One Pilots,1,0,59,59
+Q7859785,Ty Dolla Sign,person,human,Ty Dolla Sign,2,0,64,64
+Q7861742,Beam (hip-hop musician),person,human,Beam,2,0,64,65
+Q7909093,Val Garay,person,human,Val Garay,2,1,24,24
+Q7938964,Vlado Meller,person,human,Vlado Meller,6,0,48,55
+Q7970853,Warryn Campbell,person,human,"Warryn ""Baby Dubb"" Campbell | Warryn Campbell",3,0,48,64
+Q7976392,Wayne Kirkpatrick,person,human,Wayne Kirkpatrick,1,1,39,39
+Q7976776,Wayne Wilkins,person,human,Wayne Wilkins,1,0,52,52
+Q8022629,Willy Will,person,human,Willy Will,1,0,54,54
+Q8040063,Wyn Cooper,person,human,Wyn Cooper,1,0,37,37
+Q8058157,Young Guru,person,human,"Gimel ""Young Guru"" Keaton",5,0,45,64
+Q9002169,Harry Wayne Casey,person,human,Harry Wayne Casey,1,1,21,21
+Q9189064,Charles Moniz,person,human,Charles Moniz,6,5,58,68
+Q9288038,Jim Jonsin,person,human,Jim Jonsin,3,0,51,53
+Q10461933,"Crosby, Stills, Nash & Young",group,supergroup,"Crosby, Stills & Nash | Crosby, Stills, Nash & Young",3,1,12,13
+Q10853874,Alison Krauss & Union Station,group,musical group,Union Station,1,1,44,44
+Q11350174,Loggins and Messina,group,male duo | musical duo | musical group,Loggins and Messina,1,0,15,15
+Q11989370,Jeff Bhasker,person,human,Jeff Bhasker,10,2,54,64
+Q12470060,Chance the Rapper,person,human,Chance The Rapper | Chance the Rapper,3,2,59,64
+Q13077226,Mary Lambert (singer),person,human,Mary Lambert,2,0,56,56
+Q13426442,Chase (band),group,musical group,Chase,1,0,14,14
+Q13426816,Ray Dalton,person,human,Ray Dalton,1,0,56,56
+Q13476175,Lorde,person,human,Ella Yelich-O'Connor | Lorde,4,1,56,60
+Q13476301,Anitta (singer),person,human,Anitta,1,0,65,65
+Q13561877,Holly Lamar,person,human,Holly Lamar,1,0,43,43
+Q13562073,Emily King,person,human,Emily King,1,0,66,66
+Q13580495,BTS,group,boy band | musical group,BTS,1,0,65,65
+Q13605596,Travis Scott,person,human,Travis Scott,4,0,59,66
+Q14159626,The War on Drugs (band),group,musical group,The War on Drugs,1,1,60,60
+Q15059449,Detail (music producer),person,human,"Noel ""Detail"" Fisher",1,0,57,57
+Q15059510,Brandy Clark,person,human,Brandy Clark,2,0,57,64
+Q15095050,DVLP,person,human,DVLP,1,0,64,64
+Q15104233,Steven Price (composer),person,human,Steve Price,4,2,51,57
+Q15123969,Sam Smith,person,human,Sam Smith,5,4,57,57
+Q15125833,Lukas Forchhammer,person,human,Lukas Forchammer,1,0,59,59
+Q15285290,Thundercat (musician),person,human,Stephen Lee Bruner | Thundercat,3,0,58,65
+Q15291033,FKA Twigs,person,human,FKA Twigs,1,1,68,68
+Q15629610,Sampha,person,human,Sampha,1,0,65,65
+Q15637814,Young Thug,person,human,Jeffery Lamar Williams | Young Thug,3,1,61,64
+Q15777045,Migos,group,musical group | musical trio,Migos,1,0,60,60
+Q15914222,Dennis Lambert,person,human,Dennis Lambert,1,0,18,18
+Q15929398,PartyNextDoor,person,human,PartyNextDoor,2,0,59,61
+Q15929781,Jhené Aiko,person,human,Jhené Aiko,1,0,63,63
+Q15941115,Mustard (music producer),person,human,DJ Mustard | Dijon McFarlane | Mustard,3,1,61,67
+Q15964414,Odesza,group,male duo | musical duo,Odesza,2,0,60,65
+Q16017478,Henry Lewy,person,human,Henry Lewy,2,0,17,17
+Q16105815,Larry Weiss,person,human,Larry Weiss,1,0,18,18
+Q16149689,Steve Addabbo,person,human,Steve Addabbo,1,0,30,30
+Q16149863,Arca (musician),person,human,Arca,1,0,63,63
+Q16185856,Bebe Rexha,person,human,Bebe Rexha,1,0,61,61
+Q16195065,Simon Franglen,person,human,Simon Franglen,1,1,41,41
+Q16198425,John Beck (songwriter),person,human,John Beck,1,0,49,49
+Q16199442,BJ the Chicago Kid,person,human,BJ the Chicago Kid,2,0,59,62
+Q16199857,Boots (musician),person,human,BOOTS | Boots,2,0,57,59
+Q16203437,Hollis (singer),person,human,Hollis,1,0,56,56
+Q16207038,Dante Ross,person,human,Dante Ross,1,1,42,42
+Q16210722,SZA,person,human,SZA | Solána Rowe,11,1,60,68
+Q16214109,Malice (rapper),person,human,Gene Elliott Thornton Jr.,1,0,68,68
+Q16215736,Black Coffee (DJ),person,human,Black Coffee,1,1,64,64
+Q16221677,Kamasi Washington,person,human,Kamasi Washington,2,1,68,68
+Q16222281,Joel Little,person,human,Joel Little,2,1,56,56
+Q16223106,Ted Dwane,person,human,Ted Dwane,1,0,54,54
+Q16223108,Jeff Ellis (sound engineer),person,human,Jeff Ellis | Jeff Ellis Worldwide,3,0,55,64
+Q16223171,Sam Hunt,person,human,Sam Hunt,1,0,58,58
+Q16232225,Lizzo,person,human | trademark,"Lizzo | Melissa Jefferson | Mellisa ""Lizzo"" Jefferson",8,1,62,65
+Q16232939,Southside (music producer),person,human,Southside,1,0,59,59
+Q16233232,Hozier,person,human,Andrew Hozier-Byrne | Hozier,1,0,57,57
+Q16233293,Key Wane,person,human,Key Wane,1,0,57,57
+Q16233663,Wizkid,person,human,Wizkid,1,0,59,59
+Q16235273,Metro Boomin,person,human,Metro Boomin,3,0,65,67
+Q16236223,J-Hope,person,human,Jung Ho-Seok,1,0,65,65
+Q16241384,Nick DiDia,person,human,Nick DiDia | Nick Didia,2,0,44,45
+Q16244322,Joey Moi,person,human,Joey Moi,1,0,45,45
+Q16247210,Bleachers (band),group,musical group,Evan Smith | Michael Riddleberger | Sean Hutchinson | Zem Audu,6,1,64,68
+Q16249270,Dylan Dresdow,person,human,"Dylan ""3-D"" Dresdow | Dylan Dresdow",2,0,46,52
+Q16390683,Courtney Barnett,person,human,Courtney Barnett,1,0,58,58
+Q16728587,DJ Dahi,person,human,DJ Dahi | Dacoury Natche | Dahi,4,0,56,65
+Q16728588,DJ Snake,person,human,DJ Snake,1,0,54,54
+Q16729080,Peter Franco,person,human,Peter Franco,2,2,56,56
+Q16729211,Humberto Gatica,person,human,Humberto Gatica,2,2,39,41
+Q16729284,Jason Gilbert,person,human,Jason Gilbert,1,0,53,53
+Q16729754,Natalie Hemby,person,human,Natalie Hemby,1,0,62,62
+Q16730750,David Kershenbaum,person,human,David Kershenbaum,3,0,25,31
+Q16733227,Neal H Pogue,person,human,Neal H Pogue | Neal H. Pogue | Neal H. Poguep | Neal Pogue | NealHPogue,7,1,44,68
+Q16733381,Dan Nigro,person,human,Dan Nigro | Daniel Nigro,10,0,64,68
+Q16734527,Mike Piersante,person,human,Mike Piersante,4,4,44,59
+Q16734861,Rahki,person,human,Rahki,2,0,56,58
+Q16736403,Sturgill Simpson,person,human,Sturgill Simpson,2,0,59,63
+Q16741886,Lucius (band),group,musical group,Lucius,2,0,65,65
+Q16774610,Ilya Salmanzadeh,person,human,ILYA | Ilya | Ilya Salmanzadeh,3,0,62,65
+Q16820712,1500 or Nothin',group,musical group,Christopher Brody Brown | Larrance Dopson,4,1,58,63
+Q16829645,Digi+Phonics,group,musical duo | team,Tae Beast,2,0,58,65
+Q16832130,Taylour Paige,person,human,Taylour Paige,1,0,65,65
+Q16839267,Glass Animals,group,musical group,Glass Animals,1,0,64,64
+Q16853301,Macklemore & Ryan Lewis,group,male duo | musical duo,Macklemore & Ryan Lewis,4,2,56,56
+Q16875193,Rüfüs Du Sol,group,musical group,Rüfüs Du Sol,3,0,62,68
+Q16875367,Jim Scott (producer),person,human,Jim Scott,3,3,42,49
+Q16886026,Ali Tamposi,person,human,Ali Tamposi,2,0,55,64
+Q16950165,Majid Jordan,group,musical duo,Jordan Ullman,1,0,59,59
+Q16957577,Tokimonsta,person,human,Tokimonsta,1,0,61,61
+Q17086369,Caroline Polachek,person,human,Caroline Polachek,1,0,57,57
+Q17099317,Axident,person,human,Axident,1,0,59,59
+Q17143636,Noel Zancanella,person,human,Noel Zancanella,1,1,58,58
+Q17148647,"""Commissioner"" Gordon Williams",person,human,Commissioner Gordon,2,2,41,42
+Q17150222,Jason Evigan,person,human,Jason Evigan,1,0,64,64
+Q17150460,Winston Marshall,person,human,Country Winston,1,0,54,54
+Q17150676,John Metcalfe (composer),person,human,John Metcalfe,1,0,65,65
+Q17151609,Vinylz,person,human,Vinylz,1,0,61,61
+Q17153342,Kaytranada,person,human,Kaytranada,4,1,63,67
+Q17198340,Shawn Mendes,person,human,Shawn Mendes,2,0,61,61
+Q17305712,Burna Boy,person,human,Burna Boy,1,0,64,64
+Q17306112,Tyler Joseph,person,human,Tyler Joseph,1,0,59,59
+Q17385849,Donna Weiss,person,human,Donna Weiss,1,1,24,24
+Q17388812,Sylvan Esso,group,musical group,Sylvan Esso,2,0,60,64
+Q17403494,Meghan Trainor,person,human,Meghan Trainor,3,1,57,58
+Q17478647,Craig Bauer,person,human,Craig Bauer,1,0,48,48
+Q17517165,London on da Track,person,human,London on da Track,1,0,65,65
+Q17811637,James Bay (singer),person,human,James Bay,2,0,58,58
+Q18022401,Eddie Cooley,person,human,Eddie Cooley,1,0,1,1
+Q18044284,Jon Bellion,person,human,Jon Bellion | Jonathan Bellion,4,0,64,66
+Q18149600,Mike Bozzi,person,human,Mike Bozzi,18,1,56,68
+Q18153648,Jack Ü,group,male duo | musical duo,Jack Ü,1,1,58,58
+Q18153675,Johnny Restivo,person,human,Johnny Restivo,1,0,2,2
+Q18154737,Neil Dorfsman,person,human,Neil Dorfsman,3,0,28,31
+Q18157965,Nothing More,group,musical group,Nothing More,1,0,60,60
+Q18161827,Sophie (musician),person,human,Sophie,1,0,61,61
+Q18217727,Patrick Wimberly,person,human,Patrick Wimberly,1,0,57,57
+Q18217998,Jesse Shatkin,person,human,Jesse Shatkin,3,0,55,57
+Q18219583,Ricky Reed,person,human,Eric Frederic | Ricky Reed,7,2,62,65
+Q18221636,Cubeatz,group,male duo | musical duo | record production team,Cubeatz,2,0,61,64
+Q18352852,Mark Rankin (record engineer),person,human,Mark Rankin,2,2,54,54
+Q18385478,John Ryan (songwriter),person,human,John Ryan,2,0,67,68
+Q18534249,Halsey (singer),person,human,Halsey,2,0,59,64
+Q18637137,Kelsea Ballerini,person,human,Kelsea Ballerini,1,0,59,59
+Q18704940,Julian Bunetta,person,human,Julian Bunetta,2,0,67,67
+Q18719133,Turnstile (band),group,musical group,Turnstile,1,1,68,68
+Q18763975,A. G. Cook,person,human,A. G. Cook | Alexander Guy Cook,3,0,65,67
+Q18764087,Simon Gogerly,person,human,Simon Gogerly,2,1,48,48
+Q18810940,Camila Cabello,person,human,Camila Cabello,1,0,61,61
+Q18816161,Gibb-Galuten-Richardson,group,record production team,Gibb-Galuten-Richardson | Karl Richardson,5,1,21,23
+Q19119517,Jimmy Napes,person,human,James Napier | Jimmy Napes,3,2,57,57
+Q19119560,Tourist (musician),person,human,William Phillips,1,1,57,57
+Q19286002,I Prevail,group,musical group,I Prevail,1,0,62,62
+Q19364967,Leon Bridges,person,human,Leon Bridges,3,0,58,64
+Q19518587,Jeff Silbar,person,human,Jeff Silbar,1,1,32,32
+Q19560395,Frank Dukes,person,human,Adam Feeney | Frank Dukes,5,0,59,63
+Q19560875,Johnny Christopher,person,human,Johnny Christopher,1,1,25,25
+Q19561267,Lowell (musician),person,human,Elizabeth Lowell Boland,1,0,67,67
+Q19572136,Brittany Howard,person,human,Brittany Howard,2,0,63,67
+Q19664078,Grades (record producer),person,human,Grades,1,0,64,64
+Q19665456,Tobias Jesso Jr.,person,human,"Tobias Jesso Jr. | Tobias Jesso, Jr.",3,1,65,68
+Q19669354,LunchMoney Lewis,person,human,"Gamal ""Lunchmoney"" Lewis",1,0,64,64
+Q19750973,Doug Sax,person,human,Doug Sax,2,1,45,47
+Q19810390,Charlie Puth,person,human,Charles Puth | Charlie Puth,1,0,58,58
+Q19864989,Victoria Monét,person,human,Victoria Monet | Victoria Monét,5,2,62,66
+Q19874599,Jess Jackson (music producer),person,human,Jess Jackson,1,0,64,64
+Q19880662,Jidenna,person,human,Jidenna Mobisson,1,0,64,64
+Q19956693,Greg Calbi,person,human,Greg Calbi,8,1,49,64
+Q19957048,Dave Cobb,person,human,Dave Cobb,8,0,58,65
+Q19957147,Tom Coyne (music engineer),person,human,Tom Coyne,19,8,52,60
+Q19957164,Bizzy Crook,person,human,Lazaro Andres Camejo,1,0,68,68
+Q20011583,Romans (musician),person,human,Sam Roman,1,0,62,62
+Q20029978,Finneas O'Connell,person,human,Finneas | Finneas O'Connell | Finneas O’Connell,17,6,62,68
+Q20051697,Julia Michaels,person,human,Julia Michaels,5,0,60,67
+Q20090091,Alessia Cara,person,human,Alessia Cara | Alessia Caracciolo,2,1,60,60
+Q20311666,Kurtis McKenzie,person,human,Kurtis McKenzie | The Arcade,2,0,57,64
+Q20313358,Tha Bizness,group,record production team | songwriting team,Tha Bizness,1,0,56,56
+Q20514446,RM (musician),person,human,Kim Nam-Joon,1,0,65,65
+Q20527609,Highly Suspect,group,rock band,Highly Suspect,1,0,58,58
+Q20630660,Cam (singer),person,human,Camaron Ochs,1,1,67,67
+Q20640930,Bob Power,person,human,Bob Power,1,0,44,44
+Q20684273,Josh Kaufman (musician),person,human,Josh Kaufman,1,0,64,64
+Q20684396,Knxwledge,person,human,Knxwledge,1,0,58,58
+Q20684410,Andy Kravitz,person,human,Andy Kravitz,1,0,67,67
+Q20685269,Brian Rawling,person,human,Brian Rawling,1,0,42,42
+Q20685408,Sam Dew,person,human,Sam Dew,4,0,65,68
+Q20810369,Anderson .Paak,person,human,Anderson .Paak | Anderson.Paak | Brandon Anderson,4,2,59,65
+Q20858447,The Peasall Sisters,group,musical group,The Peasall Sisters,1,1,44,44
+Q21004826,Andra Day,person,human,Andra Day,1,0,58,58
+Q21005137,Westside Boogie,person,human,Anthony Dixson,1,0,65,65
+Q21005330,Che Pope,person,human,Che Pope,1,0,58,58
+Q21005586,Dem Jointz,person,human,Dem Jointz,1,0,64,64
+Q21005764,Shawn Everett,person,human,Shawn Everett,3,1,58,65
+Q21016459,Tish Hyman,person,human,Latisha Twana Hyman,1,0,64,64
+Q21042697,Grace Potter,person,human,Grace Potter,1,0,63,63
+Q21062557,Nineteen85,person,human,Nineteen85,1,0,59,59
+Q21062929,Vance Powell,person,human,Vance Powell,3,0,55,59
+Q21066251,Anthony Kilhoffer,person,human,Anthony Kilhoffer,4,0,48,57
+Q21066641,Bryson Tiller,person,human,Bryson Tiller,1,0,64,64
+Q21075020,Suga,person,human,Min Yoon-Gi,1,0,65,65
+Q21095513,Marc Gordon,person,human,Marc Gordon,1,1,10,10
+Q21104150,James Anthony Carmichael,person,human,James Anthony Carmichael,2,1,26,27
+Q21260700,Dave East,person,human,Dave East,1,0,65,65
+Q21286615,Kevin Garrett (musician),person,human,Kevin Garrett,1,0,59,59
+Q21572847,Poo Bear,person,human,"Jason ""Poo Bear"" Boyd | Jason Boyd | Poo Bear",3,0,59,64
+Q21621919,Post Malone,person,human,Austin Post | Post Malone,8,0,61,67
+Q21621971,Mura Masa,person,human,Mura Masa,1,0,60,60
+Q21622122,Maren Morris,person,human,Maren Morris,3,0,59,61
+Q21898058,Graham Lyle,person,human,Graham Lyle,1,1,27,27
+Q21914464,Dua Lipa,person,human,Dua Lipa,6,2,61,66
+Q21934026,Andrew Scheps,person,human,Andrew Scheps,4,1,49,57
+Q22003277,Julien Baker,person,human,Julien Baker,1,0,66,66
+Q22005867,Kodak Black,person,human,Kodak Black,1,0,65,65
+Q22044898,Sofi Tukker,group,musical duo,Sofi Tukker,1,0,61,61
+Q22073688,Margo Price,person,human,Margo Price,1,0,61,61
+Q22093655,DaHeala,person,human,Jason Quenneville,2,0,58,64
+Q22277528,Zach Dawes,person,human,Zach Dawes,1,0,66,66
+Q22314878,Emily Warren,person,human,Emily Warren,2,0,63,65
+Q22893865,Mattman & Robin,group,male duo | record production team | songwriting team,Mattman & Robin,1,1,58,58
+Q22909501,Nana Kwabena Tuffuor,person,human,Nana Kwabena,1,0,66,66
+Q23418575,Steve Chrisanthou,person,human,Steve Chrisanthou,2,0,49,49
+Q23541028,Keyz,person,human,Keyz,1,0,61,61
+Q23664218,Cory Henry,person,human,Cory Henry,1,0,64,64
+Q23664397,Morten Ristorp,person,human,Morten Ristorp,2,0,59,65
+Q23671287,Andre Harris,person,human,Andre Harris,2,0,47,47
+Q23696673,Scott Devendorf,person,human,Scott Devendorf,1,0,64,64
+Q23699894,Dvsn,group,musical group,dvsn,1,0,59,59
+Q23771950,Lil Uzi Vert,person,human,Lil Uzi Vert,2,0,60,64
+Q23772141,Lil Yachty,person,human,Lil Yachty,1,0,64,64
+Q23883936,Jeff Hanna,person,human,Jeff Hanna,1,0,48,48
+Q23884740,Luke Combs,person,human,Luke Combs,1,0,61,61
+Q24004791,Stefan Forrest,person,human,Stefan Forrest,2,0,59,59
+Q24005266,Andrew Watt,person,human,Andrew Watt | Andrew Wotman,8,0,61,68
+Q24006125,Rogét Chahayed,person,human,Rogét Chahayed,6,0,64,68
+Q24053774,Adam Hawkins,person,human,Adam Hawkins,1,0,59,59
+Q24191524,Jake Sinclair (musician),person,human,Jake Sinclair,1,0,56,56
+Q24450573,Chloe x Halle,group,female duo | musical duo,Chloe x Halle,1,0,61,61
+Q24702933,Magnedo7,person,human,Magnedo7,1,0,53,53
+Q24883319,Phoebe Bridgers,person,human,Phoebe Bridgers,3,0,63,66
+Q24900882,Jacob Collier,person,human,Jacob Collier,3,0,63,67
+Q24996669,Jonny Coffer,person,human,Jonny Coffer,1,0,59,59
+Q25050819,Skhye Hutch,person,human,Skhye Hutch,1,0,56,56
+Q25095399,21 Savage,person,human,21 Savage,3,0,61,66
+Q25190133,Kyla (British singer),person,human,Kyla,1,0,59,59
+Q25212909,We Are King,group,musical group,We Are KING,1,0,65,65
+Q25339880,6ix (music producer),person,human,Arjun Ivatury,1,0,60,60
+Q25936034,Thomas Brenneck,person,human,Thomas Brenneck,1,0,65,65
+Q26334949,Marshmello,person,human,Marshmello,1,0,64,64
+Q26720721,Om'Mas Keith,person,human,Om'Mas Keith,1,0,55,55
+Q26785344,Scott Harris (songwriter),person,human,Scott Harris,2,0,61,64
+Q26923452,BloodPop,person,human,BloodPop,1,0,65,65
+Q26924370,Dino Fekaris,person,human,Dino Fekaris,3,0,22,22
+Q27049342,Digital Nas,person,human,Digital Nas,1,0,64,64
+Q27244458,Jeff Gitelman,person,human,"Jeff ""Gitty"" Gitelman | Jeff Gitelman",3,0,62,66
+Q27440303,Joe Alwyn,person,human,Joe Alwyn | William Bowery,2,1,63,64
+Q27655344,Rosé (singer),person,human,Chae Young Park | Rosé,2,0,68,68
+Q27662462,Illenium,person,human,Illenium,1,0,64,64
+Q27662480,Neenyo,person,human,Neenyo,1,0,65,65
+Q27671080,Playboi Carti,person,human,Playboi Carti,1,0,64,64
+Q27733794,Westside Gunn,person,human,Westside Gunn,1,0,64,64
+Q27734911,Catherine Marks,person,human,Catherine Marks,2,0,66,66
+Q27838041,Shaun Harris,person,human,Shaun Harris,1,0,61,61
+Q27840144,Cardo (music producer),person,human,Cardo | Ron LaTour | Ron Latour,5,0,59,64
+Q27936871,Kobe (singer),person,human,Kobe,1,0,53,53
+Q27967785,Lucy Dacus,person,human,Lucy Dacus,1,0,66,66
+Q27970613,Murda Beatz,person,human,Murda Beatz,3,0,59,61
+Q28062620,The J's with Jamie,group,married couple,The J's with Jamie,1,0,6,6
+Q28071144,Raye,person,human,Raye,1,0,67,67
+Q28104185,Japanese Breakfast,group,solo musical project,Japanese Breakfast,2,0,64,64
+Q28109303,Joe Visciano,person,human,Joe Visciano,7,3,57,65
+Q28170399,Homer Steinweiss,person,human,Homer Steinweiss,1,0,65,65
+Q28228836,Big Thief,group,musical group,Big Thief,2,0,62,65
+Q28451953,Grey (duo),group,male duo | musical duo,Grey | Kyle Trewartha | Michael Trewartha,2,0,61,61
+Q28769131,Maggie Rogers,person,human,Maggie Rogers,1,0,62,62
+Q28777603,Quelle Chris,person,human,Quelle Chris,1,0,65,65
+Q28816483,Khalid (singer),person,human,Khalid | Khalid Robinson,4,0,60,64
+Q28819966,Anna Wise,person,human,Anna Wise,2,0,56,58
+Q28843759,Rosalía,person,human,Rosalía,1,0,62,62
+Q28936744,Chris Gehringer,person,human,Chris Gehringer,18,0,54,68
+Q28967557,DannyBoyStyles,person,human,DannyBoyStyles,2,0,58,59
+Q29033458,Ella Mai,person,human,Ella Mai,2,0,61,62
+Q29033668,Cardi B,person,human,Belcalis Almanzar | Cardi B,3,1,61,61
+Q29447264,Honey Dijon,person,human,Honey Dijon,1,0,65,65
+Q29452199,Jorja Smith,person,human,Jorja Smith,1,0,61,61
+Q29468916,Ocean Park Standoff,group,musical group,Pete Nappi,2,0,66,66
+Q29564107,Billie Eilish,person,human,Billie Eilish | Billie Eilish O'Connell | Billie Eilish O’Connell,19,8,62,68
+Q29566753,Ali Payami,person,human,Ali Payami,3,1,58,58
+Q29583521,Alan and Marilyn Bergman,group,artistic duo | married couple | songwriting team,Alan Bergman | Alan and Marilyn Bergman | Marilyn Keith,4,1,3,21
+Q29588830,JID,person,human,JID,2,0,64,68
+Q29589083,Daniel Caesar,person,human,Ashton Simmonds | Daniel Caesar,4,0,60,64
+Q29855670,George C. Cory Jr.,person,human,George Cory,1,0,5,5
+Q29912843,Ricci Riera,person,human,Ricci Riera,1,0,59,59
+Q30070446,Chris O'Ryan,person,human,"Chris ""Tek"" O'Ryan | Chris 'TEK' O'Ryan | Chris 'Tek' O'Ryan | Chris O'Ryan",4,0,53,64
+Q30072039,Quavo,person,human,Quavo,1,0,64,64
+Q30103025,Swae Lee,person,human,Khalif Brown | Swae Lee,2,0,59,62
+Q30121891,Like (music producer),person,human,Like,1,0,56,56
+Q30122141,Tyler Johnson (musician),person,human,Tyler Johnson,5,2,65,66
+Q30325747,Wendy Waldman,person,human,Wendy Waldman,1,0,35,35
+Q30589964,Rey Reel,person,human,Rey Reel,1,0,57,57
+Q30593184,Tank and the Bangas,group,musical group,Tank and the Bangas,1,0,62,62
+Q30596205,Hailey Whitters,person,human,Hailey Whitters,1,0,64,64
+Q30604148,Bobby Martin (producer),person,human,Bobby Martin,1,1,21,21
+Q30612109,King Henry (producer),person,human,King Henry,1,0,59,59
+Q30636835,Greta Van Fleet,group,musical group,Greta Van Fleet,3,1,61,66
+Q30639849,H.E.R.,person,human,H.E.R | H.E.R.,12,2,61,65
+Q30689015,Ben H. Allen,person,human,Ben H. Allen,2,0,49,49
+Q32836087,Conway the Machine,person,human,Conway the Machine,1,0,64,64
+Q33518908,Pop Wansel,person,human,Pop Wansel,1,0,65,65
+Q38236935,Shenseea,person,human,Shenseea,1,0,64,64
+Q38459032,Moneybagg Yo,person,human,Moneybagg Yo,1,0,65,65
+Q39058258,Sabrina Claudio,person,human,Sabrina Claudio,1,0,65,65
+Q39070668,Idles,group,rock band,Idles,2,0,65,67
+Q39071509,Wheezy,person,human,Wheezy,1,0,64,64
+Q41694032,Molly Tuttle,person,human,Molly Tuttle,1,0,65,65
+Q42315001,Lewis Capaldi,person,human,Lewis Capaldi,1,0,62,62
+Q42336675,Sarah Aarons,person,human,Sarah Aarons,1,0,61,61
+Q44333953,Bad Bunny,person,human,Bad Bunny | Benito Antonio Martinez Ocasio | Benito Antonio Martínez Ocasio,5,1,61,68
+Q44749611,Louis Bell,person,human,Louis Bell,10,0,61,67
+Q47500295,Yungblud,person,human,Yungblud,1,0,68,68
+Q47541482,Will Hicks (music producer),person,human,William Hicks,1,0,57,57
+Q48699846,Tia Sillers,person,human,Tia Sillers,1,0,43,43
+Q48700302,Jawbreakers (duo),group,musical group,Jawbreakers,1,0,49,49
+Q49191406,MeLo-X,person,human,MeLo-X,2,0,59,65
+Q50345263,Ronny J,person,human,Ronny J,1,0,64,64
+Q50352763,30 Roc,person,human,30 Roc | Samuel Gloade,3,0,61,64
+Q50414406,Tony Velona,person,human,Tony Velona,1,0,4,4
+Q50486592,Saweetie,person,human,Saweetie,1,0,64,64
+Q50527563,Lil Baby,person,human,Lil Baby,2,0,64,64
+Q50825698,Benny Faccone,person,human,Benny Faccone,1,1,42,42
+Q51120673,Doja Cat,person,human,Amala Zandile Dlamini | Doja Cat,8,0,63,65
+Q52274581,Saint Jhn,person,human,"Carlos ""Saint Jhn"" Phillips",1,0,64,64
+Q52433533,Clairo,person,human,Clairo,1,0,67,67
+Q53832755,Noah Kahan,person,human,Noah Kahan,1,0,66,66
+Q54282251,Kelly Gordon,person,human,Kelly Gordon,2,0,10,10
+Q54555985,Khruangbin,group,musical group,Khruangbin,1,0,67,67
+Q54861040,070 Shake,person,human,Danielle Balbuena,1,0,65,65
+Q55081130,Jesse Saint John,person,human,Jesse Saint John,1,0,62,62
+Q55584464,Jimmie Allen,person,human,Jimmie Allen,1,0,64,64
+Q55606286,Bülow (singer),person,human,Megan Bülow,1,0,67,67
+Q55613105,Gunna (rapper),person,human,Gunna,1,0,64,64
+Q55735592,Pdogg,person,human,Kang Hyo-Won,1,0,65,65
+Q55955997,Nija Charles,person,human,Nija Charles,1,0,65,65
+Q56073470,Cordae,person,human,Cordae,2,0,62,64
+Q56513383,Don Toliver,person,human,Don Toliver,1,0,64,64
+Q56543915,Allen Ritter,person,human,Allen Ritter,3,0,59,61
+Q56630751,Tay Keith,person,human,Tay Keith,1,0,61,61
+Q56733980,Steve Lacy,person,human,Steve Lacy,2,0,65,65
+Q56884561,Måneskin,group,musical group,Måneskin,1,0,65,65
+Q57242609,Pardison Fontaine,person,human,Jorden Thorpe,1,0,61,61
+Q57903351,Amy Allen,person,human,Amy Allen,8,1,64,68
+Q59209423,Roddy Ricch,person,human,Roddy Ricch | Rodrick Moore,3,0,63,64
+Q59268408,Megan Thee Stallion,person,human,Megan Thee Stallion,3,1,63,64
+Q59727812,Jack Harlow,person,human,Jack Harlow,2,0,64,65
+Q60286790,Sevn Thomas,person,human,Sevn Thomas,2,0,59,65
+Q60507602,Big Jim Wright,person,human,"James ""Big Jim"" Wright",2,0,47,48
+Q60687448,Lucky Daye,person,human,David Brown | David Debrandon Brown | Lucky Daye,5,0,62,67
+Q60688836,Pink Sweats,person,human,David Bowden,1,0,64,64
+Q60749106,Boygenius,group,supergroup,Boygenius | boygenius,3,1,66,66
+Q60765113,Future Animals,group,musical group,Future Animals,1,0,59,59
+Q61586861,Rauw Alejandro,person,human,Rauw Alejandro,1,0,65,65
+Q61750141,Dave Collins (sound engineer),person,human,Dave Collins,1,0,58,58
+Q61889824,Caroline Ailin,person,human,Caroline Ailin,3,0,63,66
+Q61906153,Dominic Fike,person,human,Dominic Fike,1,0,64,64
+Q61943368,Tom Norris (music producer),person,human,Tom Norris,2,0,61,67
+Q61953712,Sounwave,person,human,Mark Anthony Spears | Sounwave,12,2,56,68
+Q61959478,Summer Walker,person,human,Summer Walker,2,0,65,66
+Q61963068,Yola (singer),person,human,Yola,1,0,62,62
+Q62107457,DaBaby,person,human,DaBaby,3,0,63,64
+Q62479289,Carter Lang,person,human,Carter Lang,8,0,62,68
+Q62591281,Lil Nas X,person,human,Lil Nas X | Montero Hill | Montero Lamar Hill,6,0,62,64
+Q63243883,Olivia Rodrigo,person,human,Olivia Rodrigo,9,2,64,66
+Q63342049,J. White Did It,person,human,J. White Did It,4,0,61,65
+Q64009886,Fred Again,person,human,Fred Again | Fred Gibson,4,1,64,68
+Q64225425,John Gamble (music producer),person,human,John Gamble,1,1,42,42
+Q64746582,Pete Lyman,person,human,Pete Lyman,6,0,58,65
+Q64747722,YoungKio,person,human,YoungKio,1,0,62,62
+Q65029294,Vory,person,human,Vory,1,0,64,64
+Q65029930,Latto,person,human,Latto,1,0,65,65
+Q65030374,CJ Camerieri,person,human,CJ Camerieri,1,0,64,64
+Q65056403,Fontaines D.C.,group,musical group,Fontaines D.C.,2,0,63,67
+Q65117469,Social House,group,musical group,Charles Anderson | Michael Foster,1,0,62,62
+Q65587128,Adrian Bushby,person,human,Adrian Bushby,2,0,50,50
+Q65658838,Pluss,person,human,Asheton Hogan | Pluss,4,0,59,60
+Q65675682,Omar Apollo,person,human,Omar Apollo,1,0,65,65
+Q65966161,Derek Ali,person,human,"Derek ""MixedByAli"" Ali | Derek Ali",8,1,56,65
+Q66606323,GuiltyBeatz,person,human,GuiltyBeatz | Guiltybeatz,1,0,65,65
+Q66937797,Y2K (music producer),person,human,Y2K,1,0,64,64
+Q69524499,Aron Forbes,person,human,Aron Forbes,3,0,67,68
+Q69599051,BJ Burton,person,human,BJ Burton,2,0,62,62
+Q70063212,Baby Keem,person,human,Baby Keem,3,0,64,65
+Q71746387,Ingrid Andress,person,human,Ingrid Andress,1,0,63,63
+Q72423733,Federico Vindver,person,human,Federico Vindver,1,0,65,65
+Q72426046,Ant Clemons,person,human,Ant Clemons | Anthony Clemons Jr.,3,0,63,65
+Q72759173,Tems,person,human,Tems,1,0,65,65
+Q73590030,Daniel Tashian,person,human,Daniel Tashian,1,1,61,61
+Q75844915,Biffco,group,songwriting team,Julian Gallagher,1,0,44,44
+Q75997191,Jhayco,person,human,Jhay Cortez,1,0,65,65
+Q76462270,Ken Lewis (musician),person,human,Ken Lewis,2,1,47,66
+Q76668702,Black Pumas,group,musical group,Black Pumas,4,0,62,64
+Q77359103,D Smoke,person,human,D Smoke,2,0,63,63
+Q79097672,Arlo Parks,person,human,Arlo Parks,2,0,64,64
+Q79895173,Steve King (sound engineer),person,human,Steve King,4,0,43,46
+Q81418396,Finn Keane,person,human,Finn Keane,1,0,67,67
+Q81698554,Pop Smoke,person,human,Pop Smoke,1,0,64,64
+Q82890761,The Kid Laroi,person,human,The Kid Laroi,2,0,64,64
+Q83739405,Addison Rae,person,human,Addison Rae,1,0,68,68
+Q85678784,Aaron Bow,person,human,Aaron Bow,1,0,64,64
+Q85751947,Chika (rapper),person,human,Chika,1,0,63,63
+Q85807852,The Marías,group,musical group,The Marías,2,0,65,68
+Q86009464,JP Saxe,person,human,JP Saxe,1,0,63,63
+Q86530971,Steve Chadie,person,human,Steve Chadie,1,0,47,47
+Q87747270,Ian Fitchuk,person,human,Ian Fitchuk,1,1,61,61
+Q94142010,HazeBanga,person,human,HazeBanga,1,0,59,59
+Q94583630,Yeti Beats,person,human,David Sprecher | Yeti Beats,4,0,64,65
+Q94638253,Alan Meyerson,person,human,Alan Meyerson,1,0,57,57
+Q95690371,Leven Kali,person,human,Leven Kali,1,0,65,65
+Q95698148,Fivio Foreign,person,human,Fivio Foreign,2,0,64,65
+Q96361593,Randy Merrill,person,human,Randy Merrill,28,6,59,68
+Q96396662,Nova Wav,unknown,,"Brittany Coney | Denisia ""@Blu June"" Andrews | Denisia ""Blu June"" Andrews | Denisia Andrews | Nova Wav",4,0,63,65
+Q96418479,Giveon,person,human,Giveon | Giveon Dezmann Evans,5,0,63,68
+Q96419456,Take a Daytrip,group,male duo | musical duo | songwriting team,Denzel Baptiste | Take a Daytrip,3,0,64,64
+Q96482586,Derek Dixie,person,human,Derek Dixie | Derek James Dixie,4,0,59,65
+Q96532550,The War and Treaty,group,musical duo | musical group,The War and Treaty,1,0,66,66
+Q97109456,Elena Rose,person,human,Elena Rose,1,0,65,65
+Q97581725,Darhyl Camper,person,human,"DJ Camper | Darhyl ""Hey DJ"" Camper Jr.",2,0,61,64
+Q98016557,P2J,person,human,P2J,1,0,65,65
+Q98026080,Michael Polansky,person,human,Michael Polansky,1,0,68,68
+Q98558297,Scribz Riley,person,human,Scribz Riley,2,0,61,64
+Q99522148,"Kimberly ""Kaydence"" Krysiuk",person,human,"Kim ""Kaydence"" Krysiuk",1,0,63,63
+Q99675168,Khirye Tyler,person,human,Khirye Anthony Tyler,1,0,63,63
+Q100430041,Fousheé,person,human,Britanny Fousheé,1,0,65,65
+Q100597036,Michael Pollack (songwriter),person,human,Michael Pollack,6,1,64,66
+Q100717799,Omer Fedi,person,human,Omer Fedi,6,0,64,68
+Q102443203,Colin Leonard,person,human,Colin Leonard,17,2,61,68
+Q104525013,Ann Mincieli,person,human,Ann Mincieli,4,0,47,57
+Q104698967,Rob Kinelski,person,human,Rob Kinelski,6,3,62,66
+Q104835395,Tobe Nwigwe,person,human,Tobe Nwigwe,1,0,65,65
+Q104835590,Stuart White (sound engineer),person,human,Stuart White,11,1,55,67
+Q104842557,Rei Ami,person,human,Rei Ami,1,0,68,68
+Q105105248,Yung Bleu,person,human,Yung Bleu,1,0,64,64
+Q105200127,Delacey,person,human,Delacey,1,0,64,64
+Q105452769,Buscabulla,group,musical duo,Buscabulla,1,0,65,65
+Q105538243,Audrey Nuna,person,human,Audrey Nuna,1,0,68,68
+Q105542333,Teddy Swims,person,human,Teddy Swims,2,0,67,68
+Q105576948,Kaan Güneşberk,person,human,Kaan Gunesberk,1,0,63,63
+Q105813956,Silk Sonic,group,male duo | musical duo,Silk Sonic,2,2,64,64
+Q106153919,Alexander 23,person,human,Alexander 23,1,0,64,64
+Q106283170,John Burk,person,human,John Burk,2,2,47,47
+Q106301562,Gracie Abrams,person,human,Gracie Abrams,1,0,66,66
+Q106341478,Jozzy,person,human,Jocelyn Donald,2,0,65,65
+Q106427550,Blxst,person,human,Blxst,1,0,65,65
+Q106629186,Doechii,person,human,Doechii | Jaylah Hickmon,4,1,67,68
+Q106641814,John Carroll Kirby,person,human,John Carroll Kirby,1,0,65,65
+Q107298489,Jesse Ray Ernster,person,human,Jesse Ray Ernster,2,0,64,65
+Q107465892,Arooj Aftab,person,human,Arooj Aftab,1,0,64,64
+Q107475751,Wet Leg,group,musical duo,Wet Leg,3,1,65,68
+Q107531229,Brody Brown,person,human,Brody Brown | Christopher Brody Brown,5,2,53,68
+Q107556151,KBeazy,person,human,KBeaZy,1,0,64,64
+Q107570416,PinkPantheress,person,human,PinkPantheress,1,0,68,68
+Q107580237,Chi Chi (music producer),person,human,Chi Chi,1,0,64,64
+Q107657606,Brandon Bell (recording engineer),person,human,Brandon Bell | Cardo,4,0,64,65
+Q107719043,Alex Delicata,person,human,Alex Delicata,1,0,59,59
+Q108106738,Olivia Dean,person,human,Olivia Dean,1,1,68,68
+Q108311952,Samara Joy,person,human,Samara Joy,1,1,65,65
+Q108649783,Bekon,person,human,Bekon,1,0,65,65
+Q108880855,Sarah Tudzin,person,human,Sarah Tudzin,2,0,66,66
+Q109275003,Phil and Tim Hanseroth,group,brother duo,Phil Hanseroth & Tim Hanseroth,1,0,65,65
+Q109297503,Dijon Duenas,person,human,Dijon,1,0,68,68
+Q109409689,Inflo,person,human,Inflo,1,0,65,65
+Q109658525,Joey Pecoraro,person,human,Joey Pecoraro,1,0,65,65
+Q109768702,Gayle (singer),person,human,Gayle,1,0,65,65
+Q109974991,Christopher Rowe (music producer),person,human,Christopher Rowe,1,0,67,67
+Q110008128,Benson Boone,person,human,Benson Boone,1,0,67,67
+Q110281146,Chappell Roan,person,human,Chappell Roan | Kayleigh Rose Amstutz,6,1,67,68
+Q110720631,Peter Henderson (music producer),person,human,Peter Henderson,1,0,22,22
+Q110796346,Eddie Benjamin,person,human,Eddie Benjamin,1,0,68,68
+Q111050876,Mikey Freedom Hart,person,human,Mikey Freedom Hart,5,2,64,68
+Q111513185,Steve Fallone,person,human,Steve Fallone,4,1,61,64
+Q111538901,Keavan Yazdani,person,human,Keavan Yazdani,2,0,64,64
+Q111974854,Tanna Leone,person,human,Tanna Leone,1,0,65,65
+Q111995245,Ojivolta,group,musical duo,Ojivolta,1,0,64,64
+Q113318883,Mitch Rowland,person,human,Mitch Rowland,1,1,65,65
+Q113436721,Domi and JD Beck,group,musical duo,Domi & JD Beck,1,0,65,65
+Q113584842,Jahaan Sweet,person,human,Jahaan Sweet,4,1,61,65
+Q113625582,Chencho Corleone,person,human,Chencho Corleone,1,0,65,65
+Q114114977,Ice Spice,person,human,Ice Spice,1,0,66,66
+Q114132368,GloRilla,person,human,GloRilla,1,0,68,68
+Q114737353,Blake Slatkin,person,human,Blake Slatkin,4,1,64,65
+Q114834399,18yoman,person,human,Vincent Goodyer,1,0,64,64
+Q115120677,Fridayy,person,human,Fridayy,1,0,65,65
+Q115728093,LilJuMadeDaBeat,person,human,Julian Martrel Mason,1,0,65,65
+Q115728429,Bianca Atterberry,person,human,Bianca Atterberry,1,0,65,65
+Q115728447,Ink (musician),person,human,Atia Boggs | Atia Boggs p/k/a Ink | Ink,4,0,65,68
+Q115770531,Joelle James,person,human,Joelle James,1,0,61,61
+Q115772337,Charles Hinshaw Jr.,person,human,Charles A. Hinshaw,2,0,64,65
+Q115781790,BongoByTheWay,person,human,BongoBytheway,1,0,65,65
+Q115869427,Lola Young,person,human,Lola Young,1,0,68,68
+Q116242204,Levar Coppin,person,human,Levar Coppin,1,0,65,65
+Q116415088,Allen Stanton,person,human,Al Stanton,1,0,8,8
+Q116505979,Akil King,person,human,Akil King,1,0,63,63
+Q116550316,Ricky Lawson (songwriter),person,human,Ricky Lawson,1,0,65,65
+Q116778747,Dixson (singer),person,human,Darius Dixson,1,0,65,65
+Q116814677,Ben Billions,person,human,Ben Billions | Benjamin Diehl,2,0,59,65
+Q116961625,Marvin Hemmings,person,human,"Marvin ""Tony"" Hemmings",1,0,64,64
+Q117006651,ThankGod4Cody,person,human,ThankGod4Cody,1,0,66,66
+Q117078212,Akeel Henry,person,human,Akeel Henry,1,0,65,65
+Q117289727,Ari PenSmith,person,human,Ariowa Irosogie,1,0,65,65
+Q118107544,Dustin Bowie,person,human,Dustin Bowie,1,0,65,65
+Q118384186,Rickie Tice,person,human,"Rickie ""Caso"" Tice",1,0,63,63
+Q120259917,Chris Godbey,person,human,Chris Godbey,1,0,57,57
+Q120298163,Aldae,person,human,Gregory Aldae Hein,3,0,64,66
+Q120805095,Ronald Colson,person,human,"Ronald ""Flip"" Colson | Ronald Colson",2,0,58,64
+Q120871206,Kelman Duran,person,human,Kelman Duran,1,0,65,65
+Q121703143,Mark Sonnenblick,person,human,Mark Sonnenblick,1,0,68,68
+Q121842162,Alex Warren,person,human,Alex Warren,1,0,68,68
+Q122469820,Dave Kutch,person,human,Dave Kutch | David Kutch,16,0,56,68
+Q122764646,Jameil Aossey,person,human,Jameil Aossey,1,0,65,65
+Q123027120,Richard Huredia,person,human,Richard Segal Huredia,1,0,43,43
+Q123129372,Rob Bisel,person,human,Rob Bisel,7,0,64,66
+Q123480242,Katseye,group,girl group,Katseye,1,0,68,68
+Q123692343,Carl Mo,person,human,Carl Mo,1,0,44,44
+Q124399995,Simone Torres (music producer),person,human,Simone Torres,1,0,61,61
+Q124735390,The Avila Brothers,group,musical duo,Bobby Ross Avila | IZ,1,0,47,47
+Q125101812,Mel & Mus,unknown,,Mel & Mus,1,0,54,54
+Q125295750,Shaboozey,person,human,Collins Obinna Chibueze | Shaboozey,2,0,67,67
+Q126688427,Brian Rajaratnam,person,human,Brian Rajaratnam,2,1,66,66
+Q130316260,John Hanes (sound engineer),person,human,John Hanes,18,7,53,65
+Q130323182,Joe Scaife,person,human,Joe Scaife,1,0,35,35
+Q130384486,"Rob ""Reef"" Tewlow",person,human,Rob Tewlow,1,0,64,64
+Q130530939,Sean Momberger,person,human,Sean Momberger,1,1,67,67
+Q132160183,Matheus Braz,person,human,Matheus Braz,2,1,65,67
+Q132675206,Killah B,person,human,Brian Bates | Killah B,2,0,67,67
+Q132820880,Jesse Wilson (music producer),person,human,Jesse Wilson,1,0,65,65
+Q133444448,Sombr,person,human,Sombr,1,0,68,68
+Q133809211,Walter Millsap III,person,human,Walter Millsap III,1,0,47,47
+Q134087883,Tyler Spry,person,human,Tyler Spry,2,0,68,68
+Q134514051,Mag (music producer),person,human,MAG | Mag | Marco Daniel Borrero,4,1,65,68
+Q135108208,Ejae,person,human,Ejae,1,0,68,68
+Q135319841,Nathan Ferraro,person,human,Nathan Ferraro,2,0,67,67
+Q135651326,Dylan Wiggins,person,human,Dylan Wiggins,1,0,68,68
+Q135921763,Huntrix,group,fictional musical ensemble | girl group | virtual band,Huntrix,1,0,68,68
+Q136085843,Emerson Mancini,person,human,Emerson Mancini,6,2,64,65
+Q136207949,Cherdericka Nichols,person,human,Cherdericka Nichols,1,0,65,65
+Q136259650,Dale Becker,person,human,Dale Becker,8,0,62,68
+Q136503148,Oli Jacobs,person,human,Oli Jacobs,8,2,65,68
+Q136718004,Linden Jay,person,human,Linden Jay,2,0,64,65
+Q136724524,Scott Bridgeway,person,human,Scott Bridgeway,3,1,68,68
+Q137473516,Nathan Dantzler,person,human,Nathan Dantzler,3,0,67,68
+Q137883269,Al Cres,person,human,Al Cres,1,0,65,65
+Q138018786,Jeong Hoon Seo,person,human,Jeong Hoon Seo,1,0,68,68
+Q139024543,Chris Shaw (recording engineer),person,human,Chris Shaw,1,0,44,44
+Q140467904,Nascent (record producer),person,human,Christopher Ruelas | Nascent,1,0,64,64

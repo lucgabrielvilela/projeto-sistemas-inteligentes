@@ -1,0 +1,70 @@
+ceremony_number,ceremony_name,ceremony_date,ceremony_year,status,eligibility_start,eligibility_end,location,host,broadcaster,categories_in_dataset,nominations_in_dataset,wikipedia_revid
+1,1st Annual Grammy Awards,1959-05-04,1959,held,,,"Beverly Hilton Hotel, Beverly Hills, California, and Park Sheraton Hotel, New York, New York",Mort Sahl,NBC,3,15,1380689147
+2,2nd Annual Grammy Awards,1959-11-29,1959,held,,,Los Angeles and New York,Meredith Willson,NBC,4,20,1380689272
+3,3rd Annual Grammy Awards,1961-04-13,1961,held,,,Los Angeles,Lloyd Bridges,ABC,4,21,1380689396
+4,4th Annual Grammy Awards,1962-05-29,1962,held,,,"Chicago, Los Angeles and New York",,CBS,4,21,1380689894
+5,5th Annual Grammy Awards,1963-05-15,1963,held,,,"Chicago, Los Angeles and New York City",Frank Sinatra,ABC,4,22,1380690010
+6,6th Annual Grammy Awards,1964-05-12,1964,held,,,"Chicago, Los Angeles and New York",,NBC,4,20,1380690361
+7,7th Annual Grammy Awards,1965-04-13,1965,held,,,"Beverly Hilton Hotel, Beverly Hills",,NBC,4,20,1380690527
+8,8th Annual Grammy Awards,1966-03-15,1966,held,,,"Radio City Music Hall, New York City",Jerry Lewis,ABC,4,23,1380690636
+9,9th Annual Grammy Awards,1967-03-02,1967,held,,,"Los Angeles Music Center, California",Kirk Douglas,ABC,3,15,1380690833
+10,10th Annual Grammy Awards,1968-02-29,1968,held,,,"Chicago, Los Angeles, Nashville and New York",Stan Freberg,ABC,5,25,1380691883
+11,11th Annual Grammy Awards,1969-03-12,1969,held,,,"Chicago, Los Angeles, Nashville & New York",,NBC,4,20,1380692800
+12,12th Annual Grammy Awards,1970-03-11,1970,held,,,"Ambassador West Hotel Chicago Century Plaza Hotel Los Angeles Municipal Auditorium Nashville Alice Tully Hall Lincoln Center, New York American Motor Hotel Atlanta",,ABC,4,20,1380693303
+13,13th Annual Grammy Awards,1971-03-16,1971,held,,,"Hollywood Palladium, Los Angeles, California",Andy Williams,ABC,4,21,1380693983
+14,14th Annual Grammy Awards,1972-03-14,1972,held,,,"Felt Forum, New York City",Andy Williams,ABC,4,20,1384394641
+15,15th Annual Grammy Awards,1973-03-03,1973,held,,,"Tennessee Theatre, Nashville, Tennessee",Andy Williams,CBS,4,20,1380694766
+16,16th Annual Grammy Awards,1974-03-02,1974,held,,,"Hollywood Palladium, Los Angeles, California",Andy Williams,CBS,4,20,1380696256
+17,17th Annual Grammy Awards,1975-03-01,1975,held,,,"Uris Theatre, New York, New York",Andy Williams,CBS,4,21,1380696340
+18,18th Annual Grammy Awards,1976-02-28,1976,held,,,"Hollywood Palladium, Los Angeles, California",Andy Williams,CBS,4,20,1380696483
+19,19th Annual Grammy Awards,1977-02-19,1977,held,,,"Hollywood Palladium, Los Angeles, California",Andy Williams,CBS,4,20,1380760792
+20,20th Annual Grammy Awards,1978-02-23,1978,held,,,"Shrine Auditorium, Los Angeles, California",John Denver,CBS,4,21,1380760930
+21,21st Annual Grammy Awards,1979-02-15,1979,held,,,"Shrine Auditorium, Los Angeles, California",John Denver,CBS,4,20,1380761058
+22,22nd Annual Grammy Awards,1980-02-27,1980,held,,,"Shrine Auditorium, Los Angeles",Kenny Rogers,CBS,4,23,1380761273
+23,23rd Annual Grammy Awards,1981-02-25,1981,held,,,"Radio City Music Hall, New York City",Paul Simon,CBS,4,21,1380761429
+24,24th Annual Grammy Awards,1982-02-24,1982,held,,,"Shrine Auditorium, Los Angeles",John Denver,CBS,4,20,1381355606
+25,25th Annual Grammy Awards,1983-02-23,1983,held,,,"Shrine Auditorium, Los Angeles",John Denver,CBS,4,20,1380761644
+26,26th Annual Grammy Awards,1984-02-28,1984,held,,,"Shrine Auditorium, Los Angeles",John Denver,CBS,4,20,1380761848
+27,27th Annual Grammy Awards,1985-02-26,1985,held,,,"Shrine Auditorium, Los Angeles",John Denver,CBS,4,20,1380761934
+28,28th Annual Grammy Awards,1986-02-25,1986,held,,,"Shrine Auditorium, Los Angeles",Kenny Rogers,CBS,4,20,1380762146
+29,29th Annual Grammy Awards,1987-02-24,1987,held,,,"Shrine Auditorium, Los Angeles, California",Billy Crystal,CBS,4,20,1380762245
+30,30th Annual Grammy Awards,1988-03-02,1988,held,,,"Radio City Music Hall, New York City",Billy Crystal,CBS,4,20,1380762375
+31,31st Annual Grammy Awards,1989-02-22,1989,held,,,"Shrine Auditorium, Los Angeles",Billy Crystal,CBS,4,20,1380762469
+32,32nd Annual Grammy Awards,1990-02-21,1990,held,,,"Shrine Auditorium, Los Angeles, California",Garry Shandling,CBS,4,20,1380762543
+33,33rd Annual Grammy Awards,1991-02-20,1991,held,,,"Radio City Music Hall, New York City",Garry Shandling,CBS,5,25,1380762603
+34,34th Annual Grammy Awards,1992-02-25,1992,held,,,"Radio City Music Hall, New York City",Whoopi Goldberg,CBS,5,25,1380762671
+35,35th Annual Grammy Awards,1993-02-24,1993,held,,,"Shrine Auditorium, Los Angeles, California",Garry Shandling,CBS,5,25,1380762760
+36,36th Annual Grammy Awards,1994-03-01,1994,held,,,"Radio City Music Hall, New York, New York",Garry Shandling,CBS,5,25,1380884680
+37,37th Annual Grammy Awards,1995-03-01,1995,held,,,"Shrine Auditorium, Los Angeles",Paul Reiser,CBS,8,41,1380762929
+38,38th Annual Grammy Awards,1996-02-28,1996,held,,,"Shrine Auditorium, Los Angeles",Ellen DeGeneres,CBS,9,45,1380763049
+39,39th Annual Grammy Awards,1997-02-26,1997,held,,,"Madison Square Garden, New York City",Ellen DeGeneres,CBS,9,45,1380763142
+40,40th Annual Grammy Awards,1998-02-25,1998,held,,,"Radio City Music Hall, New York City",Kelsey Grammer,CBS,9,46,1380763393
+41,41st Annual Grammy Awards,1999-02-24,1999,held,,,"Shrine Auditorium, Los Angeles",Rosie O'Donnell,CBS,9,45,1380763591
+42,42nd Annual Grammy Awards,2000-02-23,2000,held,,,"Staples Center, Los Angeles, California",Rosie O'Donnell,CBS,9,45,1380763663
+43,43rd Annual Grammy Awards,2001-02-21,2001,held,,,"Staples Center, Los Angeles, California",Jon Stewart,CBS,9,46,1380763763
+44,44th Annual Grammy Awards,2002-02-27,2002,held,,,"Staples Center, Los Angeles, California",Jon Stewart,CBS,9,45,1380763848
+45,45th Annual Grammy Awards,2003-02-23,2003,held,2001-10-01,2002-09-30,"Madison Square Garden, New York City",,CBS,9,45,1381837066
+46,46th Annual Grammy Awards,2004-02-08,2004,held,2002-10-01,2003-09-30,"Staples Center, Los Angeles, California",,CBS,9,45,1381920436
+47,47th Annual Grammy Awards,2005-02-13,2005,held,2003-10-01,2004-09-30,"Staples Center, Los Angeles",Queen Latifah,CBS,10,50,1380764653
+48,48th Annual Grammy Awards,2006-02-08,2006,held,2004-10-01,2005-09-30,"Staples Center, Los Angeles",,CBS,10,50,1380764791
+49,49th Annual Grammy Awards,2007-02-11,2007,held,,,"Staples Center, Los Angeles",,CBS,10,50,1380764861
+50,50th Annual Grammy Awards,2008-02-10,2008,held,2006-10-01,2007-09-30,"Crypto.com Arena, Los Angeles",,CBS,10,50,1383859487
+51,51st Annual Grammy Awards,2009-02-08,2009,held,,,"Staples Center, Los Angeles",,CBS,10,51,1374485245
+52,52nd Annual Grammy Awards,2010-01-31,2010,held,,,"Staples Center, Los Angeles",,CBS,10,50,1383149304
+53,53rd Annual Grammy Awards,2011-02-13,2011,held,2009-10-01,2010-09-30,"Staples Center, Los Angeles",,CBS,10,50,1380765213
+54,54th Annual Grammy Awards,2012-02-12,2012,held,,,"Staples Center, Los Angeles, California",LL Cool J,CBS,10,50,1380765281
+55,55th Annual Grammy Awards,2013-02-10,2013,held,,,"Staples Center, Los Angeles, US",LL Cool J,CBS,10,52,1381134472
+56,56th Annual Grammy Awards,2014-01-26,2014,held,2012-10-01,2013-09-30,"Staples Center, Los Angeles, California, U.S.",LL Cool J,CBS,10,51,1381134794
+57,57th Annual Grammy Awards,2015-02-08,2015,held,2013-10-01,2014-09-30,"Staples Center, Los Angeles, California, U.S.",LL Cool J,CBS,10,52,1383616205
+58,58th Annual Grammy Awards,2016-02-15,2016,held,2014-10-01,2015-09-30,"Staples Center, Los Angeles, California, U.S.",LL Cool J,CBS,10,50,1381472275
+59,59th Annual Grammy Awards,2017-02-12,2017,held,2015-10-01,2016-09-30,"Staples Center Los Angeles, California",James Corden,CBS,10,51,1382861612
+60,60th Annual Grammy Awards,2018-01-28,2018,held,2016-10-01,2017-09-30,"Madison Square Garden New York City, New York",James Corden,CBS,10,51,1380766554
+61,61st Annual Grammy Awards,2019-02-10,2019,held,2017-10-01,2018-09-30,"Staples Center, Los Angeles",Alicia Keys,CBS,10,63,1380766684
+62,62nd Annual Grammy Awards,2020-01-26,2020,held,2018-10-01,2019-08-31,"Staples Center Los Angeles, California",Alicia Keys,CBS,10,62,1380766832
+63,63rd Annual Grammy Awards,2021-03-14,2021,held,2019-09-01,2020-08-31,"Los Angeles Convention Center Los Angeles, California",Trevor Noah,CBS,10,62,1380767003
+64,64th Annual Grammy Awards,2022-04-03,2022,held,2020-09-01,2021-09-30,"MGM Grand Garden Arena Paradise, Nevada",Trevor Noah,CBS,10,71,1380767080
+65,65th Annual Grammy Awards,2023-02-05,2023,held,2021-10-01,2022-09-30,Crypto.com Arena,Trevor Noah,CBS Paramount+,10,71,1384103564
+66,66th Annual Grammy Awards,2024-02-04,2024,held,2022-10-01,2023-09-15,"Crypto.com Arena Los Angeles, California",Trevor Noah,CBS Paramount+,10,62,1384168707
+67,67th Annual Grammy Awards,2025-02-02,2025,held,2023-09-16,2024-08-30,"Crypto.com Arena Los Angeles, California",Trevor Noah,CBS Paramount+,10,64,1382057589
+68,68th Annual Grammy Awards,2026-02-01,2026,held,2024-08-31,2025-08-30,"Crypto.com Arena Los Angeles, California",Trevor Noah,CBS Paramount+,10,62,1380767527
+69,69th Annual Grammy Awards,2027-02-07,2027,upcoming,2025-08-31,2026-08-28,"Crypto.com Arena Los Angeles, California",,ABC Disney+ Hulu,0,0,1381844106

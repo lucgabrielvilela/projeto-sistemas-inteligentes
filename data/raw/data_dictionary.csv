@@ -1,0 +1,81 @@
+file,column,type,description
+nominations.csv,nomination_id,string,"Stable key for one nomination, built as two-digit ceremony number, category_id and position on the source list, e.g. 68-AOTY-01; never reused."
+nominations.csv,ceremony_number,integer,"Ordinal of the Grammy ceremony (1 = May 1959, 68 = February 2026); joins to ceremonies.csv."
+nominations.csv,ceremony_year,integer,"Calendar year the ceremony was held, taken from the ceremony date; 1959 appears twice because the 1st and 2nd ceremonies were both held that year."
+nominations.csv,category_id,string,"Short code of the award category (AOTY, ROTY, SOTY, BNA, RAP, POP, ROCK, RNB, ALT, DANCE); joins to categories.csv."
+nominations.csv,category,string,"Present-day English name of the category, the same for every year even where the Recording Academy used an older name."
+nominations.csv,field_group,string,"General Field for the four all-genre awards, Genre album for the six genre album awards."
+nominations.csv,work_title,string,"Title of the nominated album, record or song as written in the source, without surrounding quotation marks; empty for Best New Artist, which honours an act rather than a work."
+nominations.csv,performing_artists,string,"Performer credit exactly as displayed, including featuring and & joins; for Best New Artist this is the nominated act itself."
+nominations.csv,credits_text,string,"Raw production, engineering or songwriting credit line as published (e.g. ""Jack Antonoff, producer; ... , mastering engineer""); split into rows in credits.csv."
+nominations.csv,is_winner,boolean,True when the source marks this nomination as the winner; stays True for the revoked 1990 Best New Artist award and will be left empty for nominees of a ceremony not yet held.
+nominations.csv,result,string,"Outcome label: won, nominated, won_revoked (Milli Vanilli, 1990) or withdrawn (Certified Lover Boy, 2022); pending is reserved for future nominees."
+nominations.csv,is_tie,boolean,True only for the winners of a category-ceremony with more than one winner (Song of the Year 1978).
+nominations.csv,nominee_order,integer,"Position of the nomination within its category at that ceremony, following the source list (winner first); the last digits of nomination_id."
+nominations.csv,work_wikipedia_title,string,"Title of the English Wikipedia article the work title links to, after following redirects; empty when the title is not linked."
+nominations.csv,work_wikidata_id,string,"Wikidata item ID (Q-number) of that linked work article, for joining to Wikidata or MusicBrainz; empty when unlinked."
+nominations.csv,source_article,string,"Wikipedia article the row was read from: the category article for almost all rows, or the ceremony article for 4 nominations missing from the category table."
+credits.csv,credit_id,string,Key for one person or act credited on one nomination: nomination_id plus a -cNN suffix.
+credits.csv,nomination_id,string,Nomination this credit belongs to; joins to nominations.csv (many credits per nomination).
+credits.csv,credit_order,integer,"Position of the credit within its nomination, performers first, then credit-line names in published order."
+credits.csv,credited_name,string,"Name exactly as credited on this nomination, which can be a legal name (e.g. Benito Antonio Martínez Ocasio) rather than a stage name."
+credits.csv,credit_role,string,"Normalised role: artist, featured artist, producer, engineer/mixer, mastering engineer, songwriter or composer."
+credits.csv,role_as_written,string,"Role wording from the credit line before normalisation, such as engineers/mixers; empty for performer credits taken from the artist column."
+credits.csv,name_key,string,"Lower-case, accent-free, punctuation-free form of credited_name with a leading ""the"" removed, for matching names that have no entity_id."
+credits.csv,entity_id,string,Wikidata ID of the person or act the credit links to; joins to entities.csv; empty when no reliable link exists.
+credits.csv,wikipedia_title,string,"English Wikipedia article behind entity_id, after redirects, so stage names and legal names resolve to one article."
+credits.csv,link_method,string,"How entity_id was set: direct link (the name is linked in the source), same name linked elsewhere (an unlinked name matching exactly one linked entity) or not linked."
+entities.csv,entity_id,string,Wikidata item ID used as the key for a credited person or act; one row each.
+entities.csv,wikipedia_title,string,Current English Wikipedia article title for the entity.
+entities.csv,entity_kind,string,"person when Wikidata says human, group for bands, duos, ensembles and production or songwriting teams, unknown when Wikidata gives no class."
+entities.csv,wikidata_classes,string,"Wikidata ""instance of"" labels joined by "" | "", e.g. musical group | rock band."
+entities.csv,credited_names,string,"Every distinct spelling this entity was credited under across the dataset, joined by "" | ""."
+entities.csv,nominations,integer,Distinct nominations crediting this entity in any role and category in this dataset.
+entities.csv,wins,integer,How many of those nominations have is_winner True; group wins are not passed on to members.
+entities.csv,first_ceremony,integer,Earliest ceremony_number at which the entity is credited.
+entities.csv,last_ceremony,integer,Most recent ceremony_number at which the entity is credited.
+ceremonies.csv,ceremony_number,integer,Ceremony ordinal from 1 to 69; primary key of the ceremony table.
+ceremonies.csv,ceremony_name,string,"Title of the ceremony article on Wikipedia, e.g. 68th Annual Grammy Awards."
+ceremonies.csv,ceremony_date,date,Date the ceremony was held (ISO yyyy-mm-dd) from the article infobox; for the 69th it is the scheduled date.
+ceremonies.csv,ceremony_year,integer,Year part of ceremony_date; the value used in nominations.csv.
+ceremonies.csv,status,string,"held for ceremonies 1-68, upcoming for the 69th (February 2027), whose nominees are announced in November 2026."
+ceremonies.csv,eligibility_start,date,First release date of the eligibility period as stated in the ceremony article; empty where the article gives no exact dates.
+ceremonies.csv,eligibility_end,date,Last release date of that eligibility period; empty where not stated.
+ceremonies.csv,location,string,"Venue and city text from the infobox, as written (older ceremonies list several cities)."
+ceremonies.csv,host,string,Host or hosts named in the infobox; empty when none is given.
+ceremonies.csv,broadcaster,string,"Television network and streaming services from the infobox, space-separated."
+ceremonies.csv,categories_in_dataset,integer,How many of this dataset's 10 categories have nominations at this ceremony.
+ceremonies.csv,nominations_in_dataset,integer,Number of rows in nominations.csv for this ceremony.
+ceremonies.csv,wikipedia_revid,integer,Revision ID of the ceremony article that was read; open https://en.wikipedia.org/w/index.php?oldid=<revid> to see that version.
+category_ceremonies.csv,category_ceremony_id,string,"Key for one category at one ceremony, e.g. 68-AOTY."
+category_ceremonies.csv,category_id,string,Category code; joins to categories.csv and nominations.csv.
+category_ceremonies.csv,ceremony_number,integer,Ceremony ordinal; joins to ceremonies.csv.
+category_ceremonies.csv,ceremony_year,integer,"Year that ceremony was held, repeated here for filtering without a join."
+category_ceremonies.csv,status,string,"awarded (one winner), tie (two winners) or not awarded (category not presented that year)."
+category_ceremonies.csv,nominees,integer,"Count of nominations listed for the category at that ceremony, including withdrawn ones."
+category_ceremonies.csv,winners,integer,"Count of nominations marked as winners (2 for a tie, 0 when not awarded)."
+category_ceremonies.csv,withdrawn,integer,Count of nominations withdrawn by the nominee.
+category_ceremonies.csv,revoked,integer,Count of awards later revoked.
+category_ceremonies.csv,note,string,"Short plain-English note for the unusual cases: the 1978 tie, the 1967 gap, the 1990 revocation and the 2022 withdrawal."
+categories.csv,category_id,string,Category code used across the dataset; primary key.
+categories.csv,category,string,"Present-day category name, matching the Wikipedia article title."
+categories.csv,field_group,string,Grouping used here: General Field or Genre album.
+categories.csv,wikipedia_article,string,Wikipedia article whose table supplied the category's nominations.
+categories.csv,wikipedia_revid,integer,Revision ID of that category article as read.
+categories.csv,first_ceremony,integer,First ceremony with nominations for the category in this dataset.
+categories.csv,first_year,integer,Year of that first ceremony.
+categories.csv,last_ceremony,integer,Latest ceremony with nominations for the category.
+categories.csv,last_year,integer,Year of the latest ceremony.
+categories.csv,ceremonies_listed,integer,"Number of ceremonies at which the category appears, including a year it was not awarded."
+categories.csv,nominations,integer,Rows in nominations.csv for the category.
+categories.csv,winning_nominations,integer,Rows with is_winner True for the category (ties count twice).
+categories.csv,credit_roles,string,"Roles found in credits.csv for this category with their counts, most frequent first."
+categories.csv,history_note,string,"Name changes, gaps or records the category article states in its lead, paraphrased; empty when the article gives none."
+raw_manifest.csv,article,string,Title of each Wikipedia article read to build the dataset (10 category articles and 69 ceremony articles).
+raw_manifest.csv,url,string,Permanent link to the exact revision read.
+raw_manifest.csv,revid,integer,Wikipedia revision ID of that article version.
+raw_manifest.csv,revision_timestamp_utc,datetime,"When that revision was saved on Wikipedia (UTC, ISO 8601)."
+raw_manifest.csv,fetched_at_utc,datetime,"When the revision was downloaded for this dataset (UTC, ISO 8601)."
+raw_manifest.csv,sha256_of_fetched_html,string,"SHA-256 hash of the parsed HTML returned by the Wikipedia API, so a rebuild can confirm it read identical content."
+raw_manifest.csv,bytes,integer,Size of that HTML in bytes.
+raw_manifest.csv,used_for,string,Role of the article in the build: category table (primary rows) or ceremony details and cross-check.

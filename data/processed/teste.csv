@@ -1,0 +1,485 @@
+nomination_id,ano,performing_artists,work_title,categoria,indicacoes_anteriores,vitorias_anteriores,indicacoes_na_noite,concorrentes,num_creditos,tem_participacao,primeira_indicacao,posicao_indicacoes_noite,posicao_historico,posicao_vitorias,venceu
+49-AOTY-01,2007,Dixie Chicks,Taking the Long Way,AOTY,3,0,3,5,6,0,0,1,1,3,1
+59-DANCE-04,2017,Tycho,Epoch,DANCE,0,0,1,5,1,0,1,1,1,1,0
+47-ALT-01,2005,Wilco,A Ghost Is Born,ALT,0,0,1,5,1,0,1,1,3,1,1
+40-BNA-03,1998,Erykah Badu,,BNA,0,0,2,5,1,0,1,2,1,1,0
+68-DANCE-02,2026,PinkPantheress,Fancy That,DANCE,0,0,1,5,1,0,1,1,4,3,0
+41-ROTY-03,1999,Goo Goo Dolls,Iris,ROTY,0,0,2,5,5,0,1,4,5,2,0
+39-ROCK-01,1997,Sheryl Crow,Sheryl Crow,ROCK,3,2,1,5,1,0,0,2,3,1,1
+61-RAP-01,2019,Cardi B,Invasion of Privacy,RAP,0,0,3,5,1,0,1,1,1,1,1
+29-AOTY-04,1987,Barbra Streisand,The Broadway Album,AOTY,15,3,1,5,2,0,0,4,1,1,0
+59-DANCE-03,2017,Jean-Michel Jarre,Electronica 1: The Time Machine,DANCE,0,0,1,5,1,0,1,1,1,1,0
+67-POP-01,2025,Sabrina Carpenter,Short n' Sweet,POP,0,0,5,5,1,0,1,1,4,4,1
+58-AOTY-04,2016,Kendrick Lamar,To Pimp a Butterfly,AOTY,3,0,3,5,31,0,0,2,2,2,0
+57-ALT-02,2015,Jack White,Lazaretto,ALT,2,0,1,5,1,0,0,1,2,2,0
+58-SOTY-03,2016,Taylor Swift,Blank Space,SOTY,8,1,4,5,4,0,0,1,1,1,0
+42-BNA-05,2000,Susan Tedeschi,,BNA,0,0,1,5,1,0,1,1,1,1,0
+54-AOTY-02,2012,Lady Gaga,Born This Way,AOTY,6,2,2,5,19,0,0,3,2,2,0
+41-POP-05,1999,Eric Clapton,Pilgrim,POP,6,5,1,5,1,0,0,4,1,1,0
+13-SOTY-04,1971,The Beatles,Let It Be,SOTY,14,4,2,5,3,0,0,4,1,1,0
+67-SOTY-01,2025,Kendrick Lamar,Not Like Us,SOTY,15,3,2,8,2,0,0,6,3,3,1
+10-SOTY-02,1968,Glen Campbell,By the Time I Get to Phoenix,SOTY,0,0,3,5,2,0,1,3,1,1,0
+56-POP-01,2014,Bruno Mars,Unorthodox Jukebox,POP,4,0,3,5,1,0,0,1,2,2,1
+02-BNA-04,1959,Johnny Restivo,,BNA,0,0,1,5,1,0,1,2,1,1,0
+65-ROCK-05,2023,Spoon,Lucifer on the Sofa,ROCK,0,0,1,6,1,0,1,1,3,2,0
+31-AOTY-05,1989,Steve Winwood,Roll with It,AOTY,4,1,2,5,3,0,0,3,1,1,0
+13-ROTY-03,1971,Ray Stevens,Everything Is Beautiful,ROTY,0,0,2,5,2,0,1,4,3,3,0
+62-ROTY-04,2020,Bon Iver,"Hey, Ma",ROTY,5,2,3,8,9,0,0,3,1,1,0
+47-ALT-05,2005,PJ Harvey,Uh Huh Her,ALT,3,0,1,5,1,0,0,1,1,1,0
+50-DANCE-01,2008,The Chemical Brothers,We Are the Night,DANCE,2,1,1,5,1,0,0,1,1,1,1
+15-BNA-03,1973,Eagles,,BNA,0,0,1,5,1,0,1,1,1,1,0
+61-AOTY-02,2019,Post Malone,Beerbongs & Bentleys,AOTY,0,0,2,8,8,0,1,5,4,3,0
+63-SOTY-06,2021,Dua Lipa,Don't Start Now,SOTY,1,1,4,8,5,0,0,1,6,3,0
+47-AOTY-02,2005,Green Day,American Idiot,AOTY,2,1,3,5,8,0,0,2,3,2,0
+60-ALT-04,2018,Gorillaz,Humanz,ALT,1,0,1,5,1,0,0,1,3,2,0
+66-AOTY-04,2024,Miley Cyrus,Endless Summer Vacation,AOTY,1,0,4,8,17,0,0,1,5,4,0
+55-RAP-04,2013,Rick Ross,"God Forgives, I Don't",RAP,0,0,1,6,1,0,1,1,5,1,0
+06-ROTY-01,1964,Henry Mancini,Days of Wine and Roses,ROTY,5,3,2,5,1,0,0,2,1,1,1
+66-ROTY-01,2024,Miley Cyrus,Flowers,ROTY,1,0,4,8,7,0,0,1,5,5,1
+17-BNA-06,1975,Phoebe Snow,,BNA,0,0,1,6,1,0,1,1,1,1,0
+50-BNA-01,2008,Amy Winehouse,,BNA,0,0,5,5,1,0,1,1,1,1,1
+45-SOTY-03,2003,Bruce Springsteen,The Rising,SOTY,5,1,3,5,2,0,0,2,1,1,0
+18-ROTY-04,1976,Barry Manilow,Mandy,ROTY,0,0,1,5,4,0,1,5,3,2,0
+29-BNA-05,1987,Timbuk3,,BNA,0,0,1,5,1,0,1,1,1,1,0
+56-RNB-01,2014,Alicia Keys,Girl on Fire,RNB,8,4,1,5,1,0,0,1,1,1,1
+02-AOTY-04,1959,Van Cliburn,Rachmaninoff Piano Concerto No. 3,AOTY,1,0,1,5,1,0,0,2,2,2,0
+65-BNA-05,2023,Latto,,BNA,0,0,1,10,1,0,1,2,1,1,0
+32-AOTY-05,1990,Traveling Wilburys,Traveling Wilburys Vol. 1,AOTY,0,0,1,5,3,0,1,3,2,1,0
+64-POP-02,2022,Billie Eilish,Happier Than Ever,POP,7,6,4,5,1,0,0,2,1,1,0
+50-ROTY-04,2008,Rihanna featuring Jay-Z,Umbrella,ROTY,0,0,2,5,6,1,1,3,4,3,0
+25-SOTY-02,1983,Paul McCartney and Stevie Wonder,Ebony and Ivory,SOTY,0,0,3,5,3,0,1,1,2,1,0
+67-POP-04,2025,Chappell Roan,The Rise and Fall of a Midwest Princess,POP,0,0,5,5,1,0,1,1,4,4,0
+44-RAP-04,2002,Ja Rule,Pain Is Love,RAP,0,0,1,5,1,0,1,2,2,2,0
+04-ROTY-05,1962,Si Zentner,(Up a) Lazy River,ROTY,0,0,2,5,1,0,1,2,3,3,0
+52-ROCK-01,2010,Green Day,21st Century Breakdown,ROCK,6,3,1,5,1,0,0,2,3,3,1
+48-POP-02,2006,Paul McCartney,Chaos and Creation in the Backyard,POP,5,0,2,5,1,0,0,2,2,2,0
+48-ROCK-03,2006,Foo Fighters,In Your Honor,ROCK,4,2,1,5,1,0,0,2,3,3,0
+37-ROCK-04,1995,Soundgarden,Superunknown,ROCK,0,0,1,5,1,0,1,1,4,2,0
+58-RNB-02,2016,Andra Day,Cheers to the Fall,RNB,0,0,1,5,1,0,1,2,4,2,0
+66-DANCE-05,2024,Skrillex,Quest for Fire,DANCE,3,2,1,5,1,0,0,2,2,2,0
+54-DANCE-01,2012,Skrillex,Scary Monsters and Nice Sprites,DANCE,0,0,2,5,1,0,1,1,3,1,1
+15-AOTY-03,1973,Various Artists,Jesus Christ Superstar — Original Broadway Cast,AOTY,5,0,1,5,4,0,0,4,1,1,0
+41-ROTY-04,1999,Madonna,Ray of Light,ROTY,1,0,3,5,4,0,0,1,2,2,0
+38-BNA-02,1996,Brandy,,BNA,0,0,1,5,1,0,1,3,1,1,0
+55-AOTY-03,2013,Frank Ocean,Channel Orange,AOTY,0,0,3,5,22,0,1,2,3,2,0
+66-ALT-05,2024,PJ Harvey,I Inside the Old Year Dying,ALT,5,0,1,5,1,0,0,3,1,1,0
+53-RAP-01,2011,Eminem,Recovery,RAP,10,4,4,5,1,0,0,1,1,1,1
+64-ROTY-06,2022,ABBA,I Still Have Faith in You,ROTY,0,0,1,10,6,0,1,10,7,3,0
+24-BNA-05,1982,Luther Vandross,,BNA,0,0,1,5,1,0,1,1,1,1,0
+25-SOTY-03,1983,Survivor,Eye of the Tiger,SOTY,0,0,1,5,3,0,1,5,2,1,0
+66-BNA-05,2024,Jelly Roll,,BNA,0,0,1,8,1,0,1,4,1,1,0
+12-SOTY-04,1970,B. J. Thomas,Raindrops Keep Fallin' on My Head,SOTY,0,0,1,5,3,0,1,3,2,2,0
+60-SOTY-03,2018,Jay-Z,4:44,SOTY,11,1,4,5,3,0,0,1,1,1,0
+44-RAP-05,2002,Eve,Scorpion,RAP,0,0,1,5,1,0,1,2,2,2,0
+49-RAP-05,2007,Lupe Fiasco,Lupe Fiasco's Food & Liquor,RAP,0,0,1,5,1,0,1,1,3,1,0
+65-AOTY-05,2023,Kendrick Lamar,Mr. Morale & the Big Steppers,AOTY,11,2,4,10,104,0,0,1,3,3,0
+66-ROCK-05,2024,Greta Van Fleet,Starcatcher,ROCK,2,1,1,5,1,0,0,1,2,2,0
+14-ROTY-02,1972,Three Dog Night,Joy to the World,ROTY,0,0,1,5,2,0,1,5,2,1,0
+54-SOTY-03,2012,Mumford & Sons,The Cave,SOTY,1,0,2,5,5,0,0,4,3,3,0
+53-POP-05,2011,Katy Perry,Teenage Dream,POP,0,0,2,5,1,0,1,1,3,3,0
+13-AOTY-04,1971,"Crosby, Stills, Nash & Young",Déjà Vu,AOTY,2,1,1,6,5,0,0,5,2,1,0
+24-AOTY-03,1982,Al Jarreau,Breakin' Away,AOTY,0,0,1,5,2,0,1,3,2,1,0
+57-ROTY-03,2015,Sia,Chandelier,ROTY,0,0,2,5,7,0,1,3,2,2,0
+41-ALT-02,1999,The Smashing Pumpkins,Adore,ALT,4,0,1,5,1,0,0,1,1,2,0
+38-AOTY-01,1996,Alanis Morissette,Jagged Little Pill,AOTY,0,0,4,5,2,0,1,1,4,3,1
+48-BNA-02,2006,Ciara,,BNA,0,0,1,5,1,0,1,2,1,1,0
+54-ALT-04,2012,Radiohead,The King of Limbs,ALT,9,3,1,5,1,0,0,2,1,1,0
+67-ROTY-03,2025,Billie Eilish,Birds of a Feather,ROTY,13,7,4,8,11,0,0,3,5,1,0
+62-DANCE-04,2020,Rüfüs Du Sol,Solace,DANCE,0,0,1,5,1,0,1,1,4,3,0
+53-ROTY-04,2011,Eminem featuring Rihanna,Love the Way You Lie,ROTY,10,4,4,5,7,1,0,1,1,1,0
+25-ROTY-02,1983,Willie Nelson,Always on My Mind,ROTY,0,0,2,5,2,0,1,3,2,1,0
+01-AOTY-03,1959,Ella Fitzgerald,Ella Fitzgerald Sings the Irving Berlin Song Book,AOTY,0,0,1,5,1,0,1,3,1,1,0
+63-ROTY-05,2021,Dua Lipa,Don't Start Now,ROTY,1,1,4,8,7,0,0,1,4,2,0
+07-ROTY-05,1965,Barbra Streisand,People,ROTY,2,1,4,5,1,0,0,1,1,1,0
+39-AOTY-01,1997,Celine Dion,Falling into You,AOTY,2,0,4,5,15,0,0,1,2,2,1
+49-DANCE-02,2007,Pet Shop Boys,Fundamental,DANCE,0,0,1,5,1,0,1,1,3,2,0
+66-RNB-04,2024,Emily King,Special Occasion,RNB,0,0,1,5,1,0,1,3,2,1,0
+53-DANCE-03,2011,The Chemical Brothers,Further,DANCE,3,2,1,5,1,0,0,1,1,1,0
+60-ROCK-03,2018,Metallica,Hardwired... to Self-Destruct,ROCK,1,0,1,5,1,0,0,1,1,1,0
+58-ROCK-02,2016,Slipknot,.5: The Gray Chapter,ROCK,0,0,1,5,1,0,1,2,3,2,0
+27-BNA-01,1985,Cyndi Lauper,,BNA,0,0,4,5,1,0,1,1,1,1,1
+26-SOTY-03,1984,Michael Jackson,Beat It,SOTY,0,0,4,5,2,0,1,1,1,1,0
+10-AOTY-02,1968,Frank Sinatra & Antônio Carlos Jobim,Francis Albert Sinatra & Antônio Carlos Jobim,AOTY,17,4,2,5,3,0,0,3,1,1,0
+50-RNB-03,2008,Musiq Soulchild,Luvanmusiq,RNB,1,0,1,5,1,0,0,2,2,1,0
+38-SOTY-05,1996,Alanis Morissette,You Oughta Know,SOTY,0,0,4,5,3,0,1,1,4,2,0
+68-AOTY-02,2026,"Tyler, the Creator",Chromakopia,AOTY,3,2,3,8,8,0,0,4,5,2,0
+62-AOTY-05,2020,H.E.R.,I Used to Know Her,AOTY,3,1,3,8,11,0,0,3,2,2,0
+17-SOTY-01,1975,Barbra Streisand,The Way We Were,SOTY,8,1,1,5,3,0,0,4,1,2,1
+37-SOTY-05,1995,John Michael Montgomery / All-4-One,I Swear,SOTY,0,0,1,5,4,0,1,5,4,1,0
+10-AOTY-01,1968,The Beatles,Sgt. Pepper's Lonely Hearts Club Band,AOTY,8,2,2,5,2,0,0,3,2,2,1
+29-SOTY-03,1987,Paul Simon,Graceland,SOTY,3,1,2,5,2,0,0,3,1,1,0
+68-BNA-01,2026,Olivia Dean,,BNA,0,0,1,8,1,0,1,2,1,1,1
+46-ALT-02,2004,Sigur Rós,( ),ALT,0,0,1,5,1,0,1,2,2,2,0
+51-ALT-04,2009,Death Cab for Cutie,Narrow Stairs,ALT,1,0,1,5,1,0,0,2,4,4,0
+57-POP-05,2015,Katy Perry,Prism,POP,4,0,1,6,1,0,0,3,2,2,0
+35-AOTY-03,1993,Various Artists,Beauty and the Beast,AOTY,9,1,1,5,4,0,0,3,1,1,0
+64-BNA-04,2022,Baby Keem,,BNA,0,0,1,10,1,0,1,4,1,1,0
+42-RAP-04,2000,Nas,I Am...,RAP,0,0,1,5,1,0,1,1,2,1,0
+67-ROCK-01,2025,The Rolling Stones,Hackney Diamonds,ROCK,4,1,1,7,1,0,0,1,2,2,1
+54-BNA-03,2012,J. Cole,,BNA,0,0,1,5,1,0,1,4,1,1,0
+46-RNB-05,2004,Erykah Badu,Worldwide Underground,RNB,3,1,1,5,1,0,0,2,1,1,0
+56-ROCK-04,2014,Kings of Leon,Mechanical Bull,ROCK,4,1,1,6,1,0,0,1,2,1,0
+44-SOTY-02,2002,Train,Drops of Jupiter (Tell Me),SOTY,0,0,2,5,6,0,1,5,2,2,0
+29-ROTY-04,1987,Peter Gabriel,Sledgehammer,ROTY,0,0,3,5,3,0,1,1,3,1,0
+02-AOTY-03,1959,Henry Mancini,More Music From Peter Gunn,AOTY,1,1,1,5,1,0,0,2,2,1,0
+55-DANCE-04,2013,Kaskade,Fire & Ice,DANCE,0,0,1,5,1,0,1,1,4,3,0
+49-RNB-01,2007,Mary J. Blige,The Breakthrough,RNB,4,0,3,5,1,0,0,1,2,3,1
+65-ALT-02,2023,Yeah Yeah Yeahs,Cool It Down,ALT,3,0,1,5,1,0,0,2,3,2,0
+42-ROCK-01,2000,Santana,Supernatural,ROCK,0,0,4,5,1,0,1,1,1,1,1
+14-BNA-03,1972,"Emerson, Lake & Palmer",,BNA,0,0,1,5,1,0,1,1,1,1,0
+55-BNA-05,2013,Frank Ocean,,BNA,0,0,3,5,1,0,1,2,1,1,0
+01-ROTY-01,1959,Domenico Modugno,Nel Blu Dipinto Di Blu (Volare),ROTY,0,0,2,5,1,0,1,2,1,1,1
+32-ROTY-02,1990,Don Henley,The End of the Innocence,ROTY,2,0,3,5,3,0,0,1,3,3,0
+42-BNA-01,2000,Christina Aguilera,,BNA,0,0,1,5,1,0,1,1,1,1,1
+57-ROCK-02,2015,Tom Petty and the Heartbreakers,Hypnotic Eye,ROCK,2,0,1,5,1,0,0,2,4,4,0
+21-ROTY-03,1979,Chuck Mangione,Feels So Good,ROTY,0,0,1,5,2,0,1,4,2,1,0
+44-RNB-02,2002,Aaliyah,Aaliyah,RNB,0,0,1,5,1,0,1,3,3,1,0
+39-RAP-02,1997,2Pac,All Eyez On Me,RAP,1,0,1,5,1,0,0,2,1,1,0
+38-ROTY-03,1996,Joan Osborne,One of Us,ROTY,0,0,4,5,2,0,1,1,3,2,0
+55-ROTY-01,2013,Gotye featuring Kimbra,Somebody That I Used to Know,ROTY,0,0,2,6,6,1,1,5,4,4,1
+05-AOTY-04,1963,Ray Charles,Modern Sounds in Country and Western Music,AOTY,2,0,2,5,1,0,0,2,1,1,0
+58-RNB-05,2016,Jazmine Sullivan,Reality Show,RNB,1,0,1,5,1,0,0,2,2,2,0
+64-POP-04,2022,Doja Cat,Planet Her (Deluxe),POP,2,0,4,5,1,0,0,2,4,3,0
+34-SOTY-03,1992,Bryan Adams,(Everything I Do) I Do It for You,SOTY,0,0,2,5,4,0,1,4,2,2,0
+68-AOTY-05,2026,Sabrina Carpenter,Man's Best Friend,AOTY,5,1,4,8,26,0,0,1,4,4,0
+64-DANCE-02,2022,Illenium,Fallen Embers,DANCE,0,0,1,6,1,0,1,1,2,1,0
+43-POP-02,2001,Don Henley,Inside Job,POP,5,0,1,5,1,0,0,4,1,2,0
+28-SOTY-01,1986,USA for Africa,We Are the World,SOTY,0,0,3,5,3,0,1,1,3,1,1
+59-RAP-01,2017,Chance the Rapper,Coloring Book,RAP,0,0,2,6,1,0,1,1,4,3,1
+57-AOTY-05,2015,Ed Sheeran,x,AOTY,2,0,2,5,18,0,0,2,3,3,0
+19-AOTY-04,1977,Peter Frampton,Frampton Comes Alive!,AOTY,0,0,1,5,2,0,1,3,3,2,0
+53-RAP-03,2011,B.o.B,B.o.B Presents: The Adventures of Bobby Ray,RAP,0,0,2,5,1,0,1,2,4,3,0
+63-AOTY-05,2021,Coldplay,Everyday Life,AOTY,11,5,1,8,10,0,0,5,2,1,0
+62-SOTY-04,2020,H.E.R.,Hard Place,SOTY,3,1,3,8,6,0,0,3,3,3,0
+66-ROTY-07,2024,Billie Eilish,What Was I Made For?,ROTY,11,6,2,8,7,0,0,8,2,1,0
+64-BNA-05,2022,Finneas,,BNA,0,0,1,10,1,0,1,4,1,1,0
+64-BNA-07,2022,Japanese Breakfast,,BNA,0,0,2,10,1,0,1,2,1,1,0
+10-POP-03,1968,Vikki Carr,It Must Be Him,POP,1,0,2,5,1,0,0,3,2,2,0
+59-ALT-05,2017,Iggy Pop,Post Pop Depression,ALT,0,0,1,5,1,0,1,1,5,3,0
+66-ROTY-04,2024,Boygenius,Not Strong Enough,ROTY,0,0,3,8,10,0,1,4,7,5,0
+29-BNA-02,1987,Glass Tiger,,BNA,0,0,1,5,1,0,1,1,1,1,0
+39-BNA-03,1997,Jewel,,BNA,0,0,1,5,1,0,1,4,1,1,0
+53-ROCK-01,2011,Muse,The Resistance,ROCK,0,0,1,5,1,0,1,1,4,1,1
+49-RAP-02,2007,The Roots,Game Theory,RAP,2,0,1,5,1,0,0,1,1,1,0
+40-RAP-05,1998,Wyclef Jean,Wyclef Jean Presents The Carnival,RAP,0,0,1,5,1,0,1,2,1,1,0
+36-ALT-05,1994,Belly,Star,ALT,0,0,2,5,1,0,1,1,4,3,0
+68-POP-04,2026,Miley Cyrus,Something Beautiful,POP,5,1,1,5,1,0,0,4,3,2,0
+52-SOTY-04,2010,Kings of Leon,Use Somebody,SOTY,1,0,2,5,5,0,0,4,3,1,0
+44-SOTY-05,2002,India.Arie,Video,SOTY,0,0,5,5,4,0,1,1,2,2,0
+65-POP-01,2023,Harry Styles,Harry's House,POP,1,0,4,5,1,0,0,1,4,3,1
+39-RNB-03,1997,Oleta Adams,Moving On,RNB,0,0,1,5,1,0,1,2,2,1,0
+66-RNB-02,2024,Summer Walker,Clear 2: Soft Life EP,RNB,0,0,1,5,1,0,1,3,2,1,0
+02-SOTY-03,1959,Perry Como,I Know,SOTY,2,0,1,5,3,0,0,3,2,1,0
+65-ROTY-10,2023,Brandi Carlile featuring Lucius,You and Me on the Rock,ROTY,5,0,2,10,8,1,0,8,6,5,0
+17-AOTY-01,1975,Stevie Wonder,Fulfillingness' First Finale,AOTY,3,1,1,5,2,0,0,3,1,1,1
+30-AOTY-03,1988,Michael Jackson,Bad,AOTY,4,2,1,5,3,0,0,3,1,1,0
+60-ALT-02,2018,LCD Soundsystem,American Dream,ALT,2,0,1,5,1,0,0,1,2,2,0
+24-ROTY-05,1982,John Lennon,(Just Like) Starting Over,ROTY,0,0,2,5,4,0,1,2,2,2,0
+52-POP-04,2010,The Fray,The Fray,POP,0,0,1,5,1,0,1,2,4,2,0
+65-RNB-04,2023,Mary J. Blige,Good Morning Gorgeous (Deluxe),RNB,7,1,3,5,1,0,0,1,1,1,0
+16-AOTY-04,1974,Roberta Flack,Killing Me Softly,AOTY,2,2,3,5,2,0,0,1,1,1,0
+42-POP-03,2000,Backstreet Boys,Millennium,POP,1,0,4,5,1,0,0,1,3,1,0
+08-AOTY-02,1966,The Beatles,Help!,AOTY,3,1,3,6,2,0,0,1,3,1,0
+38-RNB-01,1996,TLC,CrazySexyCool,RNB,0,0,2,5,1,0,1,1,3,1,1
+68-AOTY-06,2026,Lady Gaga,Mayhem,AOTY,14,2,4,8,14,0,0,1,2,2,0
+38-ALT-01,1996,Nirvana,MTV Unplugged in New York,ALT,2,0,1,5,1,0,0,1,1,1,1
+28-SOTY-05,1986,Dire Straits,Money for Nothing,SOTY,1,0,3,5,3,0,0,1,1,1,0
+67-ALT-04,2025,Brittany Howard,What Now,ALT,1,0,1,5,1,0,0,1,2,2,0
+61-AOTY-08,2019,Drake,Scorpion,AOTY,7,1,3,8,36,0,0,1,2,2,0
+64-RAP-04,2022,Nas,King's Disease II,RAP,5,1,1,4,1,0,0,2,2,2,0
+41-ROTY-02,1999,Brandy & Monica,The Boy Is Mine,ROTY,1,0,2,5,9,0,0,4,2,2,0
+04-SOTY-01,1962,Henry Mancini,Moon River,SOTY,2,1,3,5,3,0,0,1,1,1,1
+51-POP-05,2009,Leona Lewis,Spirit,POP,0,0,2,5,1,0,1,1,4,4,0
+63-ALT-03,2021,Brittany Howard,Jaime,ALT,0,0,1,5,1,0,1,2,4,2,0
+58-ROTY-03,2016,The Weeknd,Can't Feel My Face,ROTY,0,0,2,5,7,0,1,2,4,3,0
+49-ROTY-03,2007,Gnarls Barkley,Crazy,ROTY,0,0,3,5,5,0,1,2,3,1,0
+22-ROTY-02,1980,"Earth, Wind & Fire",After the Love Has Gone,ROTY,0,0,2,5,2,0,1,3,2,2,0
+68-SOTY-07,2026,Kendrick Lamar and SZA,Luther,SOTY,17,5,4,8,12,0,0,1,1,2,0
+62-ALT-02,2020,Thom Yorke,Anima,ALT,1,0,1,5,1,0,0,3,3,3,0
+53-BNA-04,2011,Florence and the Machine,,BNA,0,0,1,5,1,0,1,3,1,1,0
+14-ROTY-05,1972,James Taylor,You've Got a Friend,ROTY,3,0,2,5,2,0,0,1,1,1,0
+65-BNA-02,2023,Anitta,,BNA,0,0,1,10,1,0,1,2,1,1,0
+66-BNA-01,2024,Victoria Monét,,BNA,0,0,3,8,1,0,1,1,1,1,1
+10-POP-04,1968,Bobbie Gentry,Ode to Billie Joe,POP,0,0,5,5,1,0,1,1,3,2,0
+56-ROTY-02,2014,Robin Thicke featuring T.I. & Pharrell Williams,Blurred Lines,ROTY,0,0,2,5,7,1,1,4,3,2,0
+65-AOTY-07,2023,Beyoncé,Renaissance,AOTY,12,1,4,10,117,0,0,1,1,4,0
+33-SOTY-01,1991,Bette Midler,From a Distance,SOTY,6,3,2,5,2,0,0,5,1,1,1
+24-SOTY-04,1982,Grover Washington Jr. with Bill Withers,Just the Two of Us,SOTY,0,0,2,5,5,0,1,2,2,2,0
+34-AOTY-01,1992,Natalie Cole,Unforgettable... with Love,AOTY,1,1,3,5,4,0,0,2,2,2,1
+54-POP-01,2012,Adele,21,POP,3,1,4,5,1,0,0,1,2,2,1
+46-ROTY-03,2004,Outkast,Hey Ya!,ROTY,3,1,3,5,7,0,0,1,2,3,0
+51-SOTY-03,2009,Adele,Chasing Pavements,SOTY,0,0,3,5,3,0,1,2,2,2,0
+49-ROCK-02,2007,The Raconteurs,Broken Boy Soldiers,ROCK,0,0,1,5,1,0,1,2,4,1,0
+08-AOTY-01,1966,Frank Sinatra,September of My Years,AOTY,12,1,2,6,2,0,0,2,1,1,1
+60-RNB-01,2018,Bruno Mars,24K Magic,RNB,7,1,4,5,1,0,0,1,1,1,1
+20-SOTY-03,1978,Crystal Gayle,Don't It Make My Brown Eyes Blue,SOTY,0,0,2,6,2,0,1,3,5,4,0
+33-AOTY-05,1991,Wilson Phillips,Wilson Phillips,AOTY,0,0,3,5,2,0,1,2,3,2,0
+48-RNB-02,2006,Fantasia,Free Yourself,RNB,0,0,1,5,1,0,1,2,4,3,0
+66-AOTY-02,2024,Janelle Monáe,The Age of Pleasure,AOTY,1,0,1,8,14,0,0,8,5,4,0
+63-AOTY-03,2021,Jhené Aiko,Chilombo,AOTY,0,0,1,8,13,0,1,5,7,4,0
+33-ALT-05,1991,Laurie Anderson,Strange Angels,ALT,0,0,1,5,1,0,1,2,1,1,0
+66-AOTY-06,2024,Boygenius,The Record,AOTY,0,0,3,8,14,0,1,4,8,4,0
+54-ROCK-03,2012,Red Hot Chili Peppers,I'm with You,ROCK,3,1,1,5,1,0,0,2,2,2,0
+24-BNA-04,1982,James Ingram,,BNA,0,0,1,5,1,0,1,1,1,1,0
+61-AOTY-03,2019,Various Artists,"Black Panther: The Album, Music from and Inspired By",AOTY,12,2,1,8,8,0,0,6,1,1,0
+50-BNA-05,2008,Taylor Swift,,BNA,0,0,1,5,1,0,1,4,1,1,0
+60-BNA-02,2018,Khalid,,BNA,0,0,1,5,1,0,1,2,1,1,0
+63-ROCK-04,2021,Michael Kiwanuka,Kiwanuka,ROCK,0,0,1,5,1,0,1,1,2,1,0
+38-RNB-03,1996,Prince,The Gold Experience,RNB,2,0,1,5,1,0,0,2,1,1,0
+64-ROTY-08,2022,Lil Nas X,Montero (Call Me By Your Name),ROTY,3,0,3,10,8,0,0,5,4,3,0
+54-ROCK-04,2012,Jeff Beck,Rock 'n' Roll Party (Honoring Les Paul),ROCK,1,0,1,5,1,0,0,2,5,5,0
+28-AOTY-02,1986,Dire Straits,Brothers in Arms,AOTY,1,0,3,5,3,0,0,1,1,1,0
+57-ALT-01,2015,St. Vincent,St. Vincent,ALT,0,0,1,5,1,0,1,1,3,2,1
+54-BNA-05,2012,Skrillex,,BNA,0,0,2,5,1,0,1,2,1,1,0
+56-SOTY-03,2014,Bruno Mars,Locked Out of Heaven,SOTY,4,0,3,5,4,0,0,2,1,1,0
+51-ROTY-04,2009,M.I.A.,Paper Planes,ROTY,0,0,1,5,3,0,1,5,3,2,0
+55-POP-05,2013,Pink,The Truth About Love,POP,2,0,1,5,1,0,0,3,1,3,0
+52-POP-05,2010,Pink,Funhouse,POP,1,0,1,5,1,0,0,2,2,2,0
+03-SOTY-02,1961,Jim Reeves,He'll Have to Go,SOTY,0,0,1,5,4,0,1,3,2,2,0
+65-ROCK-02,2023,Elvis Costello and the Imposters,The Boy Named If,ROCK,6,0,1,6,1,0,0,1,1,2,0
+39-ALT-02,1997,Tori Amos,Boys for Pele,ALT,1,0,1,5,1,0,0,3,2,2,0
+30-SOTY-05,1988,Suzanne Vega,Luka,SOTY,0,0,2,5,2,0,1,2,3,1,0
+57-RAP-04,2015,Iggy Azalea,The New Classic,RAP,0,0,3,6,1,0,1,1,3,2,0
+01-AOTY-01,1959,Henry Mancini,The Music from Peter Gunn,AOTY,0,0,1,5,1,0,1,3,1,1,1
+59-RAP-02,2017,De La Soul,And the Anonymous Nobody...,RAP,0,0,1,6,1,0,1,3,4,3,0
+12-SOTY-02,1970,Dionne Warwick,I'll Never Fall in Love Again,SOTY,0,0,1,5,3,0,1,3,2,2,0
+64-AOTY-04,2022,Taylor Swift,Evermore,AOTY,18,4,1,10,44,0,0,10,1,2,0
+63-RAP-02,2021,Freddie Gibbs and The Alchemist,Alfredo,RAP,0,0,1,5,2,0,1,2,2,1,0
+54-POP-05,2012,Rihanna,Loud,POP,2,0,2,5,1,0,0,3,3,3,0
+13-ROTY-02,1971,The Carpenters,(They Long to Be) Close to You,ROTY,0,0,4,5,2,0,1,1,3,3,0
+06-AOTY-01,1964,Barbra Streisand,The Barbra Streisand Album,AOTY,0,0,2,5,1,0,1,1,2,1,1
+52-RAP-05,2010,Common,Universal Mind Control,RAP,2,0,1,5,1,0,0,1,2,2,0
+65-AOTY-08,2023,Lizzo,Special,AOTY,4,0,4,10,62,0,0,1,7,6,0
+44-AOTY-04,2002,Bob Dylan,Love and Theft,AOTY,1,1,1,5,3,0,0,4,3,2,0
+56-BNA-04,2014,Kacey Musgraves,,BNA,0,0,1,5,1,0,1,3,2,1,0
+38-BNA-04,1996,Joan Osborne,,BNA,0,0,4,5,1,0,1,1,1,1,0
+43-ROTY-04,2001,Madonna,Music,ROTY,4,1,2,5,3,0,0,1,2,2,0
+03-SOTY-05,1961,Percy Faith,Theme from A Summer Place,SOTY,0,0,2,5,2,0,1,2,2,2,0
+55-ALT-01,2013,Gotye,Making Mirrors,ALT,0,0,2,5,1,0,1,1,4,2,1
+43-ROCK-01,2001,Foo Fighters,There Is Nothing Left to Lose,ROCK,2,0,1,5,1,0,0,1,2,1,1
+66-ROCK-02,2024,Metallica,72 Seasons,ROCK,2,0,1,5,1,0,0,1,2,3,0
+18-AOTY-04,1976,Linda Ronstadt,Heart Like a Wheel,AOTY,0,0,1,5,2,0,1,3,4,1,0
+45-ROCK-01,2003,Bruce Springsteen,The Rising,ROCK,5,1,3,5,1,0,0,1,2,2,1
+65-BNA-08,2023,Tobe Nwigwe,,BNA,0,0,1,10,1,0,1,2,1,1,0
+47-POP-03,2005,Brian Wilson,Brian Wilson Presents Smile,POP,0,0,1,5,1,0,1,3,4,2,0
+48-RAP-03,2006,Missy Elliott,The Cookbook,RAP,4,0,1,5,1,0,0,2,2,3,0
+58-DANCE-05,2016,Caribou,Our Love,DANCE,0,0,1,5,1,0,1,1,3,2,0
+08-SOTY-03,1966,Roger Miller,King of the Road,SOTY,0,0,2,5,2,0,1,2,4,4,0
+49-DANCE-01,2007,Madonna,Confessions on a Dance Floor,DANCE,6,1,1,5,1,0,0,1,1,1,1
+59-ALT-02,2017,Bon Iver,"22, A Million",ALT,4,2,1,5,1,0,0,1,2,2,0
+55-SOTY-03,2013,Miguel,Adorn,SOTY,0,0,1,5,2,0,1,3,2,2,0
+41-ROCK-04,1999,John Fogerty,Premonition,ROCK,1,1,1,5,1,0,0,3,2,2,0
+37-RNB-04,1995,Me'Shell NdegéOcello,Plantation Lullabies,RNB,0,0,1,6,1,0,1,2,4,1,0
+49-RNB-05,2007,Jamie Foxx,Unpredictable,RNB,0,0,1,5,1,0,1,2,5,3,0
+53-ROTY-01,2011,Lady Antebellum,Need You Now,ROTY,1,0,3,5,4,0,0,2,3,3,1
+58-ALT-02,2016,Tame Impala,Currents,ALT,1,0,1,5,1,0,0,2,4,2,0
+10-AOTY-05,1968,Bobbie Gentry,Ode to Billie Joe,AOTY,0,0,5,5,3,0,1,1,4,3,0
+38-BNA-03,1996,Alanis Morissette,,BNA,0,0,4,5,1,0,1,1,1,1,0
+58-ALT-03,2016,Wilco,Star Wars,ALT,3,1,1,5,1,0,0,2,2,1,0
+02-SOTY-02,1959,Frank Sinatra,High Hopes,SOTY,4,0,3,5,3,0,0,1,1,1,0
+62-DANCE-01,2020,The Chemical Brothers,No Geography,DANCE,6,2,1,5,1,0,0,1,1,1,1
+44-ROCK-03,2002,Linkin Park,Hybrid Theory,ROCK,0,0,2,5,1,0,1,2,4,2,0
+62-AOTY-06,2020,Lana Del Rey,Norman Fucking Rockwell!,AOTY,2,0,2,8,8,0,0,7,4,5,0
+64-ALT-03,2022,Halsey,"If I Can't Have Love, I Want Power",ALT,0,0,1,5,1,0,1,3,2,2,0
+64-SOTY-04,2022,Olivia Rodrigo,Drivers License,SOTY,0,0,5,10,3,0,1,1,9,5,0
+61-DANCE-02,2019,Tokimonsta,Lune Rouge,DANCE,0,0,1,5,1,0,1,1,2,1,0
+12-ROTY-05,1970,"Blood, Sweat & Tears",Spinning Wheel,ROTY,0,0,3,5,2,0,1,1,4,3,0
+56-RNB-04,2014,Faith Evans,R&B Divas,RNB,0,0,1,5,1,0,1,1,3,3,0
+65-ROCK-03,2023,Idles,Crawler,ROCK,0,0,1,6,1,0,1,1,3,2,0
+45-ROCK-03,2003,Robert Plant,Dreamland,ROCK,0,0,1,5,1,0,1,3,4,3,0
+67-AOTY-04,2025,Billie Eilish,Hit Me Hard and Soft,AOTY,13,7,4,8,13,0,0,3,3,1,0
+52-ROCK-03,2010,AC/DC,Black Ice,ROCK,0,0,1,5,1,0,1,2,5,4,0
+24-AOTY-01,1982,John Lennon & Yoko Ono,Double Fantasy,AOTY,0,0,2,5,5,0,1,2,2,1,1
+49-ROTY-02,2007,Mary J. Blige,Be Without You,ROTY,4,0,3,5,7,0,0,2,1,1,0
+25-SOTY-04,1983,Donald Fagen,I.G.Y. (What a Beautiful World),SOTY,0,0,2,5,2,0,1,3,2,1,0
+63-SOTY-01,2021,H.E.R.,I Can't Breathe,SOTY,6,1,1,8,4,0,0,6,3,3,1
+44-ROCK-04,2002,Aerosmith,Just Push Play,ROCK,2,0,1,5,1,0,0,3,2,2,0
+65-DANCE-02,2023,Diplo,Diplo,DANCE,0,0,1,5,1,0,1,2,5,2,0
+51-DANCE-04,2009,Brazilian Girls,New York City,DANCE,0,0,1,6,1,0,1,1,4,2,0
+42-ROCK-03,2000,Red Hot Chili Peppers,Californication,ROCK,0,0,1,5,1,0,1,2,1,1,0
+54-ROCK-01,2012,Foo Fighters,Wasting Light,ROCK,8,3,2,5,1,0,0,1,1,1,1
+61-AOTY-07,2019,Cardi B,Invasion of Privacy,AOTY,0,0,3,8,22,0,1,1,4,3,0
+52-ALT-03,2010,Yeah Yeah Yeahs,It's Blitz!,ALT,2,0,1,5,1,0,0,1,1,1,0
+30-SOTY-01,1988,Linda Ronstadt and James Ingram,Somewhere Out There,SOTY,2,0,1,5,5,0,0,5,1,1,1
+51-SOTY-04,2009,Jason Mraz,I'm Yours,SOTY,0,0,1,5,2,0,1,3,2,2,0
+17-SOTY-03,1975,Olivia Newton-John,I Honestly Love You,SOTY,0,0,2,5,3,0,1,1,3,3,0
+03-SOTY-01,1961,Ernest Gold,Theme from Exodus,SOTY,0,0,1,5,2,0,1,3,2,2,1
+30-BNA-05,1988,Swing Out Sister,,BNA,0,0,1,5,1,0,1,1,1,1,0
+35-ROTY-02,1993,Billy Ray Cyrus,Achy Breaky Heart,ROTY,0,0,3,5,3,0,1,1,2,1,0
+19-AOTY-02,1977,George Benson,Breezin',AOTY,0,0,3,5,2,0,1,1,3,2,0
+68-BNA-03,2026,The Marías,,BNA,0,0,1,8,1,0,1,2,1,1,0
+63-DANCE-02,2021,Disclosure,Energy,DANCE,2,0,1,5,1,0,0,2,1,1,0
+65-ROTY-05,2023,ABBA,Don't Shut Me Down,ROTY,1,0,3,10,5,0,0,6,8,5,0
+67-BNA-02,2025,Benson Boone,,BNA,0,0,1,8,1,0,1,5,1,1,0
+64-AOTY-02,2022,H.E.R.,Back of My Mind,AOTY,7,2,3,10,113,0,0,5,4,5,0
+41-SOTY-02,1999,Aerosmith,I Don't Want to Miss a Thing,SOTY,1,0,1,5,2,0,0,4,2,2,0
+51-ALT-03,2009,Beck,Modern Guilt,ALT,7,2,1,5,1,0,0,2,1,1,0
+42-AOTY-02,2000,TLC,FanMail,AOTY,2,1,4,5,3,0,0,1,1,1,0
+65-ROTY-03,2023,Steve Lacy,Bad Habit,ROTY,0,0,2,10,5,0,1,8,10,5,0
+03-ROTY-03,1961,Ray Charles,Georgia on My Mind,ROTY,0,0,1,5,1,0,1,3,4,2,0
+38-ROTY-05,1996,TLC,Waterfalls,ROTY,0,0,2,5,4,0,1,3,3,2,0
+58-ALT-01,2016,Alabama Shakes,Sound & Color,ALT,1,0,2,5,1,0,0,1,4,2,1
+63-RNB-02,2021,Gregory Porter,All Rise,RNB,0,0,1,5,1,0,1,1,2,2,0
+13-SOTY-03,1971,James Taylor,Fire and Rain,SOTY,0,0,3,5,2,0,1,2,3,3,0
+08-SOTY-02,1966,Connie Francis,I Will Wait for You,SOTY,0,0,1,5,4,0,1,5,4,4,0
+63-SOTY-03,2021,Roddy Ricch,The Box,SOTY,0,0,1,8,7,0,1,6,7,6,0
+36-SOTY-05,1994,Billy Joel,The River of Dreams,SOTY,9,3,3,5,2,0,0,1,1,1,0
+48-DANCE-04,2006,Kraftwerk,Minimum-Maximum,DANCE,0,0,1,5,1,0,1,1,3,1,0
+60-SOTY-02,2018,Luis Fonsi and Daddy Yankee featuring Justin Bieber,Despacito,SOTY,0,0,2,5,9,1,1,3,3,3,0
+35-AOTY-04,1993,Annie Lennox,Diva,AOTY,0,0,1,5,2,0,1,3,3,3,0
+68-AOTY-07,2026,Leon Thomas,Mutt,AOTY,0,0,3,8,12,0,1,4,7,5,0
+34-BNA-05,1992,Seal,,BNA,0,0,1,5,1,0,1,2,1,1,0
+58-AOTY-05,2016,Chris Stapleton,Traveller,AOTY,0,0,1,5,5,0,1,5,4,2,0
+46-BNA-01,2004,Evanescence,,BNA,0,0,3,5,1,0,1,1,1,1,1
+59-BNA-03,2017,The Chainsmokers,,BNA,0,0,1,5,1,0,1,2,1,1,0
+39-RAP-03,1997,A Tribe Called Quest,"Beats, Rhymes and Life",RAP,0,0,1,5,1,0,1,2,3,1,0
+66-ROCK-03,2024,Foo Fighters,But Here We Are,ROCK,11,5,1,5,1,0,0,1,1,1,0
+60-POP-03,2018,Lady Gaga,Joanne,POP,8,2,1,6,1,0,0,1,2,2,0
+47-BNA-01,2005,Maroon 5,,BNA,0,0,1,5,1,0,1,4,1,1,1
+55-BNA-02,2013,Alabama Shakes,,BNA,0,0,1,5,1,0,1,3,1,1,0
+18-SOTY-05,1976,Glen Campbell,Rhinestone Cowboy,SOTY,5,1,2,5,2,0,0,2,1,1,0
+13-ROTY-04,1971,James Taylor,Fire and Rain,ROTY,0,0,3,5,2,0,1,2,3,3,0
+51-ALT-01,2009,Radiohead,In Rainbows,ALT,7,2,2,5,1,0,0,1,1,1,1
+61-RNB-03,2019,PJ Morton,Gumbo Unplugged (Live),RNB,1,0,1,5,1,0,0,2,2,3,0
+35-ALT-02,1993,The B-52s,Good Stuff,ALT,0,0,1,5,1,0,1,1,1,1,0
+58-POP-02,2016,James Taylor,Before This World,POP,8,2,1,5,1,0,0,3,1,1,0
+01-SOTY-02,1959,Perry Como,Catch a Falling Star,SOTY,0,0,2,5,3,0,1,2,1,1,0
+60-ALT-01,2018,The National,Sleep Well Beast,ALT,1,0,1,5,1,0,0,1,3,2,1
+27-SOTY-01,1985,Tina Turner,What's Love Got to Do with It,SOTY,0,0,3,5,3,0,1,2,3,2,1
+39-SOTY-05,1997,Tracy Chapman,Give Me One Reason,SOTY,4,1,3,5,2,0,0,2,2,3,0
+51-AOTY-04,2009,Coldplay,Viva la Vida or Death and All His Friends,AOTY,4,3,4,5,10,0,0,1,2,1,0
+08-BNA-07,1966,Glenn Yarbrough,,BNA,0,0,1,7,1,0,1,1,1,1,0
+52-AOTY-01,2010,Taylor Swift,Fearless,AOTY,1,0,3,5,8,0,0,2,4,1,1
+10-SOTY-03,1968,Glen Campbell,Gentle on My Mind,SOTY,0,0,3,5,2,0,1,3,1,1,0
+42-RAP-02,2000,Missy Elliott,Da Real World,RAP,1,0,1,5,1,0,0,1,1,1,0
+50-AOTY-04,2008,Kanye West,Graduation,AOTY,7,2,2,5,25,0,0,3,1,1,0
+46-ROTY-01,2004,Coldplay,Clocks,ROTY,2,2,1,5,6,0,0,3,3,2,1
+61-DANCE-04,2019,Jon Hopkins,Singularity,DANCE,0,0,1,5,1,0,1,1,2,1,0
+46-ALT-03,2004,Yeah Yeah Yeahs,Fever to Tell,ALT,0,0,1,5,1,0,1,2,2,2,0
+44-RNB-05,2002,Destiny's Child,Survivor,RNB,2,0,1,5,1,0,0,3,2,1,0
+58-BNA-01,2016,Meghan Trainor,,BNA,2,0,1,5,1,0,0,2,1,1,1
+62-SOTY-05,2020,Taylor Swift,Lover,SOTY,13,3,2,8,2,0,0,4,1,1,0
+67-ROTY-02,2025,Charli XCX,360,ROTY,0,0,3,8,6,0,1,5,6,6,0
+32-BNA-05,1990,Soul II Soul,,BNA,0,0,1,4,1,0,1,1,1,1,0
+31-BNA-03,1989,Toni Childs,,BNA,0,0,1,5,1,0,1,2,1,1,0
+46-RNB-04,2004,Aretha Franklin,So Damn Happy,RNB,1,0,1,5,1,0,0,2,3,2,0
+35-AOTY-05,1993,k.d. lang,Ingenue,AOTY,0,0,3,5,4,0,1,1,3,3,0
+16-SOTY-02,1974,Charlie Rich,Behind Closed Doors,SOTY,0,0,3,5,2,0,1,1,3,3,0
+57-ROTY-05,2015,Taylor Swift,Shake It Off,ROTY,6,1,2,5,8,0,0,3,1,1,0
+10-ROTY-05,1968,Frank Sinatra & Nancy Sinatra,Somethin' Stupid,ROTY,17,4,2,5,4,0,0,5,1,1,0
+56-DANCE-05,2014,Disclosure,Settle,DANCE,0,0,1,5,1,0,1,2,3,2,0
+62-ALT-01,2020,Vampire Weekend,Father of the Bride,ALT,2,1,2,5,1,0,0,2,2,2,1
+42-BNA-02,2000,Macy Gray,,BNA,0,0,1,5,1,0,1,1,1,1,0
+40-ROTY-01,1998,Shawn Colvin,Sunny Came Home,ROTY,1,0,2,5,2,0,0,2,2,2,1
+65-DANCE-03,2023,Bonobo,Fragments,DANCE,1,0,1,5,1,0,0,2,2,2,0
+57-RNB-04,2015,Bernhoft,Islander,RNB,0,0,1,5,1,0,1,1,3,3,0
+30-ROTY-01,1988,Paul Simon,Graceland,ROTY,5,2,1,5,2,0,0,4,1,1,1
+58-ROTY-05,2016,Ed Sheeran,Thinking Out Loud,ROTY,4,0,2,5,6,0,0,2,2,3,0
+57-SOTY-02,2015,Meghan Trainor,All About That Bass,SOTY,0,0,2,5,3,0,1,2,2,2,0
+43-RAP-02,2001,Dr. Dre,2001,RAP,0,0,1,5,1,0,1,2,3,3,0
+64-AOTY-09,2022,Doja Cat,Planet Her (Deluxe),AOTY,2,0,4,10,74,0,0,2,8,6,0
+43-ROCK-03,2001,Bon Jovi,Crush,ROCK,0,0,1,5,1,0,1,1,3,1,0
+40-AOTY-05,1998,Paula Cole,This Fire,AOTY,0,0,5,5,2,0,1,1,2,1,0
+59-ROTY-03,2017,Beyoncé,Formation,ROTY,6,1,3,5,7,0,0,2,2,2,0
+06-SOTY-05,1964,Jack Jones,Wives and Lovers,SOTY,1,0,2,5,3,0,0,3,5,5,0
+49-POP-02,2007,Christina Aguilera,Back to Basics,POP,3,1,1,5,1,0,0,4,2,1,0
+06-BNA-05,1964,Trini Lopez,,BNA,0,0,1,5,1,0,1,1,1,1,0
+40-POP-05,1998,Jamiroquai,Travelling Without Moving,POP,0,0,1,5,1,0,1,2,4,3,0
+11-AOTY-01,1969,Glen Campbell,By the Time I Get to Phoenix,AOTY,3,0,2,5,2,0,0,3,2,2,1
+60-BNA-03,2018,Lil Uzi Vert,,BNA,0,0,1,5,1,0,1,2,1,1,0
+66-DANCE-02,2024,The Chemical Brothers,For That Beautiful Feeling,DANCE,7,3,1,5,1,0,0,2,1,1,0
+24-SOTY-02,1982,Christopher Cross,Arthur's Theme (Best That You Can Do),SOTY,4,4,2,5,5,0,0,2,1,1,0
+38-SOTY-02,1996,Joan Osborne,One of Us,SOTY,0,0,4,5,2,0,1,1,4,2,0
+16-SOTY-03,1974,Dawn featuring Tony Orlando,Tie a Yellow Ribbon Round the Ole Oak Tree,SOTY,0,0,1,5,3,1,1,5,3,3,0
+36-ROTY-03,1994,Sting,If I Ever Lose My Faith in You,ROTY,3,0,3,5,3,0,0,1,3,2,0
+25-ROTY-05,1983,Joe Jackson,Steppin' Out,ROTY,0,0,1,5,3,0,1,4,2,1,0
+57-RNB-05,2015,Aloe Blacc,Lift Your Spirit,RNB,0,0,1,5,1,0,1,1,3,3,0
+49-SOTY-05,2007,James Blunt,You're Beautiful,SOTY,0,0,4,5,4,0,1,1,3,1,0
+49-RAP-01,2007,Ludacris,Release Therapy,RAP,2,0,1,5,1,0,0,1,1,1,1
+64-DANCE-05,2022,Major Lazer,Music Is the Weapon (Reloaded),DANCE,0,0,1,6,1,0,1,1,2,1,0
+57-ALT-04,2015,Arcade Fire,Reflektor,ALT,4,1,1,5,1,0,0,1,1,1,0
+45-AOTY-05,2003,Bruce Springsteen,The Rising,AOTY,5,1,3,5,5,0,0,2,1,2,0
+54-ROTY-05,2012,Bon Iver,Holocene,ROTY,0,0,4,5,4,0,1,1,4,2,0
+51-BNA-05,2009,Jazmine Sullivan,,BNA,0,0,1,5,1,0,1,3,1,1,0
+51-AOTY-05,2009,Ne-Yo,Year of the Gentleman,AOTY,0,0,1,5,20,0,1,5,4,3,0
+63-RNB-05,2021,Luke James,To Feel Love/d,RNB,0,0,1,5,1,0,1,1,2,2,0
+41-POP-02,1999,Brian Setzer Orchestra,The Dirty Boogie,POP,0,0,1,5,1,0,1,4,4,3,0
+47-BNA-05,2005,Gretchen Wilson,,BNA,0,0,1,5,1,0,1,4,1,1,0
+36-SOTY-01,1994,Peabo Bryson and Regina Belle,A Whole New World,SOTY,0,0,2,5,4,0,1,3,3,2,1
+67-RNB-01,2025,Chris Brown,11:11 (Deluxe),RNB,3,1,1,5,1,0,0,1,1,1,1
+21-BNA-01,1979,A Taste of Honey,,BNA,0,0,1,5,1,0,1,1,1,1,1
+55-DANCE-01,2013,Skrillex,Bangarang,DANCE,2,1,1,5,1,0,0,1,2,2,1
+38-ROCK-03,1996,Neil Young,Mirror Ball,ROCK,3,0,1,5,1,0,0,3,1,1,0
+39-RNB-02,1997,Maxwell,Maxwell's Urban Hang Suite,RNB,0,0,1,5,1,0,1,2,2,1,0
+24-AOTY-04,1982,Quincy Jones,The Dude,AOTY,0,0,1,5,2,0,1,3,2,1,0
+42-ROCK-04,2000,Tom Petty and the Heartbreakers,Echo,ROCK,0,0,1,5,1,0,1,2,1,1,0
+12-AOTY-01,1970,"Blood, Sweat & Tears","Blood, Sweat & Tears",AOTY,0,0,3,5,2,0,1,1,3,3,1
+60-AOTY-01,2018,Bruno Mars,24K Magic,AOTY,7,1,4,5,10,0,0,1,2,1,1
+62-ROTY-03,2020,H.E.R.,Hard Place,ROTY,3,1,3,8,7,0,0,3,2,2,0
+67-ROCK-07,2025,Idles,Tangk,ROCK,1,0,1,7,1,0,0,1,5,3,0
+09-AOTY-05,1967,Herb Alpert & the Tijuana Brass,What Now My Love,AOTY,2,1,2,5,4,0,0,2,4,2,0
+31-AOTY-01,1989,George Michael,Faith,AOTY,0,0,1,5,2,0,1,5,3,2,1
+67-RAP-05,2025,Future and Metro Boomin,We Don't Trust You,RAP,1,0,1,5,2,0,0,2,4,2,0
+13-SOTY-05,1971,The Carpenters,We've Only Just Begun,SOTY,0,0,4,5,3,0,1,1,3,3,0
+51-POP-01,2009,Duffy,Rockferry,POP,0,0,2,5,1,0,1,1,4,4,1
+22-AOTY-04,1980,Donna Summer,Bad Girls,AOTY,0,0,1,5,3,0,1,4,2,2,0
+11-AOTY-05,1969,Richard Harris,A Tramp Shining,AOTY,0,0,1,5,2,0,1,5,3,2,0
+51-RAP-02,2009,Jay-Z,American Gangster,RAP,6,1,1,5,1,0,0,2,1,1,0
+37-ALT-04,1995,Crash Test Dummies,God Shuffled His Feet,ALT,0,0,2,5,1,0,1,1,1,1,0
+63-RAP-04,2021,D Smoke,Black Habits,RAP,0,0,2,5,1,0,1,1,2,1,0
+51-ALT-02,2009,My Morning Jacket,Evil Urges,ALT,0,0,1,5,1,0,1,2,5,4,0
+28-BNA-04,1986,Katrina and the Waves,,BNA,0,0,1,5,1,0,1,1,1,1,0
+43-BNA-01,2001,Shelby Lynne,,BNA,0,0,1,5,1,0,1,3,1,1,1
+63-AOTY-02,2021,Black Pumas,Black Pumas (Deluxe Edition),AOTY,1,0,2,8,10,0,0,4,4,4,0
+58-DANCE-03,2016,Disclosure,Caracal,DANCE,1,0,1,5,1,0,0,1,2,2,0
+25-BNA-03,1983,Jennifer Holliday,,BNA,0,0,1,5,1,0,1,1,1,1,0
+25-BNA-01,1983,Men at Work,,BNA,0,0,1,5,1,0,1,1,1,1,1
+51-RNB-01,2009,Jennifer Hudson,Jennifer Hudson,RNB,0,0,1,5,1,0,1,1,4,2,1
+58-ROTY-02,2016,Taylor Swift,Blank Space,ROTY,8,1,4,5,8,0,0,1,1,1,0
+63-AOTY-07,2021,Post Malone,Hollywood's Bleeding,AOTY,3,0,3,8,10,0,0,2,3,4,0
+11-ROTY-01,1969,Simon & Garfunkel,Mrs. Robinson,ROTY,0,0,3,5,4,0,1,1,3,2,1
+47-BNA-02,2005,Los Lonely Boys,,BNA,0,0,2,5,1,0,1,2,1,1,0
+64-BNA-06,2022,Glass Animals,,BNA,0,0,1,10,1,0,1,4,1,1,0
+48-POP-03,2006,Fiona Apple,Extraordinary Machine,POP,2,0,1,5,1,0,0,3,3,2,0
+27-BNA-02,1985,Sheila E.,,BNA,0,0,1,5,1,0,1,2,1,1,0
+62-SOTY-02,2020,Lady Gaga,Always Remember Us This Way,SOTY,11,2,1,8,5,0,0,6,2,2,0
+65-RNB-03,2023,Lucky Daye,Candydrip,RNB,1,0,1,5,1,0,0,2,5,4,0
+60-ROCK-05,2018,Queens of the Stone Age,Villains,ROCK,1,0,1,5,1,0,0,1,1,1,0
+48-RAP-02,2006,Common,Be,RAP,0,0,1,5,1,0,1,2,5,3,0
+60-DANCE-05,2018,Sylvan Esso,What Now,DANCE,0,0,1,5,1,0,1,1,2,1,0
+53-ALT-01,2011,The Black Keys,Brothers,ALT,0,0,1,5,1,0,1,2,2,1,1
+51-ROCK-05,2009,Kid Rock,Rock n Roll Jesus,ROCK,1,0,1,5,1,0,0,2,2,2,0
+44-ROTY-02,2002,Train,Drops of Jupiter,ROTY,0,0,2,5,5,0,1,5,2,2,0
+21-BNA-02,1979,The Cars,,BNA,0,0,1,5,1,0,1,1,1,1,0
+15-AOTY-04,1973,Neil Diamond,Moods,AOTY,0,0,3,5,3,0,1,1,3,1,0
+06-ROTY-05,1964,Jack Jones,Wives and Lovers,ROTY,1,0,2,5,1,0,0,2,3,3,0
+60-BNA-01,2018,Alessia Cara,,BNA,0,0,1,5,1,0,1,2,1,1,1
+22-SOTY-01,1980,The Doobie Brothers,What a Fool Believes,SOTY,0,0,4,8,3,0,1,1,2,2,1
+20-BNA-01,1978,Debby Boone,,BNA,0,0,3,5,1,0,1,1,1,1,1
+64-ROTY-03,2022,Jon Batiste,Freedom,ROTY,0,0,3,10,8,0,1,5,7,3,0
+59-RNB-05,2017,Terrace Martin,Velvet Portraits,RNB,0,0,1,5,1,0,1,1,1,1,0
+38-ROTY-04,1996,Mariah Carey & Boyz II Men,One Sweet Day,ROTY,4,1,3,5,4,0,0,2,1,1,0
+05-SOTY-01,1963,Sammy Davis Jr.,What Kind of Fool Am I?,SOTY,0,0,2,5,3,0,1,2,2,1,1
+03-AOTY-01,1961,Bob Newhart,The Button-Down Mind of Bob Newhart,AOTY,0,0,2,6,1,0,1,2,3,2,1
+54-RAP-02,2012,Lupe Fiasco,Lasers,RAP,2,0,1,5,1,0,0,3,3,4,0
+46-ROTY-02,2004,Beyoncé featuring Jay-Z,Crazy in Love,ROTY,0,0,1,5,6,1,1,3,4,4,0
+45-SOTY-02,2003,Avril Lavigne,Complicated,SOTY,0,0,3,5,3,0,1,2,2,2,0
+61-SOTY-01,2019,Childish Gambino,This Is America,SOTY,3,0,2,8,4,0,0,3,4,4,1
+30-BNA-01,1988,Jody Watley,,BNA,0,0,1,5,1,0,1,1,1,1,1
+52-AOTY-03,2010,Black Eyed Peas,The E.N.D.,AOTY,2,0,3,5,16,0,0,2,1,1,0
+48-BNA-04,2006,Keane,,BNA,0,0,1,5,1,0,1,2,1,1,0
+37-ROTY-05,1995,Bruce Springsteen,Streets of Philadelphia,ROTY,3,0,2,5,3,0,0,3,1,2,0
+64-AOTY-01,2022,Jon Batiste,We Are,AOTY,0,0,3,10,49,0,1,5,9,6,1
+07-AOTY-04,1965,Barbra Streisand,People,AOTY,2,1,4,5,1,0,0,1,2,2,0
+20-ROTY-04,1978,Barbra Streisand,Evergreen (Love Theme from A Star Is Born),ROTY,9,2,2,5,3,0,0,3,1,1,0
+64-RNB-05,2022,Jon Batiste,We Are,RNB,0,0,3,5,1,0,1,1,4,2,0
+32-ROTY-03,1990,Mike + The Mechanics,The Living Years,ROTY,0,0,2,5,3,0,1,2,4,3,0
+17-AOTY-04,1975,Elton John,Caribou,AOTY,2,0,2,5,2,0,0,1,2,2,0
+66-RAP-04,2024,Nas,King's Disease III,RAP,6,1,1,5,1,0,0,1,2,1,0
+64-POP-03,2022,Justin Bieber,Justice (Triple Chucks Deluxe),POP,6,0,4,5,1,0,0,2,2,3,0
+40-ALT-05,1998,Björk,Homogenic,ALT,1,0,1,5,1,0,0,2,1,1,0
+46-ROCK-05,2004,Matchbox Twenty,More Than You Think You Are,ROCK,1,0,1,5,1,0,0,2,2,2,0
+41-ALT-03,1999,Radiohead,Airbag/How Am I Driving?,ALT,2,1,1,5,1,0,0,1,2,1,0
+48-RAP-01,2006,Kanye West,Late Registration,RAP,4,1,3,5,1,0,0,1,2,2,1
+43-AOTY-02,2001,Radiohead,Kid A,AOTY,3,1,2,5,3,0,0,1,2,3,0
+50-ROCK-02,2008,Daughtry,Daughtry,ROCK,0,0,1,5,1,0,1,2,5,5,0

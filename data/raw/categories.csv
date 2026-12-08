@@ -1,0 +1,11 @@
+category_id,category,field_group,wikipedia_article,wikipedia_revid,first_ceremony,first_year,last_ceremony,last_year,ceremonies_listed,nominations,winning_nominations,credit_roles,history_note
+AOTY,Album of the Year,General Field,Grammy Award for Album of the Year,1379160923,1,1959,68,2026,68,372,68,producer (1320) | engineer/mixer (1115) | songwriter (740) | artist (396) | featured artist (275) | mastering engineer (176) | composer (2),
+ROTY,Record of the Year,General Field,Grammy Award for Record of the Year,1379855564,1,1959,68,2026,68,370,68,producer (578) | engineer/mixer (485) | artist (401) | mastering engineer (101) | featured artist (29),
+SOTY,Song of the Year,General Field,Grammy Award for Song of the Year,1384600067,1,1959,68,2026,68,373,69,songwriter (883) | artist (401) | featured artist (24),Only tie in the category: 1978 (per the Wikipedia article).
+BNA,Best New Artist,General Field,Grammy Award for Best New Artist,1384341896,2,1959,68,2026,67,362,66,artist (363),Presented since the 2nd ceremony except at the 9th (1967); the 1990 award to Milli Vanilli was revoked (per the Wikipedia article).
+RAP,Best Rap Album,Genre album,Grammy Award for Best Rap Album,1378272275,38,1996,68,2026,31,158,31,artist (164),
+POP,Best Pop Vocal Album,Genre album,Grammy Award for Best Pop Vocal Album,1373169683,10,1968,68,2026,33,168,33,artist (173),"First presented as Best Contemporary Album in 1968, discontinued, revived as Best Pop Album in 1995 and renamed Best Pop Vocal Album in 2001 (per the Wikipedia article)."
+ROCK,Best Rock Album,Genre album,Grammy Award for Best Rock Album,1381470850,37,1995,68,2026,32,164,32,artist (168),First presented in 1995; name unchanged since (per the Wikipedia article).
+RNB,Best R&B Album,Genre album,Grammy Award for Best R&B Album,1353993381,37,1995,68,2026,32,163,32,artist (165),
+ALT,Best Alternative Music Album,Genre album,Grammy Award for Best Alternative Music Album,1383041368,33,1991,68,2026,36,180,36,artist (181),Known as Best Alternative Music Performance in 1991 and from 1994 to 1999 (per the Wikipedia article).
+DANCE,Best Dance/Electronic Album,Genre album,Grammy Award for Best Dance/Electronic Album,1380561385,47,2005,68,2026,22,112,22,artist (114),First presented at the 47th ceremony in 2005 (per the Wikipedia article).
