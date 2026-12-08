@@ -12,7 +12,6 @@ PASTA_DADOS_PROCESSADOS = RAIZ / "data" / "processed"
 # Pastas de saída
 PASTA_MODELOS = RAIZ / "models"
 PASTA_RELATORIOS = RAIZ / "reports"
-PASTA_FIGURAS = PASTA_RELATORIOS / "figuras"
 
 # Semente aleatória: garante que os resultados se repetem toda vez que rodar
 SEMENTE = 42

@@ -7,25 +7,21 @@ O que este script faz:
     1. Carrega a base do Grammy (indicações e créditos).
     2. Limpa os dados: duplicados, casos especiais e nulos.
     3. Cria as variáveis (features) a partir do histórico de cada artista.
-    4. Faz a análise exploratória e salva gráficos em reports/figuras/.
+    4. Faz a análise exploratória e mostra os números no terminal.
     5. Divide em treino (80%) e teste (20%) e salva em data/processed/.
     6. Mostra como ficam os dados depois do One-Hot e da padronização.
 """
 
-import matplotlib
-matplotlib.use("Agg")  # gera os gráficos direto em arquivo, sem abrir janela
-import matplotlib.pyplot as plt
-import seaborn as sns
 from sklearn.model_selection import train_test_split
 
 from src.config import (ALVO, COLUNAS_ENTRADA, COLUNAS_NUMERICAS, NOMES_CATEGORIAS,
-                        PASTA_DADOS_PROCESSADOS, PASTA_FIGURAS, SEMENTE, TAMANHO_TESTE)
+                        PASTA_DADOS_PROCESSADOS, SEMENTE, TAMANHO_TESTE)
 from src.dados import carregar_bases, criar_features, limpar_indicacoes
 from src.preprocessamento import criar_preprocessador
 
 
 def analise_exploratoria(base):
-    """Imprime estatísticas e salva os gráficos da análise exploratória."""
+    """Imprime as estatísticas da análise exploratória."""
     print("\n=== ANÁLISE EXPLORATÓRIA ===")
     print(f"Total de indicações: {len(base)}  |  Cerimônias: {base['ano'].min()} a {base['ano'].max()}")
 
@@ -37,52 +33,20 @@ def analise_exploratoria(base):
     print("\nMédia de cada variável para quem venceu (1) e quem não venceu (0):")
     print(base.groupby(ALVO)[COLUNAS_NUMERICAS].mean().round(2).T)
 
-    sns.set_theme(style="whitegrid")
-
-    # Gráfico 1: quantos vencem x quantos não vencem
-    fig, ax = plt.subplots(figsize=(5, 4))
-    sns.countplot(x=base[ALVO].map({0: "Não venceu", 1: "Venceu"}), ax=ax, color="#4C72B0")
-    ax.set(title="Distribuição do alvo", xlabel="", ylabel="Indicações")
-    fig.tight_layout()
-    fig.savefig(PASTA_FIGURAS / "fase1_distribuicao_alvo.png", dpi=120)
-    plt.close(fig)
-
-    # Gráfico 2: taxa de vitória por número de indicações na mesma noite
-    fig, ax = plt.subplots(figsize=(6, 4))
+    # Quanto mais indicações na mesma noite, maior a chance de vencer
     taxa = base.groupby(base["indicacoes_na_noite"].clip(upper=5))[ALVO].mean()
-    taxa.index = [str(i) if i < 5 else "5+" for i in taxa.index]
-    taxa.plot(kind="bar", ax=ax, color="#55A868")
-    ax.set(title="Chance de vencer x indicações na mesma noite",
-           xlabel="Indicações do artista na cerimônia", ylabel="Taxa de vitória")
-    ax.tick_params(axis="x", rotation=0)
-    fig.tight_layout()
-    fig.savefig(PASTA_FIGURAS / "fase1_vitoria_por_indicacoes_na_noite.png", dpi=120)
-    plt.close(fig)
+    print("\nTaxa de vitória por indicações do artista na mesma cerimônia (5 = 5 ou mais):")
+    for indicacoes, valor in taxa.items():
+        print(f"  {indicacoes}: {valor:.0%}")
 
-    # Gráfico 3: taxa de vitória por categoria
-    fig, ax = plt.subplots(figsize=(7, 4))
-    por_categoria = base.groupby("categoria")[ALVO].mean().sort_values()
-    por_categoria.index = por_categoria.index.map(NOMES_CATEGORIAS)
-    por_categoria.plot(kind="barh", ax=ax, color="#C44E52")
-    ax.set(title="Taxa de vitória por categoria", xlabel="Taxa de vitória", ylabel="")
-    fig.tight_layout()
-    fig.savefig(PASTA_FIGURAS / "fase1_vitoria_por_categoria.png", dpi=120)
-    plt.close(fig)
-
-    # Gráfico 4: correlação entre as variáveis numéricas e o alvo
-    fig, ax = plt.subplots(figsize=(7, 6))
-    sns.heatmap(base[COLUNAS_NUMERICAS + [ALVO]].corr(), annot=True, fmt=".2f",
-                cmap="coolwarm", center=0, ax=ax)
-    ax.set_title("Correlação entre as variáveis")
-    fig.tight_layout()
-    fig.savefig(PASTA_FIGURAS / "fase1_correlacao.png", dpi=120)
-    plt.close(fig)
-
-    print(f"\nGráficos salvos em {PASTA_FIGURAS}")
+    # Chance de vencer em cada categoria (depende de quantos concorrem)
+    por_categoria = base.groupby("categoria")[ALVO].mean().sort_values(ascending=False)
+    print("\nTaxa de vitória por categoria:")
+    for codigo, valor in por_categoria.items():
+        print(f"  {NOMES_CATEGORIAS[codigo]}: {valor:.0%}")
 
 
 def main():
-    PASTA_FIGURAS.mkdir(parents=True, exist_ok=True)
     PASTA_DADOS_PROCESSADOS.mkdir(parents=True, exist_ok=True)
 
     # 1. Carregar

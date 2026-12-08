@@ -60,7 +60,7 @@ app/                       Fase 4: página web (Flask)
 
 models/                    modelos treinados (.joblib), gerados na Fase 2
 reports/                   tabelas de resultados (.csv) e regras da árvore
-reports/figuras/           gráficos das Fases 1, 2 e 3
+reports/arvore_decisao.png desenho da árvore de decisão escolhida
 docs/analise_resultados.md interpretação dos resultados (Fase 3)
 ```
 
@@ -72,10 +72,10 @@ docs/analise_resultados.md interpretação dos resultados (Fase 3)
 | Conversão de categóricas (One-Hot) | `src/preprocessamento.py` |
 | Normalização/padronização | `src/preprocessamento.py` (`StandardScaler`) |
 | Divisão treino/teste 80/20 | `src/fase1_preprocessamento.py` |
-| KNN com K = 3, 5, 7 e distâncias Euclidiana e Manhattan | `src/modelos.py`, gráfico `fase2_knn_k_distancia.png` |
-| Árvore de Decisão variando `max_depth` (overfitting) | `src/modelos.py`, gráfico `fase2_arvore_max_depth.png` |
+| KNN com K = 3, 5, 7 e distâncias Euclidiana e Manhattan | `src/modelos.py` e saída de `src/fase2_treino.py` |
+| Árvore de Decisão variando `max_depth` (overfitting) | `src/modelos.py` e saída de `src/fase2_treino.py` (F1 treino x validação) |
 | Naive Bayes na variante correta (GaussianNB) | `src/modelos.py` |
-| Matriz de confusão de cada modelo | `fase3_matrizes_confusao.png` |
+| Matriz de confusão de cada modelo | `src/fase3_avaliacao.py`, função `mostrar_matriz_confusao` |
 | Acurácia, Precisão, Recall, F1 e AUC | `src/fase3_avaliacao.py`, `reports/fase3_metricas_teste.csv` |
 | Interpretação dos resultados | `docs/analise_resultados.md` |
 | Página web com predição em tempo real | `app/` |

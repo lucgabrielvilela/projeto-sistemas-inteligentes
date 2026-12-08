@@ -18,14 +18,14 @@ prevê vencedor.
 
 import joblib
 import matplotlib
-matplotlib.use("Agg")
+matplotlib.use("Agg")  # salva o desenho da árvore em arquivo, sem abrir janela
 import matplotlib.pyplot as plt
 import pandas as pd
 from sklearn.model_selection import GridSearchCV, StratifiedKFold
 from sklearn.tree import export_text, plot_tree
 
-from src.config import (ALVO, COLUNAS_ENTRADA, PASTA_DADOS_PROCESSADOS, PASTA_FIGURAS,
-                        PASTA_MODELOS, PASTA_RELATORIOS, SEMENTE)
+from src.config import (ALVO, COLUNAS_ENTRADA, PASTA_DADOS_PROCESSADOS, PASTA_MODELOS,
+                        PASTA_RELATORIOS, SEMENTE)
 from src.modelos import ARQUIVOS_MODELOS, GRADES, montar_pipeline
 
 
@@ -57,22 +57,6 @@ def tabela_resultados(nome, busca):
     return tabela.round(3)
 
 
-def grafico_profundidade_arvore(busca):
-    """Mostra o overfitting: nota no treino x nota na validação por profundidade."""
-    r = pd.DataFrame(busca.cv_results_)
-    profundidades = r["param_modelo__max_depth"].astype(object).fillna("sem limite").astype(str)
-    fig, ax = plt.subplots(figsize=(7, 4))
-    ax.plot(profundidades, r["mean_train_f1"], marker="o", label="Treino")
-    ax.plot(profundidades, r["mean_test_f1"], marker="o", label="Validação")
-    ax.set(title="Árvore de Decisão: impacto do max_depth",
-           xlabel="Profundidade máxima (max_depth)", ylabel="F1-Score")
-    ax.legend()
-    ax.grid(alpha=0.3)
-    fig.tight_layout()
-    fig.savefig(PASTA_FIGURAS / "fase2_arvore_max_depth.png", dpi=120)
-    plt.close(fig)
-
-
 def salvar_regras_arvore(modelo):
     """Desenha a árvore escolhida e salva as regras em texto, nos números originais."""
     nomes = [n.split("__", 1)[1] for n in modelo.named_steps["preprocessamento"].get_feature_names_out()]
@@ -86,30 +70,14 @@ def salvar_regras_arvore(modelo):
               filled=True, rounded=True, impurity=False, proportion=True, precision=2, fontsize=9, ax=ax)
     ax.set_title("Árvore de Decisão escolhida (max_depth = 3)")
     fig.tight_layout()
-    fig.savefig(PASTA_FIGURAS / "fase2_arvore_desenho.png", dpi=110)
+    fig.savefig(PASTA_RELATORIOS / "arvore_decisao.png", dpi=110)
     plt.close(fig)
     return regras
 
 
-def grafico_knn(busca):
-    """Compara K e métrica de distância do KNN."""
-    r = pd.DataFrame(busca.cv_results_)
-    fig, ax = plt.subplots(figsize=(6, 4))
-    for metrica, grupo in r.groupby("param_modelo__metric"):
-        ax.plot(grupo["param_modelo__n_neighbors"].astype(int), grupo["mean_test_f1"],
-                marker="o", label=metrica.capitalize())
-    ax.set(title="KNN: valor de K e métrica de distância",
-           xlabel="K (número de vizinhos)", ylabel="F1-Score (validação)", xticks=[3, 5, 7])
-    ax.legend()
-    ax.grid(alpha=0.3)
-    fig.tight_layout()
-    fig.savefig(PASTA_FIGURAS / "fase2_knn_k_distancia.png", dpi=120)
-    plt.close(fig)
-
-
 def main():
     PASTA_MODELOS.mkdir(parents=True, exist_ok=True)
-    PASTA_FIGURAS.mkdir(parents=True, exist_ok=True)
+    PASTA_RELATORIOS.mkdir(parents=True, exist_ok=True)
 
     treino = pd.read_csv(PASTA_DADOS_PROCESSADOS / "treino.csv")
     x_treino, y_treino = treino[COLUNAS_ENTRADA], treino[ALVO]
@@ -133,11 +101,8 @@ def main():
         # O GridSearchCV já retreina o melhor modelo com TODO o treino (refit)
         joblib.dump(busca.best_estimator_, PASTA_MODELOS / ARQUIVOS_MODELOS[nome])
 
-        if nome == "KNN":
-            grafico_knn(busca)
-        elif nome == "Árvore de Decisão":
-            grafico_profundidade_arvore(busca)
-            print("\nRegras da árvore escolhida:")
+        if nome == "Árvore de Decisão":
+            print("\nRegras da árvore escolhida (desenho salvo em reports/arvore_decisao.png):")
             print(salvar_regras_arvore(busca.best_estimator_))
 
     pd.concat(todas_tabelas).to_csv(PASTA_RELATORIOS / "fase2_todas_variacoes.csv", index=False)

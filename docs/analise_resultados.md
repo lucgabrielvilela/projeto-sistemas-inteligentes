@@ -29,8 +29,6 @@ as da classe "venceu": precisão, recall, F1 e AUC.
 
 ### Matrizes de confusão
 
-![Matrizes de confusão](../reports/figuras/fase3_matrizes_confusao.png)
-
 | Modelo | Acertou "não venceu" (VN) | Alarme falso (FP) | Vencedor perdido (FN) | Acertou vencedor (VP) |
 |---|---|---|---|---|
 | KNN | 368 | 25 | 75 | 16 |
@@ -56,11 +54,7 @@ as da classe "venceu": precisão, recall, F1 e AUC.
 - A padronização foi essencial: sem ela, `num_creditos` (que chega a dezenas)
   dominaria colunas 0/1 como `primeira_indicacao`.
 
-![KNN](../reports/figuras/fase2_knn_k_distancia.png)
-
 ### Árvore de Decisão: o efeito da profundidade (overfitting)
-
-![Árvore max_depth](../reports/figuras/fase2_arvore_max_depth.png)
 
 - Com **profundidade sem limite**, a árvore tem F1 de **0,83 no treino** e só
   **0,32 na validação**. Ela decorou o treino e não generaliza: isso é
@@ -74,7 +68,7 @@ as da classe "venceu": precisão, recall, F1 e AUC.
 
 **Como a árvore escolhida decide** (`reports/fase2_regras_arvore.txt`):
 
-![Desenho da árvore](../reports/figuras/fase2_arvore_desenho.png)
+![Desenho da árvore](../reports/arvore_decisao.png)
 
 1. A primeira pergunta é: **o artista é o que tem mais indicações na noite
    entre os rivais da categoria** (`posicao_indicacoes_noite <= 1.5`, ou seja,
@@ -114,19 +108,13 @@ ficam legíveis.
 
 ### O que mais pesa para vencer um Grammy
 
-![Importância das variáveis](../reports/figuras/fase3_importancia_variaveis.png)
-
 As duas variáveis mais importantes para a Random Forest são
 `posicao_indicacoes_noite` e `indicacoes_na_noite`: **o artista que tem mais
 indicações na mesma noite, comparado aos rivais, tende a ganhar**. Os dados da
 Fase 1 confirmam isso: quem tem 1 indicação na noite vence 11% das vezes, e
 quem tem 5 ou mais vence 47%.
 
-![Vitória x indicações na noite](../reports/figuras/fase1_vitoria_por_indicacoes_na_noite.png)
-
 ### Curva ROC
-
-![Curvas ROC](../reports/figuras/fase3_curvas_roc.png)
 
 Todos os modelos ficam acima da linha do chute (AUC de 0,5). Random Forest e
 Árvore são os mais afastados dela. Uma AUC em torno de 0,69 indica um poder de
