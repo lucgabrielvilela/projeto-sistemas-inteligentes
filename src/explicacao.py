@@ -6,7 +6,7 @@ explicando a decisão, de acordo com o jeito que ele funciona:
 - KNN: quem são os K indicados mais parecidos no treino e se eles venceram.
 - Árvore de Decisão: o caminho de perguntas que a árvore fez até a resposta.
 - Naive Bayes: quais informações mais aumentaram ou diminuíram a chance.
-- Random Forest: quantas das árvores votaram "vence".
+- Regressão Logística: quais pesos mais aumentaram ou diminuíram a chance.
 """
 
 import math
@@ -123,19 +123,26 @@ def _valores_originais(entrada, colunas):
     return valores
 
 
-def explicar_random_forest(modelo, entrada):
-    """Conta quantas árvores da floresta votaram em "vence"."""
-    x = modelo.named_steps["preprocessamento"].transform(entrada)
-    floresta = modelo.named_steps["modelo"]
-    votos = sum(int(arvore.predict(x)[0] == 1) for arvore in floresta.estimators_)
-    total = len(floresta.estimators_)
-    return (f"{votos} das {total} árvores votaram \"vence\" ({votos / total:.0%}). "
-            f"A floresta junta as respostas de todas as árvores; diz \"vence\" quando a média passa de 50%.")
+def explicar_regressao_logistica(modelo, entrada):
+    """Mostra quais variáveis mais puxaram a soma (peso x valor) para cima e para baixo."""
+    x = modelo.named_steps["preprocessamento"].transform(entrada)[0]
+    regressao = modelo.named_steps["modelo"]
+    colunas = _nomes_colunas(modelo)
+    valores_originais = dict(zip(colunas, _valores_originais(entrada, colunas)))
+
+    # Cada variável contribui com peso x valor (valor já padronizado)
+    contribuicao = regressao.coef_[0] * x
+    ordem = np.argsort(contribuicao)
+    a_favor = colunas[ordem[-1]]
+    contra = colunas[ordem[0]]
+    return (f"Ela soma peso × valor de cada informação e transforma a soma em probabilidade. "
+            f"O que mais aumentou a chance: {_descrever(a_favor, valores_originais[a_favor])}. "
+            f"O que mais diminuiu: {_descrever(contra, valores_originais[contra])}.")
 
 
 EXPLICADORES = {
     "KNN": explicar_knn,
     "Árvore de Decisão": explicar_arvore,
     "Naive Bayes": explicar_naive_bayes,
-    "Random Forest": explicar_random_forest,
+    "Regressão Logística": explicar_regressao_logistica,
 }

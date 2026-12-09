@@ -79,7 +79,7 @@ docs/analise_resultados.md interpretação dos resultados (Fase 3)
 | Acurácia, Precisão, Recall, F1 e AUC | `src/fase3_avaliacao.py`, `reports/fase3_metricas_teste.csv` |
 | Interpretação dos resultados | `docs/analise_resultados.md` |
 | Página web com predição em tempo real | `app/` |
-| Extra: algoritmo não visto em sala (Random Forest) | `src/modelos.py` e `docs/analise_resultados.md` |
+| Extra: algoritmo não visto em sala (Regressão Logística) | `src/modelos.py` e `docs/analise_resultados.md` |
 
 ## Como rodar
 
@@ -99,9 +99,9 @@ python -m app.app      # página web em http://127.0.0.1:5000
 |---|---|---|---|---|---|
 | Baseline (sempre "não") | 0,812 | 0,000 | 0,000 | 0,000 | 0,500 |
 | KNN (K=3, Euclidiana) | 0,793 | 0,390 | 0,176 | 0,242 | 0,596 |
-| Árvore de Decisão (max_depth=3) | 0,653 | 0,290 | 0,582 | 0,387 | 0,685 |
+| Árvore de Decisão (max_depth=3) | 0,653 | 0,290 | **0,582** | 0,387 | **0,685** |
 | Naive Bayes (Gaussiano) | 0,707 | 0,274 | 0,341 | 0,304 | 0,618 |
-| **Random Forest (extra)** | 0,698 | 0,323 | 0,549 | **0,407** | **0,688** |
+| **Regressão Logística (extra, C=0,01)** | 0,686 | 0,308 | 0,538 | **0,392** | 0,656 |
 
 ## Página web (Fase 4)
 

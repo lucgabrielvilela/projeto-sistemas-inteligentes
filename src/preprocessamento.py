@@ -17,7 +17,7 @@ def criar_preprocessador(padronizar=True):
       sem padronizar, uma coluna com valores grandes (ex.: indicações anteriores,
       que chega a dezenas) dominaria uma coluna 0/1.
 
-    padronizar=False é usado na Árvore de Decisão e na Random Forest: árvores
+    padronizar=False é usado na Árvore de Decisão: árvores
     só comparam valores ("posição <= 1,5?"), então a escala não muda nada no
     resultado. Sem padronizar, as regras da árvore ficam nos números
     originais e dá para ler e explicar cada decisão.

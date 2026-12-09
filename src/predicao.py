@@ -16,11 +16,6 @@ from src.modelos import ARQUIVOS_MODELOS
 def carregar_modelos():
     """Carrega os 4 modelos treinados, na ordem em que aparecem na página."""
     modelos = {nome: joblib.load(PASTA_MODELOS / arquivo) for nome, arquivo in ARQUIVOS_MODELOS.items()}
-    # Na página a previsão é de uma linha só: rodar em paralelo (n_jobs=-1,
-    # usado no treino da Random Forest) só deixaria mais lento.
-    for modelo in modelos.values():
-        if "n_jobs" in modelo.named_steps["modelo"].get_params():
-            modelo.named_steps["modelo"].set_params(n_jobs=1)
     return modelos
 
 

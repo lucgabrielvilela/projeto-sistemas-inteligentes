@@ -23,9 +23,9 @@ as da classe "venceu": precisão, recall, F1 e AUC.
 | Modelo | Melhor configuração (validação cruzada) | Acurácia | Precisão | Recall | F1 | AUC |
 |---|---|---|---|---|---|---|
 | KNN | K = 3, distância Euclidiana | **0,793** | **0,390** | 0,176 | 0,242 | 0,596 |
-| Árvore de Decisão | max_depth = 3 | 0,653 | 0,290 | **0,582** | 0,387 | 0,685 |
+| Árvore de Decisão | max_depth = 3 | 0,653 | 0,290 | **0,582** | 0,387 | **0,685** |
 | Naive Bayes | GaussianNB | 0,707 | 0,274 | 0,341 | 0,304 | 0,618 |
-| **Random Forest (extra)** | max_depth = 5, min_samples_leaf = 5 | 0,698 | 0,323 | 0,549 | **0,407** | **0,688** |
+| **Regressão Logística (extra)** | C = 0,01 | 0,686 | 0,308 | 0,538 | **0,392** | 0,656 |
 
 ### Matrizes de confusão
 
@@ -34,7 +34,7 @@ as da classe "venceu": precisão, recall, F1 e AUC.
 | KNN | 368 | 25 | 75 | 16 |
 | Árvore de Decisão | 263 | 130 | 38 | 53 |
 | Naive Bayes | 311 | 82 | 60 | 31 |
-| Random Forest | 288 | 105 | 41 | 50 |
+| Regressão Logística | 283 | 110 | 42 | 49 |
 
 ## 3. Interpretação
 
@@ -81,9 +81,8 @@ as da classe "venceu": precisão, recall, F1 e AUC.
 
 As proporções no desenho (`value`) já consideram o `class_weight="balanced"`:
 por isso a raiz aparece com 50% de cada classe, mesmo a base tendo 19% de
-vencedores. A Árvore e a Random Forest usam os números sem padronizar, porque
-árvores só comparam valores e a escala não muda as decisões. Assim as regras
-ficam legíveis.
+vencedores. A Árvore usa os números sem padronizar, porque árvores só comparam valores
+e a escala não muda as decisões. Assim as regras ficam legíveis.
 
 ### Naive Bayes: a suposição de independência não vale aqui
 - Ficou no meio do caminho (F1 de 0,304, AUC de 0,618).
@@ -95,36 +94,46 @@ ficam legíveis.
   da padronização. A MultinomialNB é feita para contagem de palavras em texto e
   não aceita valores negativos.
 
-### Random Forest (algoritmo extra): o melhor resultado
-- **O que é:** um conjunto de muitas árvores de decisão (300 aqui). Cada uma é
-  treinada com uma amostra diferente das linhas e um subconjunto das colunas, e
-  a resposta final é a **votação** entre elas. Como os erros de uma árvore são
-  compensados pelas outras, ela sofre menos overfitting que uma árvore sozinha.
-- Teve o **melhor F1 (0,407)** e a **melhor AUC (0,688)**. Encontrou 50 dos 91
-  vencedores com menos alarmes falsos que a árvore (105 contra 130).
-- **Precisão de 0,32:** quando ela diz "vai vencer", acerta cerca de 1 em cada
+### Regressão Logística (algoritmo extra): o melhor F1
+- **O que é:** ela dá um **peso** para cada variável, soma peso × valor e passa
+  essa soma pela função **sigmoide**, que transforma qualquer número numa
+  probabilidade entre 0 e 1. Se a probabilidade passa de 50%, diz "vence".
+  Peso positivo aumenta a chance; peso negativo diminui.
+- **Parâmetro testado:** `C`, que controla a regularização. C pequeno obriga os
+  pesos a ficarem pequenos (modelo mais simples); C grande deixa os pesos
+  livres. Foram testados 0,01, 0,1, 1 e 10, e o melhor foi **C = 0,01**. As
+  notas de treino e validação ficaram quase iguais (0,45 e 0,44): **não há
+  overfitting**.
+- Usa `class_weight="balanced"`, como a árvore, e os números padronizados, para
+  que os pesos possam ser comparados entre si.
+- Teve o **melhor F1 (0,392)**. Encontrou 49 dos 91 vencedores com menos
+  alarmes falsos que a árvore (110 contra 130).
+- **Precisão de 0,31:** quando ela diz "vai vencer", acerta cerca de 1 em cada
   3. Parece pouco, mas escolher um indicado ao acaso acerta só 1 em cada 5
-  (18,8%). É cerca de **1,7 vez melhor que o acaso**.
+  (18,8%). É cerca de **1,6 vez melhor que o acaso**.
 
 ### O que mais pesa para vencer um Grammy
 
-As duas variáveis mais importantes para a Random Forest são
-`posicao_indicacoes_noite` e `indicacoes_na_noite`: **o artista que tem mais
-indicações na mesma noite, comparado aos rivais, tende a ganhar**. Os dados da
+Os maiores pesos da Regressão Logística são de `indicacoes_na_noite`
+(+0,47, aumenta a chance) e `posicao_indicacoes_noite` (−0,30: quanto menor a
+posição, ou seja, mais perto do 1º lugar, maior a chance). A mesma variável
+também é a primeira pergunta da árvore: **o artista que tem mais indicações na
+mesma noite, comparado aos rivais, tende a ganhar**. Os dados da
 Fase 1 confirmam isso: quem tem 1 indicação na noite vence 11% das vezes, e
 quem tem 5 ou mais vence 47%.
 
 ### Curva ROC
 
-Todos os modelos ficam acima da linha do chute (AUC de 0,5). Random Forest e
-Árvore são os mais afastados dela. Uma AUC em torno de 0,69 indica um poder de
-separação **moderado**.
+Todos os modelos ficam acima da linha do chute (AUC de 0,5). Árvore e
+Regressão Logística são os mais afastados dela. Uma AUC entre 0,65 e 0,69
+indica um poder de separação **moderado**.
 
 ## 4. Conclusão
 
-- **Melhor modelo: Random Forest** (F1 de 0,407, AUC de 0,688). Entre os
-  algoritmos vistos em sala, o melhor foi a **Árvore de Decisão** com
-  max_depth = 3.
+- **Melhores modelos: Regressão Logística e Árvore de Decisão**, praticamente
+  empatadas. A Regressão Logística teve o melhor F1 (0,392) e menos alarmes
+  falsos; a Árvore (max_depth = 3) teve o melhor recall (0,582) e a melhor AUC
+  (0,685).
 - **A acurácia sozinha engana:** o modelo mais "acurado" (KNN) é o que menos
   encontra vencedores.
 - **Limitações:** o Grammy é decidido por votação de pessoas, e a base não tem

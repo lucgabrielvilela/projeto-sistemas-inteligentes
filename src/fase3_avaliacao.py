@@ -52,11 +52,15 @@ def mostrar_matriz_confusao(nome, m):
     print(f"  Real: venceu       {m['falsos_negativos']:>10}            {m['verdadeiros_positivos']:>8}")
 
 
-def importancia_variaveis(modelo):
-    """Quais variáveis a Random Forest mais usou para decidir."""
+def pesos_regressao(modelo):
+    """Peso que a Regressão Logística deu a cada variável.
+
+    Como os números foram padronizados, os pesos podem ser comparados:
+    positivo aumenta a chance de vencer, negativo diminui.
+    """
     nomes = [n.split("__", 1)[1] for n in modelo.named_steps["preprocessamento"].get_feature_names_out()]
-    importancias = pd.Series(modelo.named_steps["modelo"].feature_importances_, index=nomes)
-    return importancias.sort_values(ascending=False)
+    pesos = pd.Series(modelo.named_steps["modelo"].coef_[0], index=nomes)
+    return pesos.sort_values(ascending=False)
 
 
 def main():
@@ -89,8 +93,8 @@ def main():
     for nome in modelos:
         mostrar_matriz_confusao(nome, resultados[nome])
 
-    print("\n=== IMPORTÂNCIA DAS VARIÁVEIS (Random Forest) ===")
-    print(importancia_variaveis(modelos["Random Forest"]).round(3).to_string())
+    print("\n=== PESOS DA REGRESSÃO LOGÍSTICA (positivo = aumenta a chance de vencer) ===")
+    print(pesos_regressao(modelos["Regressão Logística"]).round(3).to_string())
 
 
 if __name__ == "__main__":
